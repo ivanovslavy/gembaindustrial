@@ -1,0 +1,73 @@
+{
+  "articleSchema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "One Valve, One Saw: The Huddersfield Steam Trap Lesson",
+    "description": "A contractor fitter cut corroded bolts on a steam trap; the single isolation valve failed. The HSE's £400,000 Syngenta case and why one valve isn't enough.",
+    "image": "https://gembaindustrial.com/images/blog/syngenta-huddersfield-steam-trap-single-isolation-hse/hero.jpg",
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-10-27",
+    "author": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial crew",
+      "url": "https://gembaindustrial.com/en/about"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gembaindustrial.com/favicon.svg"
+      }
+    },
+    "mainEntityOfPage": "https://gembaindustrial.com/en/blog/syngenta-huddersfield-steam-trap-single-isolation-hse",
+    "articleSection": "On-the-Job Stories",
+    "keywords": "hse-uk, syngenta, huddersfield, steam, steam-trap, isolation, single-valve-isolation, double-block-and-bleed, hsg253, corrosion, flange-bolts, permit-to-work, near-miss, contractors"
+  },
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What happened in the Syngenta Huddersfield steam release on 6 November 2023?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "According to the HSE press release of 28 January 2026, a 59-year-old contractor working as a mechanical fitter under Syngenta's control was replacing a faulty steam trap on small-bore pipework of the high-pressure steam system at the company's Huddersfield agrichemicals site. He was separating a bolted flange by cutting the corroded bolts with a battery-powered reciprocating saw when the single isolation valve suddenly failed, causing an uncontrolled release of high-pressure steam. He narrowly escaped serious injury and Syngenta reported the event to the HSE as a dangerous occurrence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why was Syngenta fined £400,000 for a near miss with no injuries?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The HSE investigation found that the isolation valve and flange bolts were corroded and in poor condition, that bolt corrosion across the steam distribution system was so widespread that cutting bolts rather than unscrewing them had become routine, and that the site relied on a single method of isolation for maintenance on small-bore steam pipework despite HSG253 favouring double isolation. The risk assessment did not recognise the increased risk of single isolation where corrosion was known. Syngenta Ltd pleaded guilty at Leeds Magistrates' Court on 28 January 2026 to breaching Regulation 5(1) of the Provision and Use of Work Equipment Regulations 1998 and Regulation 3(1) of the Management of Health and Safety at Work Regulations 1999, and was fined £400,000 plus £8,288 costs. UK sentencing is based on the risk created, not only on the harm that actually resulted."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does cutting flange bolts with a saw increase the risk during isolation work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When a bolted flange is opened by slackening the far-side bolts and cracking the joint while the near-side bolts are still in place, any trapped pressure, passing isolation valve or flashing condensate reveals itself through a small gap and the bolts can be tightened again. Cutting the bolts removes that control: once the last bolt is severed the joint opens fully and whatever is behind the isolation valve is released at once. The HSE stated that cutting flange bolts reduces the ability to control any unexpected trapped material or pressure remaining in the pipework."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does HSE guidance HSG253 say about single-valve isolation on steam systems?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HSG253, The safe isolation of plant and equipment (HSE, 2006), states that where possible double valve isolation should be used rather than single valve isolation, and lists steam as its own hazard category when selecting an isolation standard. Where a short-term single-valve isolation is used, HSG253 says it should be attended at all times and contingency measures should be identified in the event of a release of process fluids. Double block and bleed, two closed valves with a bleed between them, allows the integrity of the isolation to be proved before intrusive work starts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should a contractor fitter check before breaking a flange on a steam line?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three questions that would have changed the Huddersfield incident: Is the isolation valve proved, or only closed? Is there a bleed between the worksite and the live header, and is it open with nothing coming out? If bolts must be cut because of corrosion, can the far-side bolts be cut first so that at least one near-side bolt is left to crack the joint against? Corroded bolts should also be reported as an isolation problem, because the same corrosion is likely to affect the isolation valves on that system."
+        }
+      }
+    ]
+  }
+}

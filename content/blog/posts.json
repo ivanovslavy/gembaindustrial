@@ -1,5 +1,49 @@
 [
   {
+    "slug": "syngenta-huddersfield-steam-trap-single-isolation-hse",
+    "date": "2026-10-27",
+    "lastUpdated": "2026-10-27",
+    "author": "GEMBA Industrial crew",
+    "category": "On-the-Job Stories",
+    "cluster": "on-the-job",
+    "tags": [
+      "hse-uk",
+      "syngenta",
+      "huddersfield",
+      "steam",
+      "steam-trap",
+      "isolation",
+      "single-valve-isolation",
+      "double-block-and-bleed",
+      "hsg253",
+      "corrosion",
+      "flange-bolts",
+      "permit-to-work",
+      "near-miss",
+      "contractors"
+    ],
+    "title": {
+      "en": "One Valve, One Saw: The Huddersfield Steam Trap Lesson",
+      "bg": "Един вентил, един трион: урокът от кондензоотводителя в Хъдърсфийлд",
+      "es": "Una válvula, una sierra: la lección del purgador de Huddersfield"
+    },
+    "excerpt": {
+      "en": "A contractor fitter cut corroded bolts on a steam trap; the single isolation valve failed. The HSE's £400,000 Syngenta case and why one valve isn't enough.",
+      "bg": "Монтьор-изпълнител реже корозирали болтове на кондензоотводител; единственият изолиращ вентил отказва. Делото на HSE срещу Syngenta за 400 000 паунда и защо един вентил не стига.",
+      "es": "Un montador contratista cortó pernos corroídos de un purgador y la única válvula de aislamiento falló. El caso del HSE contra Syngenta (400.000 libras) y por qué una válvula no basta."
+    },
+    "readingTime": 6,
+    "hero": "/images/blog/syngenta-huddersfield-steam-trap-single-isolation-hse/hero.jpg",
+    "heroRetina": "/images/blog/syngenta-huddersfield-steam-trap-single-isolation-hse/hero@2x.jpg",
+    "source_url": "https://press.hse.gov.uk/2026/01/28/major-chemical-firm-hit-with-400000-fine-after-dangerous-steam-release/",
+    "source_type": "hse_uk_alert",
+    "source_date": "2026-01-28",
+    "emotional_hook": "what_looked_routine_went_sideways",
+    "word_count": 1154,
+    "first_hand_story_used": false,
+    "hero_status": "unsplash"
+  },
+  {
     "slug": "zeeland-refinery-inert-entry-catalyst-diver-dsb",
     "date": "2026-10-25",
     "lastUpdated": "2026-10-25",
