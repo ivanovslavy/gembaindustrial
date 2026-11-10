@@ -1,0 +1,73 @@
+{
+  "articleSchema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "He Said Stop. Two Hours Later, Someone Else Cut the Pipe",
+    "description": "A contractor invoked stop-work on a gasoline-smelling pipe cut at Phillips 66 Wilmington. Nobody escalated; a second worker was sent and burned. CSB Vol. 4.",
+    "image": "https://gembaindustrial.com/images/blog/phillips-66-wilmington-stop-work-pipe-cut-csb/hero.jpg",
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-11-10",
+    "author": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial crew",
+      "url": "https://gembaindustrial.com/en/about"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gembaindustrial.com/favicon.svg"
+      }
+    },
+    "mainEntityOfPage": "https://gembaindustrial.com/en/blog/phillips-66-wilmington-stop-work-pipe-cut-csb",
+    "articleSection": "Safety & Compliance",
+    "keywords": "csb, incident-reports, phillips-66, wilmington, turnaround, stop-work-authority, permit-to-work, equipment-opening, line-breaking, hot-work, fcc-unit, flushing-and-draining, gas-testing, contractors, hsg253"
+  },
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What happened at the Phillips 66 Wilmington refinery on 22 March 2021?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "According to the US Chemical Safety Board's Incident Reports, Volume 4 (18 February 2026), the Phillips 66 Los Angeles Refinery in Wilmington, California, was shut down for turnaround maintenance. Contract workers were permitted to cut an 18-inch pipe in the Fluid Catalytic Cracking unit with an angle grinder; the permit stated the pipe was isolated, vented, depressured and chemically cleaned. When liquid ran out of the cut, one contract worker invoked stop-work authority because it smelled like gasoline. Two operators and a contractor supervisor concluded the liquid was primarily water, and about two hours later, at around 12:30 p.m., another contract worker was sent to finish the cut. When he started the grinder an explosion and fire occurred, and he suffered serious burn injuries."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why did the gas test show no flammable gas before the explosion?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The flammable gas testing was done at the work area, around the outside of the pipe, and it found nothing both before the cut and after the stop-work call. The gasoline was inside the pipe: a plugged drain line had prevented the segment from being flushed and cleared as intended, so flammable hydrocarbons remained trapped in it. Phillips 66's investigation, cited by the CSB, found that the area gas test did not identify the flammable vapour inside the piping, and estimated that less than half a gallon of gasoline was released when the pipe was cut."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What did the CSB identify as the probable cause of the Wilmington pipe-cutting explosion?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The CSB determined that the probable cause was that the piping segment was not effectively flushed and drained before the contract workers were authorized to cut it, and that not recognizing the presence of flammable gas contributed to the incident. Phillips 66's own investigation added that when the contract worker used his stop-work authority and refused to cut the piping, his safety concerns should have been elevated to the refinery's operations and maintenance supervisors before work resumed, but they were not."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should happen after a worker invokes stop-work authority on a refinery job?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Stop-work authority pauses the job; it does not decide whether the job restarts. The restart decision should be escalated to people who did not sign the original permit, typically operations and maintenance supervisors, and it should rest on new evidence about the equipment rather than on discussion. For a pipe cut where liquid has appeared from a line that was supposed to be drained, that means cancelling the permit, re-flushing the line, proving the drain actually flows, gas-testing inside the pipe through an opening rather than beside it, and only then issuing a new permit. HSE guidance HSG253 (paragraph 170) warns that blocked drain lines can give false results when used to verify that pipework is clear."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I read the original CSB report on this incident?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The incident is case 3 in the US Chemical Safety Board's Incident Reports, Volume 4, published 18 February 2026 and available as a PDF at csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf. The two-page summary is based on Phillips 66's own investigation and includes a sketch of the piping, the sequence of events, and the CSB's probable-cause finding."
+        }
+      }
+    ]
+  }
+}

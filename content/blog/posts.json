@@ -1,5 +1,51 @@
 [
   {
+    "slug": "phillips-66-wilmington-stop-work-pipe-cut-csb",
+    "date": "2026-11-10",
+    "lastUpdated": "2026-11-10",
+    "author": "GEMBA Industrial crew",
+    "category": "Safety & Compliance",
+    "cluster": "safety-compliance",
+    "tags": [
+      "csb",
+      "incident-reports",
+      "phillips-66",
+      "wilmington",
+      "turnaround",
+      "stop-work-authority",
+      "permit-to-work",
+      "equipment-opening",
+      "line-breaking",
+      "hot-work",
+      "fcc-unit",
+      "flushing-and-draining",
+      "gas-testing",
+      "contractors",
+      "hsg253",
+      "california"
+    ],
+    "title": {
+      "en": "He Said Stop. Two Hours Later, Someone Else Cut the Pipe",
+      "bg": "Той каза „стоп“. Два часа по-късно друг сряза тръбата",
+      "es": "Él dijo basta. Dos horas después, otro cortó la tubería"
+    },
+    "excerpt": {
+      "en": "A contractor invoked stop-work on a gasoline-smelling pipe cut at Phillips 66 Wilmington. Nobody escalated; a second worker was sent and burned. CSB Vol. 4.",
+      "bg": "Изпълнител спря работата: тръбата в Phillips 66 Уилмингтън миришеше на бензин. Никой не ескалира; пратиха втори работник и той изгоря. Урокът от CSB, том 4.",
+      "es": "Un contratista paró el trabajo: la tubería en Phillips 66 Wilmington olía a gasolina. Nadie escaló; enviaron a otro y resultó quemado. Lección del CSB, vol. 4."
+    },
+    "readingTime": 7,
+    "hero": "/images/blog/phillips-66-wilmington-stop-work-pipe-cut-csb/hero.jpg",
+    "heroRetina": "/images/blog/phillips-66-wilmington-stop-work-pipe-cut-csb/hero@2x.jpg",
+    "source_url": "https://www.csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf",
+    "source_type": "csb_investigation",
+    "source_date": "2026-02-18",
+    "emotional_hook": "the_training_doesnt_cover_this",
+    "word_count": 1287,
+    "first_hand_story_used": false,
+    "hero_status": "unsplash"
+  },
+  {
     "slug": "martinez-refining-wrong-flange-turnaround-blind-csb",
     "date": "2026-11-03",
     "lastUpdated": "2026-11-03",
