@@ -1,0 +1,65 @@
+{
+  "articleSchema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Twenty Metres Away: The Bangchak Restart Lesson",
+    "description": "A hydrocracker heat exchanger ruptured 90 minutes into a restart at Bangchak's Bangkok refinery. Six insulation contractors 20 m away were hurt; one died.",
+    "image": "https://gembaindustrial.com/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero.jpg",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial crew",
+      "url": "https://gembaindustrial.com/en/about"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gembaindustrial.com/favicon.svg"
+      }
+    },
+    "mainEntityOfPage": "https://gembaindustrial.com/en/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors",
+    "articleSection": "Industry Commentary",
+    "keywords": "bangchak, bangkok, thailand, refinery-fire, hydrocracker, heat-exchanger, unit-restart, startup, nonroutine-work, contractors, insulation, permit-to-work, exclusion-zone, tesoro-anacortes, csb, htha, turnaround"
+  },
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What caused the Bangchak Phra Khanong refinery fire on 26 November 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "According to Bangchak's briefings, a heat exchanger in the hydrocracking unit ruptured about 90 minutes into a standard restart, while operators were holding pressure before the next stage. The escaping gas ignited. The exchanger was about 17 years old and had passed its scheduled inspections. The root cause of the rupture is still under investigation by the company and the manufacturer's engineers; no official finding has been published."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Were the injured contractors working on the heat exchanger that failed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Bangchak said the six contractor workers were about 20 metres from the exchanger, installing insulation on a separate section of equipment, and were neither operating nor opening it. They were still injured by the blast and fire, and one of them died in hospital on 29 November 2026. That is the central lesson of the post: during a unit restart, distance and headcount matter more than what your own permit says."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is a unit restart more dangerous than steady operation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "During startup, temperatures and pressures are changing, flanges and tube bundles expand at different rates, and hydrogen moves into steel that has been cold. Any latent weakness in equipment tends to show itself then. The US Chemical Safety Board's Tesoro Anacortes report (2010-08-I-WA) cites industry data that 60 to 75% of major incidents in continuous processes occurred during non-routine modes of operation, and found that the refinery failed to minimise the number of workers exposed during a hazardous heat-exchanger startup."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should contractor crews and turnaround planners change after the Bangchak fire?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Treat startup like hot work for exclusion purposes and pull non-essential crews, including cold-work crews such as insulators, out of the unit while equipment is being pressured or heated. Add a 'what mode is the unit in' question to every permit. Watch for schedule-driven decisions that leave insulation crews inside during heat-up. And remember that a passed inspection is a snapshot, not a guarantee: distance is the only control a contractor truly owns."
+        }
+      }
+    ]
+  }
+}

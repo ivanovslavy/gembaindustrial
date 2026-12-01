@@ -1,5 +1,52 @@
 [
   {
+    "slug": "bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "GEMBA Industrial crew",
+    "category": "Industry Commentary",
+    "cluster": "industry-commentary",
+    "tags": [
+      "bangchak",
+      "bangkok",
+      "thailand",
+      "refinery-fire",
+      "hydrocracker",
+      "heat-exchanger",
+      "unit-restart",
+      "startup",
+      "nonroutine-work",
+      "contractors",
+      "insulation",
+      "permit-to-work",
+      "exclusion-zone",
+      "tesoro-anacortes",
+      "csb",
+      "htha",
+      "turnaround"
+    ],
+    "title": {
+      "en": "Twenty Metres Away: The Bangchak Restart Lesson",
+      "bg": "На двадесет метра: урокът от рестарта в Bangchak",
+      "es": "A veinte metros: la lección del reinicio en Bangchak"
+    },
+    "excerpt": {
+      "en": "A hydrocracker heat exchanger ruptured 90 minutes into a restart at Bangchak's Bangkok refinery. Six insulation contractors 20 m away were hurt; one died.",
+      "bg": "Топлообменник в хидрокрекинга се разкъса 90 минути след рестарт в рафинерията на Bangchak в Банкок. Шестима изолатори на 20 м пострадаха; един почина.",
+      "es": "Un intercambiador del hidrocraqueador reventó 90 minutos tras un reinicio en la refinería de Bangchak en Bangkok. Seis aislacionistas a 20 m heridos; uno murió."
+    },
+    "readingTime": 6,
+    "hero": "/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero.jpg",
+    "heroRetina": "/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero@2x.jpg",
+    "source_url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/",
+    "source_type": "industry_publication",
+    "source_date": "2026-11-30",
+    "emotional_hook": "what_looked_routine_went_sideways",
+    "word_count": 1285,
+    "first_hand_story_used": false,
+    "hero_status": "unsplash"
+  },
+  {
     "slug": "phillips-66-wilmington-stop-work-pipe-cut-csb",
     "date": "2026-11-10",
     "lastUpdated": "2026-11-10",
