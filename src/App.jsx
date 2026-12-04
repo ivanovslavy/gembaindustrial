@@ -13,7 +13,6 @@ import About from './pages/About';
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
 import Team from './pages/Team';
-import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 import Availability from './pages/Availability';
 
@@ -51,7 +50,6 @@ export default function App() {
             <Route path="/:lang/blog" element={<LangWrapper><Blog /></LangWrapper>} />
             <Route path="/:lang/blog/:slug" element={<LangWrapper><BlogPost /></LangWrapper>} />
             <Route path="/:lang/team" element={<LangWrapper><Team /></LangWrapper>} />
-            <Route path="/:lang/careers" element={<LangWrapper><Careers /></LangWrapper>} />
             <Route path="/:lang/availability" element={<LangWrapper><Availability /></LangWrapper>} />
             <Route path="/:lang/contact" element={<LangWrapper><Contact /></LangWrapper>} />
             <Route path="*" element={<Navigate to="/en" replace />} />

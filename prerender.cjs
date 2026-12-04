@@ -166,7 +166,8 @@ function extractJsonLdBlocks(html) {
 }
 
 const jsonLdBlocks = extractJsonLdBlocks(baseHtml);
-// Split JSON-LD: first two (ProfessionalService + WebSite) go on every page, JobPosting only on careers
+// Split JSON-LD: ProfessionalService + WebSite go on every page. The JobPosting (expired
+// 2026-07-15) and the /careers page were removed on 2026-12-05; the filter stays as a guard.
 const commonJsonLd = jsonLdBlocks.filter((b) => !/"JobPosting"/.test(b));
 const jobPostingJsonLd = jsonLdBlocks.filter((b) => /"JobPosting"/.test(b));
 
@@ -378,7 +379,7 @@ async function main() {
         title: pageCfg.title[lang],
         description: pageCfg.description[lang],
         hreflangBase,
-        includeJobPosting: pageKey === 'careers',
+        includeJobPosting: false,
         extraJsonLd: extra,
         image: ogCardFor(pageKey, lang),
         bodyHtml,

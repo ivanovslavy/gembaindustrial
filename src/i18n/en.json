@@ -6,7 +6,6 @@
     "about": "About",
     "blog": "Blog",
     "team": "Team",
-    "careers": "Careers",
     "contact": "Contact",
     "availability": "Availability"
   },
@@ -150,35 +149,6 @@
     "role": "Managing Director & Lead Reactor Specialist",
     "bio": "Over 10 years of hands-on experience in catalyst changeout and reactor servicing at major European refineries including Shell, ExxonMobil, BP, Neste, ORLEN and Lavera. Has led reactor crews on site as supervisor and shift lead: planning the sequence, manning and equipment, coordinating with unit owners and turnaround managers, and running the shift on the vessel. Hands-on across the full catalyst handling chain — inert entry and life support systems, breathing air and rescue, vacuum units, screening plant, sock and dense loading, vessel internals and box-up. SCC/VCA certified (TÜV Rheinland), BA/N2 inert entry qualified, with certifications in confined space operations, crane operation, rigging and forklift handling. Deployed across Norway, Ireland, the United Kingdom, France, the Netherlands, Germany, Lithuania, Finland, Austria and Romania.",
     "tagline": "Leading from the front — inside the reactor, not behind a desk."
-  },
-  "careers": {
-    "page_title": "Careers",
-    "intro_title": "Join Our Crew",
-    "intro": "We're looking for experienced industrial technicians who thrive in demanding environments. If you have refinery experience and the right certifications, we want to hear from you.",
-    "open_positions": "Open positions",
-    "tech_title": "Reactor Technician / BA Specialist",
-    "tech_desc": "We're looking for experienced reactor technicians and BA specialists for catalyst changeout operations at European refineries. Deployment across Europe with competitive daily rates.",
-    "we_need": "Requirements",
-    "needs": [
-      "Experience in catalyst changeout or reactor servicing",
-      "Confined space entry certification",
-      "BA/N2 inert entry qualification preferred",
-      "Fluent English",
-      "Willingness to travel internationally",
-      "Valid passport and work permit for EU"
-    ],
-    "we_offer": "What we offer",
-    "offers": [
-      "Competitive daily rates",
-      "Travel and accommodation covered",
-      "Work at world-class refineries",
-      "Long-term employment with GEMBA EOOD",
-      "Professional development"
-    ],
-    "no_role_title": "Don't see your role?",
-    "no_role": "We're always looking for skilled industrial technicians. Send us your CV.",
-    "send_cv": "Send your CV",
-    "apply": "Apply now"
   },
   "contact": {
     "page_title": "Contact",

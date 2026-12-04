@@ -6,7 +6,6 @@
     "about": "Sobre nosotros",
     "blog": "Blog",
     "team": "Equipo",
-    "careers": "Carreras",
     "contact": "Contacto",
     "availability": "Disponibilidad"
   },
@@ -150,35 +149,6 @@
     "role": "Director General y Especialista Principal en Reactores",
     "bio": "Más de 10 años de experiencia práctica en cambio de catalizadores y servicio de reactores en grandes refinerías europeas, incluyendo Shell, ExxonMobil, BP, Neste, ORLEN y Lavera. Ha dirigido equipos de reactor en obra como supervisor y jefe de turno: planificación de la secuencia, dotación y equipos, coordinación con responsables de unidad y jefes de parada, y conducción del turno sobre el recipiente. Experiencia directa en toda la cadena de manipulación de catalizador — entrada inerte y sistemas de soporte vital, aire respirable y rescate, unidades de vacío, plantas de cribado, carga por manga y densa, internos de recipiente y cierre. Certificado SCC/VCA (TÜV Rheinland), cualificación BA/N2 para entrada inerte, con certificaciones en espacios confinados, grúa, aparejo y carretilla elevadora. Ha trabajado en Noruega, Irlanda, Reino Unido, Francia, Países Bajos, Alemania, Lituania, Finlandia, Austria y Rumanía.",
     "tagline": "Liderando desde el frente — dentro del reactor, no detrás de un escritorio."
-  },
-  "careers": {
-    "page_title": "Carreras",
-    "intro_title": "Únete a nuestro equipo",
-    "intro": "Buscamos técnicos industriales experimentados. Si tienes experiencia en refinerías y las certificaciones adecuadas, queremos saber de ti.",
-    "open_positions": "Posiciones abiertas",
-    "tech_title": "Técnico de Reactor / Especialista BA",
-    "tech_desc": "Buscamos técnicos de reactor y especialistas BA experimentados para operaciones de cambio de catalizadores en refinerías europeas.",
-    "we_need": "Requisitos",
-    "needs": [
-      "Experiencia en cambio de catalizadores",
-      "Certificación de espacios confinados",
-      "Cualificación BA/N2 preferida",
-      "Inglés fluido",
-      "Disponibilidad para viajar",
-      "Pasaporte válido y permiso de trabajo UE"
-    ],
-    "we_offer": "Lo que ofrecemos",
-    "offers": [
-      "Tarifas diarias competitivas",
-      "Viaje y alojamiento cubiertos",
-      "Trabajo en refinerías de primer nivel",
-      "Empleo a largo plazo",
-      "Desarrollo profesional"
-    ],
-    "no_role_title": "¿No ves tu puesto?",
-    "no_role": "Siempre buscamos técnicos cualificados. Envíanos tu CV.",
-    "send_cv": "Enviar CV",
-    "apply": "Aplicar"
   },
   "contact": {
     "page_title": "Contacto",

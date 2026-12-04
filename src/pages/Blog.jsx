@@ -2,16 +2,19 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import posts from '../../content/blog/posts.json';
 
+// Tag chip colours for the industrial blog (2026-12-05: replaced the IT-blog leftovers —
+// payments, fintech, web3, blockchain …). Any other tag gets the neutral style.
 const tagColors = {
-  payments: { bg: 'rgba(16,185,129,0.1)', color: '#059669' },
-  fintech: { bg: 'rgba(79,70,229,0.1)', color: '#4F46E5' },
-  gembapay: { bg: 'rgba(6,182,212,0.1)', color: '#0E7490' },
-  devops: { bg: 'rgba(245,158,11,0.1)', color: '#D97706' },
-  infrastructure: { bg: 'rgba(107,114,128,0.1)', color: '#4B5563' },
-  hetzner: { bg: 'rgba(99,102,241,0.1)', color: '#6366F1' },
-  web3: { bg: 'rgba(139,92,246,0.1)', color: '#7C3AED' },
-  blockchain: { bg: 'rgba(139,92,246,0.1)', color: '#7C3AED' },
-  business: { bg: 'rgba(6,182,212,0.1)', color: '#0E7490' },
+  contractors: { bg: 'rgba(79,70,229,0.1)', color: '#4F46E5' },
+  turnaround: { bg: 'rgba(6,182,212,0.1)', color: '#0E7490' },
+  'catalyst-changeout': { bg: 'rgba(6,182,212,0.1)', color: '#0E7490' },
+  'confined-space-entry': { bg: 'rgba(245,158,11,0.1)', color: '#D97706' },
+  'permit-to-work': { bg: 'rgba(245,158,11,0.1)', color: '#D97706' },
+  'process-safety': { bg: 'rgba(239,68,68,0.1)', color: '#DC2626' },
+  'hydrogen-sulfide': { bg: 'rgba(239,68,68,0.1)', color: '#DC2626' },
+  csb: { bg: 'rgba(107,114,128,0.1)', color: '#4B5563' },
+  osha: { bg: 'rgba(107,114,128,0.1)', color: '#4B5563' },
+  'hse-uk': { bg: 'rgba(107,114,128,0.1)', color: '#4B5563' },
 };
 
 export default function Blog() {

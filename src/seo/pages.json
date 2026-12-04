@@ -103,19 +103,6 @@
       "es": "Conoce al liderazgo y la tripulación de GEMBA Industrial Services."
     }
   },
-  "careers": {
-    "pathSuffix": "/careers",
-    "title": {
-      "en": "Careers — Reactor Technician Positions Across Europe | GEMBA Industrial",
-      "bg": "Кариери — Позиции за реакторни техници в Европа | ГЕМБА Индустриални",
-      "es": "Carreras — Puestos de técnico de reactor en Europa | GEMBA Industrial"
-    },
-    "description": {
-      "en": "Join our crew. We are hiring reactor technicians and BA specialists for catalyst changeout projects across Europe.",
-      "bg": "Присъединете се към нашия екип. Наемаме реакторни техници и BA специалисти за проекти в цяла Европа.",
-      "es": "Únete a nuestro equipo. Buscamos técnicos de reactor y especialistas en BA para proyectos en toda Europa."
-    }
-  },
   "availability": {
     "pathSuffix": "/availability",
     "title": {

@@ -24,7 +24,6 @@ const staticPages = [
   { path: '/about', changefreq: 'monthly', priority: '0.8', src: ['src/pages/About.jsx'], lastmod: '2026-09-15' },
   { path: '/blog', changefreq: 'weekly', priority: '0.8', src: ['src/pages/Blog.jsx', 'content/blog/posts.json'], lastmod: '2026-09-15' },
   { path: '/team', changefreq: 'monthly', priority: '0.7', src: ['src/pages/Team.jsx'], lastmod: '2026-09-15' },
-  { path: '/careers', changefreq: 'weekly', priority: '0.7', src: ['src/pages/Careers.jsx'], lastmod: '2026-09-15' },
   { path: '/availability', changefreq: 'weekly', priority: '0.9', src: ['src/pages/Availability.jsx'], lastmod: '2026-09-18' },
   { path: '/contact', changefreq: 'monthly', priority: '0.8', src: ['src/pages/Contact.jsx'], lastmod: '2026-09-15' },
 ];

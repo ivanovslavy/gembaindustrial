@@ -258,38 +258,6 @@
     <priority>0.6</priority>
   </url>
 
-  <!-- /careers -->
-  <url>
-    <loc>https://gembaindustrial.com/en/careers</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/careers"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/careers"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/careers"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/careers"/>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://gembaindustrial.com/bg/careers</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/careers"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/careers"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/careers"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/careers"/>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://gembaindustrial.com/es/careers</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/careers"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/careers"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/careers"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/careers"/>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
   <!-- /availability -->
   <url>
     <loc>https://gembaindustrial.com/en/availability</loc>

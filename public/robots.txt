@@ -1,6 +1,6 @@
 # gembaindustrial.com — open to search engines and AI crawlers.
 # Standardised 2026-08-11: one posture across every Gemba property.
-# 2026-12-05: /api/ (contact and careers form endpoints) excluded for every crawler.
+# 2026-12-05: /api/ (form endpoints) excluded for every crawler.
 
 User-agent: *
 Allow: /
