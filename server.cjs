@@ -13,6 +13,12 @@ const SMTP_FROM_EMAIL = process.env.SMTP_FROM_EMAIL || SMTP_USER;
 const SMTP_FROM_NAME = process.env.SMTP_FROM_NAME || 'GEMBA Industrial';
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL;
 
+// 2026-12-05: the careers page was taken down. /api/career answers 410 to every method,
+// before any body parsing, rate limiting, validation or mail — it accepts and reveals nothing.
+app.all('/api/career', (req, res) => {
+  res.status(410).json({ error: 'Gone' });
+});
+
 app.use(express.json({ limit: '1mb' }));
 
 // Rate limiting (simple in-memory)
@@ -95,12 +101,8 @@ transporter.verify((err) => {
 // Auto-reply HTML (bilingual EN + BG)
 function autoReplyHtml(kind, name) {
   const safeName = escapeHtml(name);
-  const introEn = kind === 'career'
-    ? 'Thank you for your application. We have received your details and our team will review them shortly.'
-    : 'Thank you for contacting GEMBA Industrial Services. We have received your message.';
-  const introBg = kind === 'career'
-    ? 'Благодарим Ви за кандидатурата. Получихме Вашите данни и нашият екип ще ги разгледа в най-кратък срок.'
-    : 'Благодарим Ви, че се свързахте с GEMBA Industrial Services. Получихме Вашето съобщение.';
+  const introEn = 'Thank you for contacting GEMBA Industrial Services. We have received your message.';
+  const introBg = 'Благодарим Ви, че се свързахте с GEMBA Industrial Services. Получихме Вашето съобщение.';
   const followEn = 'We will get back to you within 1–3 business days.';
   const followBg = 'Ще се свържем с Вас в рамките на 1–3 работни дни.';
 
@@ -124,9 +126,7 @@ function autoReplyHtml(kind, name) {
 }
 
 function sendAutoReply(kind, to, name) {
-  const subject = kind === 'career'
-    ? 'Thank you for your application — GEMBA Industrial Services'
-    : 'Thank you for contacting GEMBA Industrial Services';
+  const subject = 'Thank you for contacting GEMBA Industrial Services';
   transporter.sendMail({
     from: `"${SMTP_FROM_NAME}" <${SMTP_FROM_EMAIL}>`,
     to,
@@ -207,72 +207,6 @@ app.post('/api/contact', async (req, res) => {
   } catch (err) {
     console.error('Email send error:', err);
     return res.status(500).json({ error: 'Failed to send message. Please try again.' });
-  }
-});
-
-// CV / Career form endpoint
-app.post('/api/career', async (req, res) => {
-  const ip = req.headers['x-forwarded-for'] || req.socket.remoteAddress;
-
-  if (!checkRateLimit(ip)) {
-    return res.status(429).json({ error: 'Too many requests. Please try again later.' });
-  }
-
-  const { name, email, message, turnstileToken } = req.body;
-
-  if (!name || !email) {
-    return res.status(400).json({ error: 'Name and email are required.' });
-  }
-
-  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  if (!emailRegex.test(email)) {
-    return res.status(400).json({ error: 'Invalid email format.' });
-  }
-
-  if (!turnstileToken) {
-    return res.status(400).json({ error: 'Turnstile verification required.' });
-  }
-
-  const turnstileValid = await verifyTurnstile(turnstileToken, ip);
-  if (!turnstileValid) {
-    return res.status(403).json({ error: 'Turnstile verification failed.' });
-  }
-
-  try {
-    await transporter.sendMail({
-      from: `"${SMTP_FROM_NAME}" <${SMTP_FROM_EMAIL}>`,
-      to: CONTACT_EMAIL,
-      replyTo: email,
-      subject: `[Career Application] ${name}`,
-      html: `
-        <div style="font-family: Arial, sans-serif; max-width: 600px;">
-          <h2 style="color: #06B6D4;">New Career Application</h2>
-          <table style="width: 100%; border-collapse: collapse;">
-            <tr>
-              <td style="padding: 8px; font-weight: bold; color: #666; width: 100px;">Name:</td>
-              <td style="padding: 8px;">${escapeHtml(name)}</td>
-            </tr>
-            <tr>
-              <td style="padding: 8px; font-weight: bold; color: #666;">Email:</td>
-              <td style="padding: 8px;"><a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></td>
-            </tr>
-          </table>
-          ${message ? `<div style="margin-top: 16px; padding: 16px; background: #f8f9fa; border-radius: 8px;">
-            <p style="margin: 0; white-space: pre-wrap;">${escapeHtml(message)}</p>
-          </div>` : ''}
-          <p style="margin-top: 16px; font-size: 12px; color: #999;">
-            Sent from gembaindustrial.com careers · IP: ${ip}
-          </p>
-        </div>
-      `,
-    });
-
-    sendAutoReply('career', email, name);
-
-    return res.json({ success: true });
-  } catch (err) {
-    console.error('Email send error:', err);
-    return res.status(500).json({ error: 'Failed to send application. Please try again.' });
   }
 });
 

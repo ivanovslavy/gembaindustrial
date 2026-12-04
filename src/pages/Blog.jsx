@@ -35,9 +35,11 @@ export default function Blog() {
         className="text-base mb-10 animate-fade-up delay-100"
         style={{ color: 'var(--text-secondary)', lineHeight: 1.7 }}
       >
-        {lang === 'bg' ? 'Мисли за технологии, практики за разработка и еволюцията на дигиталния свят.' :
-         lang === 'es' ? 'Reflexiones sobre tecnología, prácticas de desarrollo y la evolución del mundo digital.' :
-         'Thoughts on technology, development practices, and the evolving digital landscape.'}
+        {/* 2026-12-05: describes what the posts actually are — public incident investigations
+            (CSB, HSE UK, OSHA) and industry publications, read from the contractor crew's side. */}
+        {lang === 'bg' ? 'Поуки от публикувани разследвания на инциденти (CSB, HSE UK, OSHA) и от отрасловите издания, прочетени от гледната точка на изпълнителя: ремонтни престои, влизане в затворени пространства и инертна среда, разрешения за работа и подмяна на катализатори.' :
+         lang === 'es' ? 'Lecciones de investigaciones de incidentes publicadas (CSB, HSE UK, OSHA) y de publicaciones del sector, vistas desde el lado del contratista: paradas de mantenimiento, entrada en espacios confinados y atmósfera inerte, permisos de trabajo y cambio de catalizadores.' :
+         'Lessons from published incident investigations (CSB, HSE UK, OSHA) and industry publications, read from the contractor crew\'s side: turnarounds, confined-space and inert entry, permits to work and catalyst changeout.'}
       </p>
 
       <div className="space-y-4">
