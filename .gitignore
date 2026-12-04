@@ -34,3 +34,6 @@ server-configs/
 
 # Claude local settings — never commit
 .claude/
+
+# build-time SSR bundle used only by prerender.cjs
+.ssr-build/

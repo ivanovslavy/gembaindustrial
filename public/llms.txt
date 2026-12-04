@@ -42,6 +42,9 @@ We publish a live availability calendar showing which periods our crews are alre
 - Updated whenever an assignment is confirmed. Enquire early: turnaround windows are usually filled several months ahead.
 - Client and site identities of current assignments are not published; only the dates are shown.
 
+## Customers, currency and VAT
+GEMBA Industrial works only business-to-business, for contractors and plant owners. Prices are in EUR and exclude VAT. The site publishes no price list.
+
 ## Certifications
 SCC/VCA (TÜV Rheinland), BA/N2 inert entry, Confined Space Entry, Rigging, Forklift, Crane Operation, current medicals. Official written references from industry-leading contractors.
 
@@ -57,6 +60,7 @@ SCC/VCA (TÜV Rheinland), BA/N2 inert entry, Confined Space Entry, Rigging, Fork
 - Careers: https://gembaindustrial.com/en/careers
 - Contact: https://gembaindustrial.com/en/contact
 Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
+- Full text of every page (English): https://gembaindustrial.com/llms-full.txt
 
 ## Contact
 - Website: https://gembaindustrial.com
@@ -64,4 +68,4 @@ Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Parent: GEMBA EOOD — https://gembateam.com
 - IT Division: https://gembait.com
 
-Last updated: 2026-09-15
+Last updated: 2026-12-05

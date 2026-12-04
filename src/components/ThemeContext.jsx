@@ -4,6 +4,8 @@ const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
   const [dark, setDark] = useState(() => {
+    // no window during the prerender (entry-server.jsx): render the light theme
+    if (typeof window === 'undefined') return false;
     const saved = localStorage.getItem('gemba-theme');
     if (saved) return saved === 'dark';
     return window.matchMedia('(prefers-color-scheme: dark)').matches;

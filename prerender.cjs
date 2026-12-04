@@ -16,154 +16,9 @@ const BASE_URL = 'https://gembaindustrial.com';
 const LANGS = ['en', 'bg', 'es'];
 const DEFAULT_LANG = 'en';
 
-const pages = {
-  home: {
-    pathSuffix: '',
-    title: {
-      en: 'GEMBA Industrial Services — Reactor & Catalyst Changeout Specialists',
-      bg: 'ГЕМБА Индустриални услуги — Специалисти по реактори и катализатори',
-      es: 'GEMBA Industrial — Especialistas en reactores y cambio de catalizadores',
-    },
-    description: {
-      en: 'Specialist reactor technician and catalyst changeout crews across Europe. 10+ years at Shell, ExxonMobil, BP, Neste, ORLEN. SCC/VCA certified. Varna, Bulgaria.',
-      bg: 'Специализирани реакторни техници и екипи за подмяна на катализатори в цяла Европа. 10+ години опит в Shell, ExxonMobil, BP, Neste, ORLEN.',
-      es: 'Técnicos de reactor y equipos de cambio de catalizadores en toda Europa. Más de 10 años en Shell, ExxonMobil, BP, Neste, ORLEN.',
-    },
-    priority: 1.0,
-  },
-  services: {
-    pathSuffix: '/services',
-    title: {
-      en: 'Services — Reactor Technicians & Catalyst Changeout | GEMBA Industrial',
-      bg: 'Услуги — Реакторни техници и подмяна на катализатори | ГЕМБА Индустриални',
-      es: 'Servicios — Técnicos de reactor y cambio de catalizadores | GEMBA Industrial',
-    },
-    description: {
-      en: 'Reactor technician services, catalyst changeout, safety & HSE compliance, specialist personnel supply, refinery turnaround supervision.',
-      bg: 'Реакторни техници, подмяна на катализатори, безопасност и HSE съответствие, специализиран персонал, надзор на рафинерийни престои.',
-      es: 'Servicios de técnicos de reactor, cambio de catalizadores, seguridad y HSE, suministro de personal especializado.',
-    },
-  },
-  'services/reactor-crews': {
-    pathSuffix: '/services/reactor-crews',
-    title: {
-      en: 'Reactor Crew Services — Catalyst Changeout Crews | GEMBA Industrial',
-      bg: 'Реакторни екипи — подмяна на катализатори | ГЕМБА Индустриални',
-      es: 'Equipos de reactor — cambio de catalizadores | GEMBA Industrial',
-    },
-    description: {
-      en: 'Certified BA reactor technicians supplied to contractors across Europe: catalyst changeout, unloading, screening, sock and dense loading, vessel internals and box-up.',
-      bg: 'Сертифицирани BA реакторни техници за изпълнители в цяла Европа: подмяна на катализатори, разтоварване, пресяване, ръкавно и плътно зареждане, вътрешни устройства и затваряне.',
-      es: 'Técnicos de reactor certificados para contratistas en toda Europa: cambio de catalizador, descarga, cribado, carga por manga y densa, internos y cierre.',
-    },
-    priority: 0.9,
-  },
-  'services/reactor-oversight': {
-    pathSuffix: '/services/reactor-oversight',
-    title: {
-      en: "Reactor Oversight — Owner's Site Representation | GEMBA Industrial",
-      bg: 'Реакторен надзор — представителство на собственика | ГЕМБА Индустриални',
-      es: 'Supervisión de reactores — representación del propietario | GEMBA Industrial',
-    },
-    description: {
-      en: 'Independent owner\'s site representation for reactors, catalyst vessels, columns and reformers. Two representatives day and night, from shutdown to start-up, reporting daily in writing on every contractor.',
-      bg: 'Независимо представителство на собственика за реактори, катализаторни съдове, колони и реформери. Двама представители ден и нощ, от спирането до пускането, с ежедневен писмен доклад за всеки изпълнител.',
-      es: 'Representación independiente del propietario para reactores, recipientes de catalizador, columnas y reformadores. Dos representantes de día y de noche, de la parada al arranque, con informe diario por escrito.',
-    },
-    priority: 0.9,
-  },
-  'track-record': {
-    pathSuffix: '/track-record',
-    title: {
-      en: 'Track Record — Projects at Shell, ExxonMobil, BP, Neste, ORLEN | GEMBA Industrial',
-      bg: 'Опит — Проекти в Shell, ExxonMobil, BP, Neste, ORLEN | ГЕМБА Индустриални',
-      es: 'Experiencia — Proyectos en Shell, ExxonMobil, BP, Neste, ORLEN | GEMBA Industrial',
-    },
-    description: {
-      en: 'Where we have worked: reactor and catalyst changeout projects at Europe\'s largest refineries over the past 10+ years.',
-      bg: 'Къде сме работили: проекти за реактори и подмяна на катализатори в най-големите рафинерии в Европа през последните 10+ години.',
-      es: 'Dónde hemos trabajado: proyectos de reactor y cambio de catalizadores en las mayores refinerías de Europa.',
-    },
-  },
-  about: {
-    pathSuffix: '/about',
-    title: {
-      en: 'About GEMBA Industrial — 10+ Years of Refinery Expertise',
-      bg: 'За ГЕМБА Индустриални — 10+ години рафинериен опит',
-      es: 'Sobre GEMBA Industrial — Más de 10 años de experiencia en refinerías',
-    },
-    description: {
-      en: 'GEMBA Industrial Services is a specialist reactor and catalyst changeout contractor based in Varna, Bulgaria, operating across Europe.',
-      bg: 'ГЕМБА Индустриални услуги е специализиран изпълнител за реактори и подмяна на катализатори със седалище във Варна, България.',
-      es: 'GEMBA Industrial Services es un contratista especializado en reactores y cambio de catalizadores con sede en Varna, Bulgaria.',
-    },
-  },
-  blog: {
-    pathSuffix: '/blog',
-    title: {
-      en: 'Blog — Insights on Refinery Operations & Safety | GEMBA Industrial',
-      bg: 'Блог — Анализи за рафинерийни операции и безопасност | ГЕМБА Индустриални',
-      es: 'Blog — Análisis sobre operaciones de refinería y seguridad | GEMBA Industrial',
-    },
-    description: {
-      en: 'Insights on industrial services, refinery turnarounds, catalyst changeout operations and HSE best practice.',
-      bg: 'Анализи за индустриални услуги, рафинерийни престои, подмяна на катализатори и HSE добри практики.',
-      es: 'Análisis sobre servicios industriales, paradas de refinería, cambio de catalizadores y mejores prácticas de HSE.',
-    },
-  },
-  team: {
-    pathSuffix: '/team',
-    title: {
-      en: 'Team — Meet the Leadership & Crew | GEMBA Industrial',
-      bg: 'Екип — Запознайте се с ръководството и екипа | ГЕМБА Индустриални',
-      es: 'Equipo — Conoce al liderazgo y la tripulación | GEMBA Industrial',
-    },
-    description: {
-      en: 'Meet the leadership and crew behind GEMBA Industrial Services.',
-      bg: 'Запознайте се с ръководството и екипа на ГЕМБА Индустриални услуги.',
-      es: 'Conoce al liderazgo y la tripulación de GEMBA Industrial Services.',
-    },
-  },
-  careers: {
-    pathSuffix: '/careers',
-    title: {
-      en: 'Careers — Reactor Technician Positions Across Europe | GEMBA Industrial',
-      bg: 'Кариери — Позиции за реакторни техници в Европа | ГЕМБА Индустриални',
-      es: 'Carreras — Puestos de técnico de reactor en Europa | GEMBA Industrial',
-    },
-    description: {
-      en: 'Join our crew. We are hiring reactor technicians and BA specialists for catalyst changeout projects across Europe.',
-      bg: 'Присъединете се към нашия екип. Наемаме реакторни техници и BA специалисти за проекти в цяла Европа.',
-      es: 'Únete a nuestro equipo. Buscamos técnicos de reactor y especialistas en BA para proyectos en toda Europa.',
-    },
-  },
-  availability: {
-    pathSuffix: '/availability',
-    title: {
-      en: 'Availability — When Our Reactor Crew Is Free | GEMBA Industrial',
-      bg: 'Наличност — Кога екипът ни е свободен | ГЕМБА Индустриални',
-      es: 'Disponibilidad — Cuándo está libre nuestro equipo | GEMBA Industrial',
-    },
-    description: {
-      en: 'Live availability calendar for our four-man reactor and catalyst changeout crew. Check free windows and reserve dates for your turnaround.',
-      bg: 'Актуален календар с наличността на нашия четиричленен екип за реактори и подмяна на катализатори. Вижте свободните прозорци и запазете дати.',
-      es: 'Calendario de disponibilidad de nuestro equipo de cuatro técnicos de reactor y cambio de catalizadores. Consulte ventanas libres y reserve fechas.',
-    },
-  },
-  contact: {
-    pathSuffix: '/contact',
-    title: {
-      en: 'Contact — Reactor & Catalyst Changeout Services | GEMBA Industrial',
-      bg: 'Контакти — Услуги за реактори и подмяна на катализатори | ГЕМБА Индустриални',
-      es: 'Contacto — Servicios de reactor y cambio de catalizadores | GEMBA Industrial',
-    },
-    description: {
-      en: 'Get in touch about reactor crews or independent oversight of your reactor turnaround. Varna, Bulgaria, working across Europe.',
-      bg: 'Свържете се с нас за реакторни екипи или независим надзор на реакторен ремонт. Варна, България, работим в цяла Европа.',
-      es: 'Contáctenos para equipos de reactor o supervisión independiente de paradas de reactores. Varna, Bulgaria, trabajamos en toda Europa.',
-    },
-  },
-};
+// Per-page title/description live in src/seo/pages.json — the SAME file the client-side
+// SEOHead reads, so a client-side navigation can never swap in different meta. (2026-12-05)
+const pages = require('./src/seo/pages.json');
 
 // A post exists in a locale only if <slug>.<lang>.md is on disk. Without this the
 // prerenderer emits a translated <title> over an English body and tells Google the
@@ -217,7 +72,19 @@ function escapeAttr(s) {
   return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 }
 
-function renderHead({ lang, canonicalPath, title, description, hreflangBase, article, langs, noindex }) {
+const OG_LOCALE = { en: 'en_US', bg: 'bg_BG', es: 'es_ES' };
+
+// Share card for a static page: public/og/<lang>/<page>.png, 1200×630, made by
+// scripts/generate-og-images.mjs. Falls back to the home card of the same language.
+function ogCardFor(pageKey, lang) {
+  const name = (pageKey === 'home' ? 'home' : pageKey.replace(/\//g, '-'));
+  for (const rel of [`/og/${lang}/${name}.png`, `/og/${lang}/home.png`, `/og/en/home.png`]) {
+    if (fs.existsSync(path.join(__dirname, 'public', rel))) return { url: rel, width: 1200, height: 630, type: 'image/png' };
+  }
+  return null;
+}
+
+function renderHead({ lang, canonicalPath, title, description, hreflangBase, article, langs, noindex, image }) {
   const canonical = `${BASE_URL}${canonicalPath}`;
   const altLangs = langs && langs.length ? langs : LANGS;
   const altLinks = altLangs.map(
@@ -229,10 +96,11 @@ function renderHead({ lang, canonicalPath, title, description, hreflangBase, art
     : '';
 
   const ogType = article ? 'article' : 'website';
-  const ogImage = article && article.hero
-    ? `${BASE_URL}${article.hero}`
-    : `${BASE_URL}/favicon.svg`;
-  const twitterCard = article && article.hero ? 'summary_large_image' : 'summary';
+  const ogImage = image ? `${BASE_URL}${image.url}` : '';
+  const localeAlternates = altLangs
+    .filter((l) => l !== lang)
+    .map((l) => `\n    <meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />`)
+    .join('');
 
   const articleMeta = article
     ? `
@@ -243,10 +111,13 @@ function renderHead({ lang, canonicalPath, title, description, hreflangBase, art
         .join('')}`
     : '';
 
-  const imageDims = article && article.hero
+  // Real pixel size of whatever image is declared — blog heroes are not 1200×630.
+  const imageMeta = image
     ? `
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:type" content="${image.type}" />
+    <meta property="og:image:width" content="${image.width}" />
+    <meta property="og:image:height" content="${image.height}" />
     <meta property="og:image:alt" content="${escapeAttr(title)}" />`
     : '';
 
@@ -254,7 +125,7 @@ function renderHead({ lang, canonicalPath, title, description, hreflangBase, art
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#4F46E5" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -270,15 +141,15 @@ ${xDefault}
     <meta property="og:type" content="${ogType}" />
     <meta property="og:url" content="${canonical}" />
     <meta property="og:title" content="${escapeAttr(title)}" />
-    <meta property="og:description" content="${escapeAttr(description)}" />
-    <meta property="og:image" content="${ogImage}" />${imageDims}
+    <meta property="og:description" content="${escapeAttr(description)}" />${imageMeta}
     <meta property="og:site_name" content="GEMBA Industrial Services" />
-    <meta property="og:locale" content="${lang === 'bg' ? 'bg_BG' : lang === 'es' ? 'es_ES' : 'en_US'}" />${articleMeta}
+    <meta property="og:locale" content="${OG_LOCALE[lang]}" />${localeAlternates}${articleMeta}
 
-    <meta name="twitter:card" content="${twitterCard}" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeAttr(title)}" />
-    <meta name="twitter:description" content="${escapeAttr(description)}" />
-    <meta name="twitter:image" content="${ogImage}" />`;
+    <meta name="twitter:description" content="${escapeAttr(description)}" />${image ? `
+    <meta name="twitter:image" content="${ogImage}" />
+    <meta name="twitter:image:alt" content="${escapeAttr(title)}" />` : ''}`;
 }
 
 // Extract scripts/styles block from original index.html (everything after </script> tags we want to keep at the bottom of head)
@@ -301,9 +172,11 @@ const jobPostingJsonLd = jsonLdBlocks.filter((b) => /"JobPosting"/.test(b));
 
 const assetsBlock = extractAssetsBlock(baseHtml);
 
-function buildHtml({ lang, canonicalPath, title, description, hreflangBase, includeJobPosting, article, extraJsonLd, langs, noindex }) {
-  const head = renderHead({ lang, canonicalPath, title, description, hreflangBase, article, langs, noindex });
+function buildHtml({ lang, canonicalPath, title, description, hreflangBase, includeJobPosting, article, extraJsonLd, langs, noindex, image, bodyHtml }) {
+  const head = renderHead({ lang, canonicalPath, title, description, hreflangBase, article, langs, noindex, image });
   const ld = [...commonJsonLd, ...(includeJobPosting ? jobPostingJsonLd : []), ...(extraJsonLd || [])].join('\n    ');
+  // #root carries the server-rendered page (entry-server.jsx), so the HTML has the real
+  // text and internal links without JavaScript. (2026-12-05)
   return `<!doctype html>
 <html lang="${lang}">
   <head>
@@ -314,7 +187,7 @@ ${head}
     ${assetsBlock}
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">${bodyHtml || ''}</div>
   </body>
 </html>
 `;
@@ -395,59 +268,177 @@ function buildExtraJsonLd(pageKey, lang, canonicalPath, pageCfg) {
   return out;
 }
 
-console.log('Prerendering per-route HTML...');
+function breadcrumb(lang, items) {
+  const tr = i18nStrings[lang] || {};
+  return ldBlock({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: (tr.nav && tr.nav.home) || 'Home', item: `${BASE_URL}/${lang}` },
+      ...items.map((it, i) => ({ '@type': 'ListItem', position: i + 2, name: it.name, item: `${BASE_URL}${it.path}` })),
+    ],
+  });
+}
 
-// Static pages
-for (const [pageKey, pageCfg] of Object.entries(pages)) {
-  for (const lang of LANGS) {
-    const canonicalPath = `/${lang}${pageCfg.pathSuffix}`;
-    const hreflangBase = pageCfg.pathSuffix;
-    const html = buildHtml({
-      lang,
-      canonicalPath,
-      title: pageCfg.title[lang],
-      description: pageCfg.description[lang],
-      hreflangBase,
-      includeJobPosting: pageKey === 'careers',
-      extraJsonLd: buildExtraJsonLd(pageKey, lang, canonicalPath, pageCfg),
-    });
-    writePage(canonicalPath, html);
+// Short page name for breadcrumbs: the part of the title before " — " / " | ".
+const shortName = (t) => String(t).split(/\s+[—|]\s+/)[0];
+
+// BlogPosting + FAQ from the post's schema sidecar (<slug>.schema.json), which used to be
+// injected only after JavaScript by BlogPost.jsx. Headline/description follow the page
+// language; the FAQ is attached only to the English page, the language it is written in.
+function blogJsonLd(post, lang, canonicalPath, title, excerpt) {
+  const out = [];
+  const sidecarPath = path.join(__dirname, 'content', 'blog', `${post.slug}.schema.json`);
+  let sidecar = null;
+  if (fs.existsSync(sidecarPath)) {
+    try { sidecar = JSON.parse(fs.readFileSync(sidecarPath, 'utf-8')); } catch (e) { sidecar = null; }
+  }
+  const article = Object.assign({}, sidecar && sidecar.articleSchema ? sidecar.articleSchema : {
+    '@context': 'https://schema.org',
+    author: { '@type': 'Organization', name: post.author || 'GEMBA Industrial Services', url: BASE_URL },
+    publisher: { '@type': 'Organization', name: 'GEMBA Industrial Services', url: BASE_URL },
+  });
+  Object.assign(article, {
+    '@type': 'BlogPosting',
+    headline: title,
+    description: excerpt,
+    inLanguage: lang,
+    url: `${BASE_URL}${canonicalPath}`,
+    mainEntityOfPage: `${BASE_URL}${canonicalPath}`,
+    datePublished: post.date,
+    dateModified: post.lastUpdated || post.date,
+  });
+  if (post.hero) article.image = `${BASE_URL}${post.hero}`;
+  out.push(ldBlock(article));
+  if (lang === 'en' && sidecar && sidecar.faqSchema) out.push(ldBlock(sidecar.faqSchema));
+  const tr = i18nStrings[lang] || {};
+  out.push(breadcrumb(lang, [
+    { name: (tr.nav && tr.nav.blog) || 'Blog', path: `/${lang}/blog` },
+    { name: title, path: canonicalPath },
+  ]));
+  return out;
+}
+
+// Real pixel size of a blog hero (they are 1200×800, 1600×1067 … — not 1200×630).
+async function heroImage(hero) {
+  if (!hero) return null;
+  const file = path.join(__dirname, 'public', hero);
+  if (!fs.existsSync(file)) return null;
+  try {
+    const sharp = require('sharp');
+    const m = await sharp(file).metadata();
+    return { url: hero, width: m.width, height: m.height, type: `image/${m.format === 'jpeg' ? 'jpeg' : m.format}` };
+  } catch (e) {
+    return null;
   }
 }
 
-// Blog posts
-for (const post of blogPosts) {
-  const postLangs = localesForPost(post.slug);
-  for (const lang of LANGS) {
-    const translated = postLangs.includes(lang);
-    const canonicalPath = `/${lang}/blog/${post.slug}`;
-    const hreflangBase = `/blog/${post.slug}`;
-    const title = post.title?.[lang] || post.title?.en || post.slug;
-    const excerpt = post.excerpt?.[lang] || post.excerpt?.en || '';
-    const html = buildHtml({
-      lang,
-      canonicalPath,
-      title: `${title} | GEMBA Industrial`,
-      description: excerpt,
-      hreflangBase,
-      includeJobPosting: false,
-      langs: postLangs,
-      noindex: !translated,
-      article: {
-        hero: post.hero || null,
-        publishedAt: post.date,
-        modifiedAt: post.lastUpdated || post.date,
-        author: post.author,
-        tags: post.tags || [],
-      },
-    });
-    writePage(canonicalPath, html);
-  }
+// ---- llms-full.txt: llms.txt + the plain text of every English page, built from the same
+// server render that goes into the HTML, so it cannot drift from the site. ----
+function htmlToText(html) {
+  const main = (html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [null, html])[1];
+  return main
+    .replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, '')
+    .replace(/<br\s*\/?>/g, '\n')
+    .replace(/<\/(p|h[1-6]|li|div|section|article|header|tr|dt|dd)>/g, '\n')
+    .replace(/<li[^>]*>/g, '- ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ')
+    .split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean)
+    .filter((l, i, arr) => l !== arr[i - 1])
+    .join('\n');
 }
 
-// Root redirect HTML — serves only if Apache rewrite doesn't handle it.
-// Uses meta refresh + canonical to /en so Google treats /en as canonical for the root.
-const rootHtml = `<!doctype html>
+async function main() {
+  // The SSR bundle is built by `vite build --ssr src/entry-server.jsx --outDir .ssr-build`.
+  const ssrEntry = path.join(__dirname, '.ssr-build', 'entry-server.js');
+  if (!fs.existsSync(ssrEntry)) {
+    throw new Error('.ssr-build/entry-server.js missing — run `npm run build` (it builds the SSR bundle).');
+  }
+  const { render } = await import(require('url').pathToFileURL(ssrEntry).href);
+
+  console.log('Prerendering per-route HTML...');
+  const llmsSections = [];
+
+  // Static pages
+  for (const [pageKey, pageCfg] of Object.entries(pages)) {
+    for (const lang of LANGS) {
+      const canonicalPath = `/${lang}${pageCfg.pathSuffix}`;
+      const hreflangBase = pageCfg.pathSuffix;
+      const bodyHtml = await render(canonicalPath, lang);
+      const extra = buildExtraJsonLd(pageKey, lang, canonicalPath, pageCfg);
+      if (pageKey !== 'home' && !pageKey.startsWith('services/')) {
+        extra.push(breadcrumb(lang, [{ name: shortName(pageCfg.title[lang]), path: canonicalPath }]));
+      }
+      const html = buildHtml({
+        lang,
+        canonicalPath,
+        title: pageCfg.title[lang],
+        description: pageCfg.description[lang],
+        hreflangBase,
+        includeJobPosting: pageKey === 'careers',
+        extraJsonLd: extra,
+        image: ogCardFor(pageKey, lang),
+        bodyHtml,
+      });
+      writePage(canonicalPath, html);
+      if (lang === 'en') {
+        llmsSections.push(`## ${pageCfg.title.en}\nURL: ${BASE_URL}${canonicalPath}\n\n${htmlToText(bodyHtml)}\n`);
+      }
+    }
+  }
+
+  // Blog posts
+  for (const post of blogPosts) {
+    const postLangs = localesForPost(post.slug);
+    const hero = await heroImage(post.hero);
+    for (const lang of LANGS) {
+      const translated = postLangs.includes(lang);
+      const canonicalPath = `/${lang}/blog/${post.slug}`;
+      const hreflangBase = `/blog/${post.slug}`;
+      const title = post.title?.[lang] || post.title?.en || post.slug;
+      const excerpt = post.excerpt?.[lang] || post.excerpt?.en || '';
+      const mdLang = translated ? lang : 'en';
+      const mdPath = path.join(__dirname, 'content', 'blog', `${post.slug}.${mdLang}.md`);
+      const blogMd = fs.existsSync(mdPath) ? fs.readFileSync(mdPath, 'utf-8') : '';
+      const bodyHtml = await render(canonicalPath, lang, { blogMd, blogMdLang: mdLang });
+      const html = buildHtml({
+        lang,
+        canonicalPath,
+        title: `${title} | GEMBA Industrial`,
+        description: excerpt,
+        hreflangBase,
+        includeJobPosting: false,
+        langs: postLangs,
+        noindex: !translated,
+        image: hero || ogCardFor('blog', lang),
+        extraJsonLd: blogJsonLd(post, lang, canonicalPath, title, excerpt),
+        article: {
+          publishedAt: post.date,
+          modifiedAt: post.lastUpdated || post.date,
+          author: post.author,
+          tags: post.tags || [],
+        },
+        bodyHtml,
+      });
+      writePage(canonicalPath, html);
+    }
+  }
+
+  // llms-full.txt
+  const llms = fs.readFileSync(path.join(__dirname, 'public', 'llms.txt'), 'utf-8').trim();
+  const postsList = [...blogPosts]
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+    .map((p) => `- ${p.title?.en || p.slug} (${p.date}) — ${BASE_URL}/en/blog/${p.slug}\n  ${p.excerpt?.en || ''}`)
+    .join('\n');
+  const full = `${llms}\n\n---\n\n# Full text of the site pages (English)\n\nGenerated at build time from the same render that produces the HTML pages. Bulgarian and Spanish versions are at /bg/ and /es/.\n\n${llmsSections.join('\n')}\n## Blog posts\n\n${postsList}\n`;
+  fs.writeFileSync(path.join(distDir, 'llms-full.txt'), full);
+  console.log(`  wrote llms-full.txt (${full.length} chars)`);
+
+  // Root redirect HTML — serves only if Apache rewrite doesn't handle it.
+  // Uses meta refresh + canonical to /en so Google treats /en as canonical for the root.
+  const rootHtml = `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -462,7 +453,12 @@ const rootHtml = `<!doctype html>
   </body>
 </html>
 `;
-fs.writeFileSync(path.join(distDir, 'index.html'), rootHtml);
-console.log('  wrote index.html (root redirect shim)');
+  fs.writeFileSync(path.join(distDir, 'index.html'), rootHtml);
+  console.log('  wrote index.html (root redirect shim)');
+  console.log('Done.');
+}
 
-console.log('Done.');
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

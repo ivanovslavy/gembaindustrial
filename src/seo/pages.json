@@ -1,0 +1,145 @@
+{
+  "home": {
+    "pathSuffix": "",
+    "title": {
+      "en": "GEMBA Industrial Services — Reactor & Catalyst Changeout Specialists",
+      "bg": "ГЕМБА Индустриални услуги — Специалисти по реактори и катализатори",
+      "es": "GEMBA Industrial — Especialistas en reactores y cambio de catalizadores"
+    },
+    "description": {
+      "en": "Specialist reactor technician and catalyst changeout crews across Europe. 10+ years at Shell, ExxonMobil, BP, Neste, ORLEN. SCC/VCA certified. Varna, Bulgaria.",
+      "bg": "Специализирани реакторни техници и екипи за подмяна на катализатори в цяла Европа. 10+ години опит в Shell, ExxonMobil, BP, Neste, ORLEN.",
+      "es": "Técnicos de reactor y equipos de cambio de catalizadores en toda Europa. Más de 10 años en Shell, ExxonMobil, BP, Neste, ORLEN."
+    }
+  },
+  "services": {
+    "pathSuffix": "/services",
+    "title": {
+      "en": "Services — Reactor Technicians & Catalyst Changeout | GEMBA Industrial",
+      "bg": "Услуги — Реакторни техници и подмяна на катализатори | ГЕМБА Индустриални",
+      "es": "Servicios — Técnicos de reactor y cambio de catalizadores | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Reactor technician services, catalyst changeout, safety & HSE compliance, specialist personnel supply, refinery turnaround supervision.",
+      "bg": "Реакторни техници, подмяна на катализатори, безопасност и HSE съответствие, специализиран персонал, надзор на рафинерийни престои.",
+      "es": "Servicios de técnicos de reactor, cambio de catalizadores, seguridad y HSE, suministro de personal especializado."
+    }
+  },
+  "services/reactor-crews": {
+    "pathSuffix": "/services/reactor-crews",
+    "title": {
+      "en": "Reactor Crew Services — Catalyst Changeout Crews | GEMBA Industrial",
+      "bg": "Реакторни екипи — подмяна на катализатори | ГЕМБА Индустриални",
+      "es": "Equipos de reactor — cambio de catalizadores | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Certified BA reactor technicians supplied to contractors across Europe: catalyst changeout, unloading, screening, sock and dense loading, vessel internals and box-up.",
+      "bg": "Сертифицирани BA реакторни техници за изпълнители в цяла Европа: подмяна на катализатори, разтоварване, пресяване, ръкавно и плътно зареждане, вътрешни устройства и затваряне.",
+      "es": "Técnicos de reactor certificados para contratistas en toda Europa: cambio de catalizador, descarga, cribado, carga por manga y densa, internos y cierre."
+    }
+  },
+  "services/reactor-oversight": {
+    "pathSuffix": "/services/reactor-oversight",
+    "title": {
+      "en": "Reactor Oversight — Owner's Site Representation | GEMBA Industrial",
+      "bg": "Реакторен надзор — представителство на собственика | ГЕМБА Индустриални",
+      "es": "Supervisión de reactores — representación del propietario | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Independent owner's site representation for reactors, catalyst vessels, columns and reformers. Two representatives day and night, from shutdown to start-up, reporting daily in writing on every contractor.",
+      "bg": "Независимо представителство на собственика за реактори, катализаторни съдове, колони и реформери. Двама представители ден и нощ, от спирането до пускането, с ежедневен писмен доклад за всеки изпълнител.",
+      "es": "Representación independiente del propietario para reactores, recipientes de catalizador, columnas y reformadores. Dos representantes de día y de noche, de la parada al arranque, con informe diario por escrito."
+    }
+  },
+  "track-record": {
+    "pathSuffix": "/track-record",
+    "title": {
+      "en": "Track Record — Projects at Shell, ExxonMobil, BP, Neste, ORLEN | GEMBA Industrial",
+      "bg": "Опит — Проекти в Shell, ExxonMobil, BP, Neste, ORLEN | ГЕМБА Индустриални",
+      "es": "Experiencia — Proyectos en Shell, ExxonMobil, BP, Neste, ORLEN | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Where we have worked: reactor and catalyst changeout projects at Europe's largest refineries over the past 10+ years.",
+      "bg": "Къде сме работили: проекти за реактори и подмяна на катализатори в най-големите рафинерии в Европа през последните 10+ години.",
+      "es": "Dónde hemos trabajado: proyectos de reactor y cambio de catalizadores en las mayores refinerías de Europa."
+    }
+  },
+  "about": {
+    "pathSuffix": "/about",
+    "title": {
+      "en": "About GEMBA Industrial — 10+ Years of Refinery Expertise",
+      "bg": "За ГЕМБА Индустриални — 10+ години рафинериен опит",
+      "es": "Sobre GEMBA Industrial — Más de 10 años de experiencia en refinerías"
+    },
+    "description": {
+      "en": "GEMBA Industrial Services is a specialist reactor and catalyst changeout contractor based in Varna, Bulgaria, operating across Europe.",
+      "bg": "ГЕМБА Индустриални услуги е специализиран изпълнител за реактори и подмяна на катализатори със седалище във Варна, България.",
+      "es": "GEMBA Industrial Services es un contratista especializado en reactores y cambio de catalizadores con sede en Varna, Bulgaria."
+    }
+  },
+  "blog": {
+    "pathSuffix": "/blog",
+    "title": {
+      "en": "Blog — Insights on Refinery Operations & Safety | GEMBA Industrial",
+      "bg": "Блог — Анализи за рафинерийни операции и безопасност | ГЕМБА Индустриални",
+      "es": "Blog — Análisis sobre operaciones de refinería y seguridad | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Insights on industrial services, refinery turnarounds, catalyst changeout operations and HSE best practice.",
+      "bg": "Анализи за индустриални услуги, рафинерийни престои, подмяна на катализатори и HSE добри практики.",
+      "es": "Análisis sobre servicios industriales, paradas de refinería, cambio de catalizadores y mejores prácticas de HSE."
+    }
+  },
+  "team": {
+    "pathSuffix": "/team",
+    "title": {
+      "en": "Team — Meet the Leadership & Crew | GEMBA Industrial",
+      "bg": "Екип — Запознайте се с ръководството и екипа | ГЕМБА Индустриални",
+      "es": "Equipo — Conoce al liderazgo y la tripulación | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Meet the leadership and crew behind GEMBA Industrial Services.",
+      "bg": "Запознайте се с ръководството и екипа на ГЕМБА Индустриални услуги.",
+      "es": "Conoce al liderazgo y la tripulación de GEMBA Industrial Services."
+    }
+  },
+  "careers": {
+    "pathSuffix": "/careers",
+    "title": {
+      "en": "Careers — Reactor Technician Positions Across Europe | GEMBA Industrial",
+      "bg": "Кариери — Позиции за реакторни техници в Европа | ГЕМБА Индустриални",
+      "es": "Carreras — Puestos de técnico de reactor en Europa | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Join our crew. We are hiring reactor technicians and BA specialists for catalyst changeout projects across Europe.",
+      "bg": "Присъединете се към нашия екип. Наемаме реакторни техници и BA специалисти за проекти в цяла Европа.",
+      "es": "Únete a nuestro equipo. Buscamos técnicos de reactor y especialistas en BA para proyectos en toda Europa."
+    }
+  },
+  "availability": {
+    "pathSuffix": "/availability",
+    "title": {
+      "en": "Availability — When Our Reactor Crew Is Free | GEMBA Industrial",
+      "bg": "Наличност — Кога екипът ни е свободен | ГЕМБА Индустриални",
+      "es": "Disponibilidad — Cuándo está libre nuestro equipo | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Live availability calendar for our four-man reactor and catalyst changeout crew. Check free windows and reserve dates for your turnaround.",
+      "bg": "Актуален календар с наличността на нашия четиричленен екип за реактори и подмяна на катализатори. Вижте свободните прозорци и запазете дати.",
+      "es": "Calendario de disponibilidad de nuestro equipo de cuatro técnicos de reactor y cambio de catalizadores. Consulte ventanas libres y reserve fechas."
+    }
+  },
+  "contact": {
+    "pathSuffix": "/contact",
+    "title": {
+      "en": "Contact — Reactor & Catalyst Changeout Services | GEMBA Industrial",
+      "bg": "Контакти — Услуги за реактори и подмяна на катализатори | ГЕМБА Индустриални",
+      "es": "Contacto — Servicios de reactor y cambio de catalizadores | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Get in touch about reactor crews or independent oversight of your reactor turnaround. Varna, Bulgaria, working across Europe.",
+      "bg": "Свържете се с нас за реакторни екипи или независим надзор на реакторен ремонт. Варна, България, работим в цяла Европа.",
+      "es": "Contáctenos para equipos de reactor o supervisión independiente de paradas de reactores. Varna, Bulgaria, trabajamos en toda Europa."
+    }
+  }
+}

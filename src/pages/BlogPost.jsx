@@ -1,7 +1,7 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useContext } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Helmet } from 'react-helmet-async';
+import { PrerenderContext } from '../components/PrerenderContext';
 import { marked } from 'marked';
 import posts from '../../content/blog/posts.json';
 
@@ -21,23 +21,20 @@ function stripLeadingHeroImage(md) {
   return md.replace(/^\s*!\[[^\]]*\]\([^)]+\)\s*\n+(\*[^\n]+\*\s*\n+)?/, '');
 }
 
-// Eagerly-imported JSON schema sidecars keyed by filename.
-// Vite bundles them at build time; safe no-op for posts without a sidecar.
-const schemaModules = import.meta.glob('/content/blog/*.schema.json', { eager: true });
 
 export default function BlogPost() {
   const { slug, lang } = useParams();
   const { i18n } = useTranslation();
-  const [content, setContent] = useState('');
-  const [loading, setLoading] = useState(true);
-  const [contentLang, setContentLang] = useState('en');
+  // During the build-time prerender the markdown body is handed in, so the static HTML
+  // carries the whole article. In the browser it is still loaded lazily below.
+  const prerendered = useContext(PrerenderContext);
+  const [content, setContent] = useState(() => prerendered.blogMd ? stripFrontmatter(prerendered.blogMd) : '');
+  const [loading, setLoading] = useState(() => !prerendered.blogMd);
+  const [contentLang, setContentLang] = useState(() => prerendered.blogMdLang || 'en');
 
   const post = posts.find(p => p.slug === slug);
   const currentLang = lang || i18n.language || 'en';
 
-  // Optional structured-data sidecar (shape: { articleSchema, faqSchema })
-  const schemaKey = `/content/blog/${slug}.schema.json`;
-  const schemaSidecar = schemaModules[schemaKey]?.default || schemaModules[schemaKey] || null;
 
   useEffect(() => {
     if (!post) {
@@ -95,31 +92,8 @@ export default function BlogPost() {
 
   return (
     <>
-      <Helmet>
-        <title>{`${title} — GEMBA Industrial Blog`}</title>
-        <meta name="description" content={excerpt} />
-        <meta property="og:title" content={title} />
-        <meta property="og:description" content={excerpt} />
-        <meta property="og:type" content="article" />
-        {post.hero && <meta property="og:image" content={`https://gembaindustrial.com${post.hero}`} />}
-        {post.hero && <meta property="og:image:width" content="1200" />}
-        {post.hero && <meta property="og:image:height" content="630" />}
-        <meta property="article:published_time" content={post.date} />
-        <meta property="article:author" content={post.author} />
-        {post.tags.map(tag => (
-          <meta key={tag} property="article:tag" content={tag} />
-        ))}
-        {schemaSidecar?.articleSchema && (
-          <script type="application/ld+json">
-            {JSON.stringify(schemaSidecar.articleSchema)}
-          </script>
-        )}
-        {schemaSidecar?.faqSchema && (
-          <script type="application/ld+json">
-            {JSON.stringify(schemaSidecar.faqSchema)}
-          </script>
-        )}
-      </Helmet>
+      {/* <head> tags (title, description, OpenGraph, BlogPosting/FAQ JSON-LD) come from the
+          prerendered HTML — prerender.cjs reads the same posts.json and schema sidecar. */}
 
       <article className="max-w-3xl mx-auto px-4 py-16">
         {/* Back link */}
