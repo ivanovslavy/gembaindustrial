@@ -340,6 +340,7 @@ function htmlToText(html) {
   return main
     .replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, '')
     .replace(/<br\s*\/?>/g, '\n')
+    .replace(/<\/(span|a|strong|em|b|button)>/g, '$& ')
     .replace(/<\/(p|h[1-6]|li|div|section|article|header|tr|dt|dd)>/g, '\n')
     .replace(/<li[^>]*>/g, '- ')
     .replace(/<[^>]+>/g, '')
