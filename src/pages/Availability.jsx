@@ -13,9 +13,9 @@ const PERIODS = [
   { from: '2026-04-26', to: '2026-06-10', status: 'booked' },
   { from: '2026-08-26', to: '2026-09-03', status: 'booked' },
   { from: '2026-09-04', to: '2026-09-06', status: 'unavailable' },
-  { from: '2026-09-07', to: '2026-09-28', status: 'booked' },
-  { from: '2026-09-29', to: '2026-09-30', status: 'unavailable' },
-  { from: '2026-10-01', to: '2026-11-30', status: 'booked' },
+  { from: '2026-09-07', to: '2026-10-04', status: 'booked' },
+  { from: '2026-10-05', to: '2026-10-15', status: 'unavailable' },
+  { from: '2026-10-16', to: '2026-11-30', status: 'booked' },
   { from: '2026-12-01', to: '2026-12-31', status: 'unavailable' },
   { from: '2027-02-15', to: '2027-03-14', status: 'booked' },
 ];
