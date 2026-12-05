@@ -1,88 +1,59 @@
-![Vista nocturna de un complejo químico: estructuras de proceso iluminadas, columnas altas, dos silos cilíndricos y vapor saliendo de una chimenea frente a colinas oscuras.](/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero.jpg)
+![Complejo de refinería de noche con columnas iluminadas, estructuras de proceso y vapor saliendo de una chimenea, el tipo de unidad donde el equipo de reactores de una parada de refinería sigue trabajando cuando empieza el arranque](/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero.jpg)
 
 *Imagen: PilMo Kang en Unsplash.*
 
-Hacia las 14:45 del miércoles 26 de noviembre de 2026, seis trabajadores de una contratista colocaban aislamiento sobre un equipo dentro de la unidad de hidrocraqueo de la refinería de Bangchak en Phra Khanong, Bangkok. Trabajo rutinario. A unos 20 metros, los operadores llevaban hora y media reiniciando la unidad.
+¿Dónde debe estar el equipo de reactores de una parada de refinería cuando la unidad de al lado arranca? Los últimos días de la parada se solapan con las primeras horas del arranque: el reactor está cargado, las bocas de hombre se están cerrando, el vacío y las cribas se desmontan y, a veinte metros, los operadores suben presión. Un incendio en Bangkok en noviembre de 2026 muestra que el arranque decide quién está junto al equipo, diga lo que diga el permiso.
 
-Entonces reventó un intercambiador de calor. Salió gas, encontró una fuente de ignición y la explosión agrietó techos de casas al otro lado del río. Los seis contratistas acabaron en el hospital, junto con un empleado de Bangchak. El 29 de noviembre, uno de los contratistas murió.
+## Qué pasó en la refinería de Bangchak
 
-Nadie de esa cuadrilla de aislamiento tocó el intercambiador. Bangchak lo ha dicho, y no hay motivo para dudarlo. Precisamente por eso esta historia importa a cualquiera que mande cuadrillas a una refinería en marcha.
+El 26 de noviembre de 2026, poco antes de las 15:00, se rompió un intercambiador de calor en la unidad de hidrocraqueo de la refinería de Bangchak en Phra Khanong. Los operadores llevaban unos 90 minutos en una etapa del arranque, manteniendo la presión antes de pasar a la siguiente, tras una parada causada por un fallo eléctrico dos semanas antes. El gas se inflamó. Seis trabajadores de una contrata que colocaban aislamiento a unos 20 metros fueron hospitalizados junto con un empleado de la empresa; uno de los contratistas murió tres días después. El intercambiador tenía unos 17 años y había superado sus inspecciones programadas. Se ordenó mantener la refinería parada al menos hasta el 8 de enero de 2027. La causa raíz no se ha publicado.
 
-## Qué pasó
+Nadie de aquel equipo de aislamiento había tocado el intercambiador. Esa es la cuestión.
 
-La refinería de Bangchak en Phra Khanong procesa unos 120.000 barriles al día, cerca de una décima parte de la capacidad de refino de Tailandia, y está dentro de la ciudad, junto a Sukhumvit Soi 62. La unidad implicada era el hidrocraqueador, la unidad que usa hidrógeno a alta presión y temperatura para convertir crudo pesado en diésel más limpio. Un intercambiador de calor es la carcasa de acero con haz de tubos que transfiere calor entre dos corrientes de proceso. En un hidrocraqueador, esas corrientes llevan hidrógeno e hidrocarburos a presiones capaces de aplastar un coche.
+## Por qué el arranque es la hora más peligrosa de la unidad
 
-La secuencia, tal como la ha descrito la empresa:
+Una unidad en marcha estable está tranquila. En el arranque no: las temperaturas y presiones oscilan, las bridas y los haces tubulares se dilatan a distinto ritmo y el hidrógeno entra en un acero que ha estado frío. Si un equipo tiene un punto débil, es entonces cuando aparece.
 
-- Unas dos semanas antes del incendio, la refinería detectó una avería en su sistema eléctrico interno. Las unidades se pararon y se inspeccionaron. No se encontró nada anormal.
-- El 26 de noviembre, los equipos ejecutaban lo que Bangchak llamó un reinicio estándar. En palabras del [Thai Examiner](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/) sobre la rueda de prensa de la empresa: "Los ingenieros mantenían la presión dentro del sistema antes de pasar a la siguiente etapa operativa." Ese paso suele llevar unas dos horas.
-- "En cambio, el equipo reventó aproximadamente 90 minutos después de iniciada la operación." La sala de control vio una caída rápida de presión y una alarma de "Pressure Low" (presión baja). El gas se encendió.
-- Los bomberos lo controlaron en unos 30 minutos, lejos del parque de tanques.
+En su informe sobre la rotura de un intercambiador en Tesoro Anacortes en 2010, donde murieron siete personas mientras se devolvía al servicio una batería de intercambiadores, el Chemical Safety Board (CSB) estadounidense calificó el arranque de trabajo no rutinario peligroso y citó datos según los cuales entre el 60 y el 75% de los accidentes graves en procesos continuos ocurren fuera de la marcha estable. Su conclusión: reducir al mínimo el número de personas expuestas durante el arranque.
 
-El intercambiador tenía unos 17 años y, según el directivo sénior de producción de la refinería, había superado sus inspecciones programadas sin señal de fallo. Los ingenieros del fabricante están revisando las cámaras. El Departamento de Obras Industriales ordenó que las cuatro unidades de refino permanezcan paradas al menos hasta el 8 de enero de 2027. La empresa estima los daños iniciales en unos 40.000 millones de baht (cerca de 1.200 millones de dólares).
+No decimos que el intercambiador de Bangkok fallara por el arranque. Eso lo dirán los metalúrgicos. El arranque decidió quién estaba a su lado.
 
-La causa raíz no se conoce.
+## Dónde se sitúa el equipo de reactores de una parada de refinería durante el arranque
 
-## Por qué importa desde la silla del contratista
+En un cambio de catalizador, el equipo de reactores suele estar entre los últimos contratistas en la planta. El reactor puede estar ya cerrado y entregado mientras el equipo vecino, o toda la unidad, se presuriza, se calienta o se purga. Tareas típicas del final y qué acordar en cada una:
 
-Reducido a lo esencial: una cuadrilla que hacía el trabajo de menor riesgo del tablero de permisos resultó herida por el equipo de mayor riesgo de la unidad, en la hora de mayor riesgo del mes.
+| Tarea de final de trabajo | Posición habitual | Qué acordar con operación |
+|---|---|---|
+| Cierre final de bocas de hombre y tubuladuras | En la cabeza o la falda del reactor | Termina antes de presurizar cualquier equipo conectado |
+| Desmovilizar vacío, cribas y tolvas | A nivel de suelo, dentro de la unidad | Los equipos salen de la planta o el trabajo para en la primera presurización |
+| Retirar la batería de aire respirable y las mangueras de nitrógeno | Junto al reactor | Líneas de nitrógeno y aire desconectadas y registradas antes del arranque |
+| Esperar la firma final | Caseta, contenedor o almacén | Ubicación fuera de la unidad, no «donde había sitio» |
 
-El aislamiento es "trabajo en frío". Sin chispas, sin apertura de líneas, sin entrada en recipientes. El permiso cubre la tarea y los pocos metros a su alrededor. Lo que casi nunca pregunta es: **¿en qué modo está la unidad ahora mismo?**
+Ninguna de estas tareas tiene que coincidir con el arranque. Coinciden porque el plan de desmovilización trata el arranque como asunto de otros.
 
-En régimen estable, una unidad de proceso es comparativamente tranquila. El arranque es distinto. Temperaturas y presiones oscilan, bridas y haces de tubos se dilatan a ritmos distintos, y el hidrógeno entra en acero que ha estado frío. Si un equipo tiene una debilidad, es entonces cuando se descubre.
-
-Es la conclusión central de la investigación de la Junta de Seguridad Química de EE. UU. (CSB) sobre la explosión de la refinería Tesoro Anacortes del 2 de abril de 2010 (informe CSB 2010-08-I-WA). Allí, un intercambiador de calor del hidrotratador de nafta reventó mientras los operadores volvían a poner en servicio un banco paralelo de intercambiadores tras su limpieza. Murieron siete personas. Varias estaban allí solo porque un supervisor había pedido manos extra para abrir válvulas a mano. La conclusión organizativa número 9 de la CSB dice:
-
-> "El arranque de los intercambiadores de calor del NHT era trabajo no rutinario peligroso. Se producían fugas de forma habitual que suponían peligros para los trabajadores que realizaban las actividades de arranque. Los análisis de riesgos de proceso (PHA) de la refinería fallaron repetidamente en asegurar que esos peligros estuvieran controlados y que el número de trabajadores expuestos a ellos se redujera al mínimo."
-
-El mismo informe cita datos del sector según los cuales "entre el 60 y el 75 % de los incidentes graves en procesos continuos ocurrieron durante modos de operación 'no rutinarios'", es decir, cualquier cosa distinta de la marcha estable.
-
-Para que quede claro: no decimos que el intercambiador de Bangchak fallara *por* el reinicio. Eso lo decidirán los metalúrgicos. Decimos que el reinicio decidió quién estaba de pie a su lado.
-
-![Densa red de tuberías de acero inoxidable y pequeños recipientes horizontales con bridas atornilladas, en blanco y negro, dentro de una unidad de proceso.](/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/mid.jpg)
+![Densa red de tuberías de acero inoxidable y pequeños recipientes horizontales con bridas atornilladas dentro de una unidad de proceso, equipos junto a los que pasa el equipo de reactores de una parada de refinería durante el cierre y la desmovilización](/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/mid.jpg)
 
 *Imagen: Ricardo Gomez Angel en Unsplash.*
 
-## Lo que el permiso no pregunta
+## Tres preguntas que el permiso no hace
 
-Imagínalo desde el lado del aislador. Charla de seguridad hecha. Permiso firmado. La prueba de gas en tu línea salió limpia. Seis estáis en un andamio envolviendo una tubería con chapa, porque el cronograma dice que el calorifugado tiene que estar puesto antes de que la unidad alcance temperatura.
+Un permiso de trabajo en frío cubre la tarea y unos metros alrededor, no el estado de la unidad. Tres preguntas cierran ese hueco:
 
-A veinte metros, en la sala de control, suena una alarma de "Pressure Low". No la oyes. Nadie le dijo a tu cuadrilla que la unidad se estaba presurizando, porque tu trabajo no tenía nada que ver con ese intercambiador.
+1. **¿En qué modo está la unidad durante este permiso?** Si algún equipo se va a arrancar, presurizar, calentar o conmutar durante el permiso, el equipo sale o quien emite el permiso deja por escrito por qué no hace falta.
+2. **¿Hay zona de exclusión para el arranque?** Los trabajos en caliente tienen un radio. El arranque también debería tenerlo, para todos los que no hacen falta en el propio arranque, no solo para quienes tocan el equipo vivo.
+3. **¿Quién avisa al equipo cuando cambia el plan?** La alarma de baja presión suena en una sala de control donde el equipo nunca entra. Acuerden una persona concreta que llame al jefe de equipo antes de cada paso del arranque.
 
-Una línea de la rueda de prensa sobre la que todo jefe de cuadrilla debería detenerse: "Los contratistas estaban a aproximadamente 20 metros del equipo que reventó. Estaban instalando aislamiento en una sección separada de maquinaria industrial."
+Un registro de inspección es una foto fija, no una promesa, y un contratista no puede revisar el acero desde fuera. La distancia es el único control que el equipo tiene en sus manos. La [rotura del separador frío de MRPL](/es/blog/mrpl-mangaluru-cold-separator-rupture-contractors) dejó la misma lección sobre personas que no trabajaban en el recipiente que falló; nuestras [notas para equipos de hidrocraqueo](/es/blog/topsoe-tk-939-d-sel-hydrocracker-crews) cubren el lado del reactor.
 
-Separada. Sin relación. Veinte metros. Y aun así, seis en el hospital.
+## Qué acordar antes de su próxima parada
 
-```mermaid
-flowchart TD
-    A[Avería eléctrica detectada ~2 semanas antes] --> B[Unidades paradas e inspeccionadas: nada anormal]
-    B --> C[26 nov: comienza el reinicio estándar]
-    C --> D[Se mantiene la presión antes de la siguiente etapa]
-    D --> E[~90 min: revienta el intercambiador, alarma Pressure Low]
-    E --> F[El gas se enciende]
-    F --> G[Cuadrilla de aislamiento a 20 m: 6 contratistas + 1 empleado al hospital]
-    G --> H[29 nov: muere un contratista]
-```
+- Incluya la secuencia de arranque en el plan de desmovilización, con fechas y horas, y planifique que el trabajo de reactores termine antes de la primera presurización.
+- Pida por escrito una zona de exclusión para el arranque, con su radio y quién la hace cumplir.
+- Añada la pregunta del modo a cada permiso que firme su equipo en la última semana de la parada.
+- Designe a una persona de operación que avise al jefe de equipo antes de cada paso del arranque.
+- Saque casetas, contenedores de herramientas, big bags de catalizador gastado y zonas de acopio fuera de la unidad antes del arranque.
+- Instruya al equipo: si la unidad arranca mientras están dentro y nadie les avisó, paren, salgan y pregunten.
 
-## Qué cambia para las cuadrillas y los planificadores de paradas
+**Fuente:** [Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion (Thai Examiner)](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/)
 
-Cosas que pondríamos sobre la mesa en la próxima reunión de planificación, sea un reinicio tras parada programada o tras un disparo no planificado como el de Bangchak.
-
-**Tratar el arranque como trabajo en caliente a efectos de exclusión.** El trabajo en caliente tiene un radio. El arranque también debería tenerlo, y debería cubrir a cualquiera que no sea necesario para el propio arranque. La recomendación de la CSB tras Tesoro fue minimizar el número de personas expuestas. Eso significa que las cuadrillas de trabajo en frío salen, no solo las que trabajan sobre el equipo vivo.
-
-**Añadir la pregunta del modo a cada permiso.** Una línea: *¿Se está arrancando, presurizando, calentando o conmutando algún equipo dentro de la unidad durante este permiso?* Si la respuesta es sí, la cuadrilla de trabajo en frío espera, o el emisor deja por escrito por qué no hace falta.
-
-**Cuidado con la trampa del cronograma.** Las cuadrillas de aislamiento y chapa son las que más a menudo se quedan dentro durante un arranque, precisamente porque el plan dice que el calorifugado tiene que estar antes del calentamiento. Ese plan lo escribió meses antes alguien que dio por hecho que nada reventaría. El jefe de cuadrilla del día es la única persona que puede decir: no mientras presuricéis ese banco.
-
-**Una inspección superada es una foto, no una promesa.** El intercambiador de Bangchak tenía 17 años de servicio y registros de inspección limpios. Las cuadrillas no pueden verificar el acero desde fuera. La distancia es el único control que un contratista posee de verdad. Úsala.
-
-Los refrescos SCC/VCA ensayan las alarmas de unidad y los puntos de reunión. Lo que la tarjeta no dice es que la alarma más importante de tu semana puede sonar en una sala en la que nunca entrarás, por un equipo que te dijeron que no era tu problema.
-
-## Créditos y lecturas adicionales
-
-- Thai Examiner, [Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/), 30 de noviembre de 2026.
-- The Nation (Tailandia), [Bangchak finds ruptured heat exchanger in initial refinery fire probe](https://www.nationthailand.com/news/general/40074003), 27 de noviembre de 2026.
-- The Thaiger, [Contractor employee dies after Bangchak refinery fire](https://thethaiger.com/news/bangkok/worker-dies-after-bangchak-refinery-fire-bangkok) y [refinery ordered shut until January 8](https://thethaiger.com/news/bangkok/bangchak-refinery-shut-until-january-8), noviembre de 2026.
-- Junta de Seguridad Química de EE. UU. (CSB), [Catastrophic Rupture of Heat Exchanger (Seven Fatalities), Tesoro Anacortes Refinery, informe 2010-08-I-WA](https://www.csb.gov/assets/1/6/tesoro_anacortes_2014-may-01.pdf), mayo de 2014, y la [alerta de seguridad de la CSB sobre ataque por hidrógeno a alta temperatura (HTHA)](https://www.csb.gov/assets/1/20/Safety_Alert_HTHA_Final.pdf).
-
-No se nombra a las personas, por política editorial. ¿Planificas un reinicio con cuadrillas contratistas todavía dentro de la unidad? [Habla con nosotros](/es/contact) antes de fijar la secuencia.
+¿Planifica un cambio de catalizador con un arranque justo detrás? Consulte nuestros [equipos para reactores](/es/services/reactor-crews) o [la disponibilidad de equipos](/es/availability).

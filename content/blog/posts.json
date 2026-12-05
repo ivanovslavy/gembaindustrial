@@ -2,184 +2,190 @@
   {
     "slug": "bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors",
     "date": "2026-12-01",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Industry Commentary",
-    "cluster": "industry-commentary",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "bangchak",
-      "bangkok",
-      "thailand",
-      "refinery-fire",
-      "hydrocracker",
-      "heat-exchanger",
-      "unit-restart",
+      "unit restart",
       "startup",
-      "nonroutine-work",
-      "contractors",
-      "insulation",
-      "permit-to-work",
-      "exclusion-zone",
-      "tesoro-anacortes",
-      "csb",
-      "htha",
+      "hydrocracker",
+      "exclusion zone",
+      "permit to work",
+      "demobilisation",
       "turnaround"
     ],
     "title": {
-      "en": "Twenty Metres Away: The Bangchak Restart Lesson",
-      "bg": "На двадесет метра: урокът от рестарта в Bangchak",
-      "es": "A veinte metros: la lección del reinicio en Bangchak"
+      "en": "Refinery Turnaround Reactor Crew: Where to Be at Restart",
+      "bg": "Реакторен екип при ремонт на рафинерия: къде да е при пуска",
+      "es": "Equipo de reactores en parada de refinería: dónde estar al arrancar"
     },
     "excerpt": {
-      "en": "A hydrocracker heat exchanger ruptured 90 minutes into a restart at Bangchak's Bangkok refinery. Six insulation contractors 20 m away were hurt; one died.",
-      "bg": "Топлообменник в хидрокрекинга се разкъса 90 минути след рестарт в рафинерията на Bangchak в Банкок. Шестима изолатори на 20 м пострадаха; един почина.",
-      "es": "Un intercambiador del hidrocraqueador reventó 90 minutos tras un reinicio en la refinería de Bangchak en Bangkok. Seis aislacionistas a 20 m heridos; uno murió."
+      "en": "A hydrocracker exchanger ruptured during restart in Bangkok, 20 m from a contract crew. Where a refinery turnaround reactor crew should be at startup.",
+      "bg": "Топлообменник се разкъса при пуск в Банкок, на 20 м от външен екип. Къде да е реакторният екип при ремонт на рафинерия, когато инсталацията тръгва.",
+      "es": "Un intercambiador se rompió durante un arranque en Bangkok, a 20 m de una contrata. Dónde debe estar el equipo de reactores de una parada de refinería."
     },
-    "readingTime": 6,
+    "readingTime": 4,
     "hero": "/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero.jpg",
     "heroRetina": "/images/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors/hero@2x.jpg",
     "source_url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/",
     "source_type": "industry_publication",
     "source_date": "2026-11-30",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1285,
+    "word_count": 867,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "refinery turnaround reactor crew",
+      "bg": "реакторен екип при ремонт на рафинерия",
+      "es": "equipo de reactores de una parada de refinería"
+    },
+    "heroAlt": {
+      "en": "Refinery complex at night with lit columns, process structures and steam drifting from a stack, the kind of unit a refinery turnaround reactor crew is still working in when restart begins",
+      "bg": "Рафинериен комплекс нощем с осветени колони, технологични конструкции и пара от комин, инсталация, в която реакторният екип при ремонт на рафинерия още работи, когато започва пускът",
+      "es": "Complejo de refinería de noche con columnas iluminadas, estructuras de proceso y vapor saliendo de una chimenea, el tipo de unidad donde el equipo de reactores de una parada de refinería sigue trabajando cuando empieza el arranque"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "phillips-66-wilmington-stop-work-pipe-cut-csb",
     "date": "2026-11-10",
-    "lastUpdated": "2026-11-10",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "incident-reports",
-      "phillips-66",
-      "wilmington",
-      "turnaround",
-      "stop-work-authority",
-      "permit-to-work",
-      "equipment-opening",
-      "line-breaking",
-      "hot-work",
-      "fcc-unit",
-      "flushing-and-draining",
-      "gas-testing",
-      "contractors",
-      "hsg253",
-      "california"
+      "stop work authority",
+      "permit to work",
+      "line breaking",
+      "isolation",
+      "escalation",
+      "owner oversight",
+      "csb"
     ],
     "title": {
-      "en": "He Said Stop. Two Hours Later, Someone Else Cut the Pipe",
-      "bg": "Той каза „стоп“. Два часа по-късно друг сряза тръбата",
-      "es": "Él dijo basta. Dos horas después, otro cortó la tubería"
+      "en": "Turnaround Contractor Oversight After a Stop-Work Call",
+      "bg": "Надзор на изпълнителите при ремонт след спиране на работа",
+      "es": "Supervisión de contratistas en paradas tras un «stop work»"
     },
     "excerpt": {
-      "en": "A contractor invoked stop-work on a gasoline-smelling pipe cut at Phillips 66 Wilmington. Nobody escalated; a second worker was sent and burned. CSB Vol. 4.",
-      "bg": "Изпълнител спря работата: тръбата в Phillips 66 Уилмингтън миришеше на бензин. Никой не ескалира; пратиха втори работник и той изгоря. Урокът от CSB, том 4.",
-      "es": "Un contratista paró el trabajo: la tubería en Phillips 66 Wilmington olía a gasolina. Nadie escaló; enviaron a otro y resultó quemado. Lección del CSB, vol. 4."
+      "en": "A worker stopped a pipe cut at Wilmington; two hours later another was sent and burned. Turnaround contractor oversight: who decides the restart.",
+      "bg": "Работник спря рязането на тръба в Уилмингтън; два часа по-късно пратиха друг и той изгоря. Надзор на изпълнителите при ремонт: кой решава.",
+      "es": "Un trabajador paró un corte en Wilmington; dos horas después enviaron a otro y se quemó. Supervisión de contratistas en paradas: quién decide."
     },
-    "readingTime": 7,
+    "readingTime": 4,
     "hero": "/images/blog/phillips-66-wilmington-stop-work-pipe-cut-csb/hero.jpg",
     "heroRetina": "/images/blog/phillips-66-wilmington-stop-work-pipe-cut-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-02-18",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 1287,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 864,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "turnaround contractor oversight",
+      "bg": "надзор на изпълнителите при ремонт",
+      "es": "supervisión de contratistas en paradas"
+    },
+    "heroAlt": {
+      "en": "Refinery process unit in monochrome with tall fractionation columns, pipe racks and a mobile crane in the foreground, a site where turnaround contractor oversight decides when stopped work restarts",
+      "bg": "Технологична инсталация в рафинерия в черно-бяло, с високи ректификационни колони, естакади и мобилен кран отпред, обект на ремонт, където надзорът на изпълнителите решава кога спряната работа продължава",
+      "es": "Unidad de proceso de una refinería en blanco y negro, con altas columnas de fraccionamiento, racks de tuberías y una grúa móvil en primer plano, una parada donde la supervisión de contratistas decide cuándo se reanuda un trabajo detenido"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "martinez-refining-wrong-flange-turnaround-blind-csb",
     "date": "2026-11-03",
-    "lastUpdated": "2026-11-03",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "incident-reports",
-      "martinez",
-      "pbf-energy",
-      "turnaround",
-      "blind-installation",
-      "first-break",
-      "wrong-flange",
-      "isolation",
-      "lockout-tagout",
-      "permit-to-work",
-      "contractors",
-      "sb-54",
+      "first break",
+      "blinding",
+      "line breaking",
+      "permit to work",
+      "owner oversight",
       "hydrotreater",
-      "california"
+      "csb"
     ],
     "title": {
-      "en": "The Wrong Side of the Valve: The Martinez Blind Lesson",
-      "bg": "От грешната страна на вентила: урокът със заглушката в Мартинес",
-      "es": "El lado equivocado de la válvula: la lección de Martinez"
+      "en": "Owner's Site Representative in a Refinery: The First Break",
+      "bg": "Представител на собственика в рафинерия: първото отваряне",
+      "es": "Representante de la propiedad en la refinería: la primera apertura"
     },
     "excerpt": {
-      "en": "Contract fitters opened the live-side flange of a valve at Martinez Refining. Three days of fire, $924M, and a root cause aimed at contractor capability.",
-      "bg": "Монтьори-изпълнители отварят фланеца от живата страна на вентил в Martinez Refining. Три дни пожар, 924 млн. долара и първопричина, сочеща към изпълнителя.",
-      "es": "Contratistas abrieron la brida del lado vivo de una válvula en Martinez Refining. Tres días de fuego, 924 M$ y una causa raíz que apunta al contratista."
+      "en": "At Martinez, fitters opened the live flange with nobody from the site present. What an owner's site representative at a refinery checks at first break.",
+      "bg": "В Мартинес монтажниците отвориха живия фланец без никого от обекта. Какво проверява представителят на собственика в рафинерия при първо отваряне.",
+      "es": "En Martinez abrieron la brida viva sin nadie de la planta. Qué comprueba el representante de la propiedad en la refinería en una primera apertura."
     },
-    "readingTime": 9,
+    "readingTime": 4,
     "hero": "/images/blog/martinez-refining-wrong-flange-turnaround-blind-csb/hero.jpg",
     "heroRetina": "/images/blog/martinez-refining-wrong-flange-turnaround-blind-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-02-18",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1858,
+    "word_count": 867,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "owner's site representative refinery",
+      "bg": "представител на собственика в рафинерия",
+      "es": "representante de la propiedad en la refinería"
+    },
+    "heroAlt": {
+      "en": "Refinery process units lit at dusk behind a pipe rack and a jetty with two barges moored in front, a site where an owner's site representative at the refinery watches the turnaround work",
+      "bg": "Технологични инсталации на рафинерия, осветени по здрач зад естакада и кей с два акостирали шлепа, обект, на който представителят на собственика в рафинерията следи ремонтните работи",
+      "es": "Unidades de proceso de una refinería iluminadas al anochecer tras un rack de tuberías y un muelle con dos barcazas amarradas, una planta donde el representante de la propiedad en la refinería vigila los trabajos de la parada"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "syngenta-huddersfield-steam-trap-single-isolation-hse",
     "date": "2026-10-27",
-    "lastUpdated": "2026-10-27",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Practical Guides",
+    "cluster": "practical-guides",
     "tags": [
-      "hse-uk",
-      "syngenta",
-      "huddersfield",
-      "steam",
-      "steam-trap",
       "isolation",
-      "single-valve-isolation",
-      "double-block-and-bleed",
-      "hsg253",
+      "double block and bleed",
+      "line breaking",
+      "steam",
       "corrosion",
-      "flange-bolts",
-      "permit-to-work",
-      "near-miss",
-      "contractors"
+      "permit to work",
+      "hse uk"
     ],
     "title": {
-      "en": "One Valve, One Saw: The Huddersfield Steam Trap Lesson",
-      "bg": "Един вентил, един трион: урокът от кондензоотводителя в Хъдърсфийлд",
-      "es": "Una válvula, una sierra: la lección del purgador de Huddersfield"
+      "en": "Refinery Turnaround Best Practices: Isolation Before Bolts",
+      "bg": "Добри практики при ремонт на рафинерия: изолиране преди болтове",
+      "es": "Buenas prácticas en paradas de refinería: aislar antes de cortar"
     },
     "excerpt": {
-      "en": "A contractor fitter cut corroded bolts on a steam trap; the single isolation valve failed. The HSE's £400,000 Syngenta case and why one valve isn't enough.",
-      "bg": "Монтьор-изпълнител реже корозирали болтове на кондензоотводител; единственият изолиращ вентил отказва. Делото на HSE срещу Syngenta за 400 000 паунда и защо един вентил не стига.",
-      "es": "Un montador contratista cortó pernos corroídos de un purgador y la única válvula de aislamiento falló. El caso del HSE contra Syngenta (400.000 libras) y por qué una válvula no basta."
+      "en": "One corroded valve and a saw on the bolts: the Huddersfield steam release. Refinery turnaround best practices for isolating small-bore lines.",
+      "bg": "Един корозирал кран и трион по болтовете: изпускането на пара в Хъдърсфийлд. Добри практики при ремонт на рафинерия за изолиране на тънки линии.",
+      "es": "Una válvula corroída y una sierra en los pernos: la fuga de vapor de Huddersfield. Buenas prácticas en paradas de refinería para aislar líneas finas."
     },
-    "readingTime": 6,
+    "readingTime": 4,
     "hero": "/images/blog/syngenta-huddersfield-steam-trap-single-isolation-hse/hero.jpg",
     "heroRetina": "/images/blog/syngenta-huddersfield-steam-trap-single-isolation-hse/hero@2x.jpg",
     "source_url": "https://press.hse.gov.uk/2026/01/28/major-chemical-firm-hit-with-400000-fine-after-dangerous-steam-release/",
     "source_type": "hse_uk_alert",
     "source_date": "2026-01-28",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1154,
+    "word_count": 863,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "refinery turnaround best practices",
+      "bg": "добри практики при ремонт на рафинерия",
+      "es": "buenas prácticas en paradas de refinería"
+    },
+    "heroAlt": {
+      "en": "Corroded small-bore steam pipework with a globe valve, rust-streaked flanges and a steam trap under a skin of scale, the kind of joint where refinery turnaround best practices for isolation matter",
+      "bg": "Корозирали тънки паропроводи с вентил, ръждиви фланци и кондензоотделител под слой котлен камък, връзка, при която добрите практики при ремонт на рафинерия за изолиране имат значение",
+      "es": "Tuberías finas de vapor corroídas con una válvula de asiento, bridas manchadas de óxido y un purgador bajo una capa de incrustaciones, el tipo de unión donde importan las buenas prácticas en paradas de refinería sobre aislamiento"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "zeeland-refinery-inert-entry-catalyst-diver-dsb",
@@ -231,48 +237,48 @@
   {
     "slug": "mrpl-mangaluru-cold-separator-rupture-contractors",
     "date": "2026-10-20",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Industry Commentary",
-    "cluster": "industry-commentary",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "mrpl",
-      "mangaluru",
-      "mangalore-refinery",
-      "coker-hydrotreater",
-      "cold-separator",
-      "pressure-vessel",
-      "wet-h2s",
-      "hic",
-      "api-571",
-      "api-rp-932-b",
-      "facility-siting",
-      "api-rp-753",
-      "contract-workers",
-      "hydrotreater-turnaround",
-      "india",
-      "contractors"
+      "hydrotreater",
+      "cold separator",
+      "wet h2s",
+      "inspection window",
+      "turnaround planning",
+      "building siting"
     ],
     "title": {
-      "en": "MRPL Cold Separator Rupture: The Office Next Door",
-      "bg": "Разкъсаният студен сепаратор в MRPL: офисът до блока",
-      "es": "La rotura del separador frío de MRPL: la oficina de al lado"
+      "en": "Hydrotreater Catalyst Change: Inspect the Cold Separator",
+      "bg": "Смяна на катализатор в хидроочистка: прегледайте сепаратора",
+      "es": "Cambio de catalizador del hidrotratamiento: el separador frío"
     },
     "excerpt": {
-      "en": "A 70-bar cold separator ruptured in MRPL's coker hydrotreater near Mangaluru on 30 September 2026. Two contract workers died. Most of the injured were in an office next door.",
-      "bg": "Студен сепаратор на 70 bar се разкъса в коксовия хидротритер на MRPL край Мангалуру на 30 септември 2026 г. Двама работници на изпълнител загинаха. Повечето ранени бяха в съседния офис.",
-      "es": "Un separador frío a 70 bar se rompió en el hidrotratador de coque de MRPL cerca de Mangaluru el 30 de septiembre de 2026. Murieron dos trabajadores contratistas. La mayoría de los heridos estaban en una oficina contigua."
+      "en": "A cold separator ruptured at MRPL in 2026. Why a hydrotreater catalyst change is the window to inspect it, and what the inspection needs from crews.",
+      "bg": "Студен сепаратор се разкъса в MRPL през 2026 г. Защо смяната на катализатор в хидроочистка е прозорецът за инспекцията му и какво иска тя от екипите.",
+      "es": "Un separador frío se rompió en MRPL en 2026. Por qué el cambio de catalizador del hidrotratamiento es la ventana para inspeccionarlo y qué exige."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/mrpl-mangaluru-cold-separator-rupture-contractors/hero.jpg",
     "heroRetina": "/images/blog/mrpl-mangaluru-cold-separator-rupture-contractors/hero@2x.jpg",
     "source_url": "https://www.hydrocarbonprocessing.com/news/2026/09/indias-mrpl-cancels-fuel-export-tenders-after-fire-at-refinery/",
     "source_type": "industry_publication",
     "source_date": "2026-09-30",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2440,
+    "word_count": 858,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "hydrotreater catalyst change",
+      "bg": "смяна на катализатор в хидроочистка",
+      "es": "cambio de catalizador del hidrotratamiento"
+    },
+    "heroAlt": {
+      "en": "Refinery process area in evening haze with steel columns and vertical vessels wrapped in ladders and platforms, a flare stack and storage tanks, the kind of unit opened for a hydrotreater catalyst change",
+      "bg": "Технологична зона на рафинерия във вечерна мараня със стоманени колони и вертикални съдове, обвити в стълби и площадки, факел и резервоари, инсталация, която се отваря за смяна на катализатор в хидроочистка",
+      "es": "Zona de proceso de una refinería en la bruma del atardecer, con columnas de acero y recipientes verticales rodeados de escaleras y plataformas, una antorcha y tanques, el tipo de unidad que se abre para un cambio de catalizador del hidrotratamiento"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "motor-oil-corinth-refinery-cover-explosion-contractors",
@@ -324,87 +330,95 @@
   {
     "slug": "bp-toledo-naphtha-fuel-gas-mix-drum-csb",
     "date": "2026-10-06",
-    "lastUpdated": "2026-10-06",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "bp-husky-toledo",
-      "naphtha",
-      "fuel-gas-mix-drum",
-      "vessel-overflow",
-      "alarm-flood",
-      "abnormal-situation-management",
-      "stop-work-authority",
-      "management-of-change",
-      "turnaround",
-      "level-instrumentation",
-      "refinery-fire",
-      "contractors"
+      "turnaround handover",
+      "management of change",
+      "blind list",
+      "pre-startup walkdown",
+      "instrumentation",
+      "csb"
     ],
     "title": {
-      "en": "Drain It As Fast As You Can: BP Toledo's Naphtha Lesson",
-      "bg": "Източете го колкото може по-бързо: урокът с нафтата в BP Toledo",
-      "es": "Drenadlo tan rápido como podáis: la lección de la nafta en BP Toledo"
+      "en": "Refinery Turnaround Best Practices: What the Handover Must Say",
+      "bg": "Добри практики при ремонт на рафинерия: какво казва предаването",
+      "es": "Buenas prácticas en paradas de refinería: qué dice el traspaso"
     },
     "excerpt": {
-      "en": "CSB report 2022-01-I-OH on the fatal 2022 BP-Husky Toledo fire: a level instrument changed on a turnaround, 3,712 alarms, a drum everyone thought held amine-water, and a maintenance valve opened to the ground.",
-      "bg": "Доклад 2022-01-I-OH на CSB за смъртоносния пожар в BP-Husky Toledo през 2022 г.: нивомер, сменен по време на ремонт, 3712 аларми, барабан, за който всички мислеха, че съдържа аминово-воден разтвор, и ремонтен кран, отворен към земята.",
-      "es": "Informe 2022-01-I-OH de la CSB sobre el incendio mortal de 2022 en BP-Husky Toledo: un instrumento de nivel cambiado en una parada, 3.712 alarmas, un tambor que todos creían lleno de amina-agua y una válvula de mantenimiento abierta al suelo."
+      "en": "A changed level gauge and a blinded steam-out valve, both left by a turnaround, led to the BP Toledo fire. Refinery turnaround best practices for handover.",
+      "bg": "Сменен нивомер и заглушен щуцер, оставени от ремонт, доведоха до пожара в BP Toledo. Добри практики при ремонт на рафинерия за предаването.",
+      "es": "Un medidor cambiado y una conexión con ciega, ambos de una parada, llevaron al incendio de BP Toledo. Buenas prácticas en paradas de refinería."
     },
-    "readingTime": 18,
+    "readingTime": 4,
     "hero": "/images/blog/bp-toledo-naphtha-fuel-gas-mix-drum-csb/hero.jpg",
     "heroRetina": "/images/blog/bp-toledo-naphtha-fuel-gas-mix-drum-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/assets/1/6/final_report_-_20241.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-09-30",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 4040,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 858,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "refinery turnaround best practices",
+      "bg": "добри практики при ремонт на рафинерия",
+      "es": "buenas prácticas en paradas de refinería"
+    },
+    "heroAlt": {
+      "en": "Refinery lit up at night across dark water with steam plumes over the columns and a tanker at the jetty, a plant restarted after a turnaround, where refinery turnaround best practices for handover decide what operators know",
+      "bg": "Рафинерия, осветена нощем отвъд тъмна вода, с облаци пара над колоните и танкер на кея, завод, пуснат след ремонт, където добрите практики при ремонт на рафинерия за предаването решават какво знаят операторите",
+      "es": "Refinería iluminada de noche al otro lado de un agua oscura, con penachos de vapor sobre las columnas y un petrolero en el muelle, una planta arrancada tras una parada donde las buenas prácticas en paradas de refinería sobre el traspaso deciden qué saben los operadores"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "foundation-food-group-nitrogen-fatal-fog-csb",
     "date": "2026-09-29",
-    "lastUpdated": "2026-09-29",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "nitrogen-asphyxiation",
-      "liquid-nitrogen",
-      "foundation-food-group",
-      "oxygen-deficient-atmosphere",
-      "emergency-stop",
-      "atmospheric-monitoring",
-      "inert-entry",
-      "breathing-apparatus",
-      "catalyst-changeout",
+      "nitrogen",
+      "inert entry",
+      "oxygen deficiency",
       "rescue",
-      "contractors"
+      "life support",
+      "catalyst changeout",
+      "csb"
     ],
     "title": {
-      "en": "Fatal Fog: Six Died in a Room That Was Not a Confined Space",
-      "bg": "Смъртоносна мъгла: шестима загинаха в стая, която не беше затворено пространство",
-      "es": "Niebla mortal: seis muertos en una sala que no era un espacio confinado"
+      "en": "Nitrogen Inert Entry Hazards Outside the Reactor",
+      "bg": "Опасности от азот при влизане в инертна среда извън реактора",
+      "es": "Riesgos del nitrógeno en la entrada inerte fuera del reactor"
     },
     "excerpt": {
-      "en": "CSB report 2021-03-I-GA on the Foundation Food Group liquid nitrogen release: a bent level tube, fog everyone ignored, ten E-stops inside the room, and 14 people who went in to help.",
-      "bg": "Доклад 2021-03-I-GA на CSB за изтичането на течен азот във Foundation Food Group: огъната тръба за ниво, мъгла, която всички пренебрегваха, десет аварийни стопа вътре в стаята и 14 души, които влязоха да помогнат.",
-      "es": "Informe 2021-03-I-GA de la CSB sobre la fuga de nitrógeno líquido en Foundation Food Group: un tubo de nivel doblado, una niebla que todos ignoraban, diez paradas de emergencia dentro de la sala y 14 personas que entraron a ayudar."
+      "en": "Six died at Foundation Food Group in a room nobody saw as dangerous. Nitrogen inert entry hazards on the platform, in trenches and under tarps.",
+      "bg": "Шестима загинаха във Foundation Food Group в стая, смятана за безопасна. Опасности от азот при влизане в инертна среда на площадката и в каналите.",
+      "es": "Seis murieron en Foundation Food Group en una sala que nadie veía peligrosa. Riesgos del nitrógeno en la entrada inerte en plataformas y zanjas."
     },
-    "readingTime": 12,
+    "readingTime": 4,
     "hero": "/images/blog/foundation-food-group-nitrogen-fatal-fog-csb/hero.webp",
     "heroRetina": "/images/blog/foundation-food-group-nitrogen-fatal-fog-csb/hero@2x.webp",
     "source_url": "https://www.csb.gov/assets/1/20/ffg_investigation_report_publication_copy.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-08-25",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2661,
-    "first_hand_story_used": false,
-    "hero_status": "generated"
+    "word_count": 854,
+    "first_hand_story_used": true,
+    "hero_status": "generated",
+    "kw": {
+      "en": "nitrogen inert entry hazards",
+      "bg": "опасности от азот при влизане в инертна среда",
+      "es": "riesgos del nitrógeno en la entrada inerte"
+    },
+    "heroAlt": {
+      "en": "Knee-high white nitrogen fog rolling across a wet concrete floor between insulated vessels and frosted pipework in a dim hall, a picture of nitrogen inert entry hazards that spread beyond the vessel",
+      "bg": "Бяла азотна мъгла до коленете се стеле по мокър бетонен под между изолирани съдове и заскрежени тръби в сумрачна зала, картина на опасностите от азот при влизане в инертна среда, които излизат извън съда",
+      "es": "Niebla blanca de nitrógeno a la altura de las rodillas avanzando sobre un suelo de hormigón mojado entre recipientes aislados y tuberías escarchadas en una nave en penumbra, una imagen de los riesgos del nitrógeno en la entrada inerte que van más allá del recipiente"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "shell-monaca-furnace-backflow-explosion-csb",

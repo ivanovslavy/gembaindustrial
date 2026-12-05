@@ -2,11 +2,11 @@
   "articleSchema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "The Wrong Side of the Valve: The Martinez Blind Lesson",
-    "description": "Contract fitters opened the live-side flange of a valve at Martinez Refining. Three days of fire, $924M, and a root cause aimed at contractor capability.",
+    "headline": "Owner's Site Representative in a Refinery: The First Break",
+    "description": "At Martinez, fitters opened the live flange with nobody from the site present. What an owner's site representative at a refinery checks at first break.",
     "image": "https://gembaindustrial.com/images/blog/martinez-refining-wrong-flange-turnaround-blind-csb/hero.jpg",
     "datePublished": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-05",
     "author": {
       "@type": "Organization",
       "name": "GEMBA Industrial crew",
@@ -21,8 +21,8 @@
       }
     },
     "mainEntityOfPage": "https://gembaindustrial.com/en/blog/martinez-refining-wrong-flange-turnaround-blind-csb",
-    "articleSection": "On-the-Job Stories",
-    "keywords": "csb, incident-reports, martinez, pbf-energy, turnaround, blind-installation, first-break, wrong-flange, isolation, lockout-tagout, permit-to-work, contractors, sb-54, hydrotreater, california"
+    "articleSection": "Incident Lessons",
+    "keywords": "owner's site representative refinery, first break, blinding, line breaking, permit to work, owner oversight, hydrotreater"
   },
   "faqSchema": {
     "@context": "https://schema.org",
@@ -30,42 +30,26 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What happened at the Martinez Refining Company on 1 February 2025?",
+        "name": "What went wrong in the Martinez refinery blind installation fire?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "According to the US Chemical Safety Board's Incident Reports Volume 4 (18 February 2026), two contract workers preparing a catalytic feed hydrotreater for turnaround maintenance at PBF Energy's Martinez Refining Company in California were tasked with installing an isolation blind at one flange, but at about 1:25 p.m. began unbolting a different flange that was connected to an operating process containing pressurised, flammable hydrocarbon above 600°F. The material was released and ignited at about 1:30 p.m. The fire escalated over three days, involved other equipment and was extinguished on 4 February 2025. PBF Energy reported that roughly 50,000 gallons of flammable hydrocarbon were released and estimated property damage at approximately $924 million. Six workers were evaluated by medical staff; none died."
+          "text": "In February 2025, two contract fitters were sent to install a blind so a hydrotreater could be opened for turnaround work. The operator had walked the job two hours earlier, but neither he nor the contractor's supervisor was present when work began. The fitters opened a flange on the live side of a valve, hot hydrocarbon sprayed out and ignited, and the fire burned for three days."
         }
       },
       {
         "@type": "Question",
-        "name": "Why did the contract workers open the wrong flange?",
+        "name": "What does an owner's site representative check at a first break?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The CSB summary of PBF Energy's investigation found that the contract workers, hired specifically for the turnaround, had not received training on the refinery's equipment opening policies and procedures and so did not understand the site's tagging system for identifying which flange to open. A yellow tag marked the blind location and laser pointers were used during the walkdown because the flanges were on a scaffold, but post-incident interviews showed only two of the four walkdown participants understood that the blind belonged at Flange A, while the two fitters believed Flange B was correct. The crew did not apply their own locks or tags to the isolation valves, and neither the operator who issued the permit nor the contractor's supervisor was present when the bolts were loosened. The permit said the equipment was out of service, and the supervisor was unaware of the live process adjacent to Valve 2."
+          "text": "That the fitter identifies the flange and tag number out loud at the walkdown, that the operator is present if the permit says first break, that crew locks are on every isolation valve, that the joint is cracked with near-side bolts kept in, and that the blind is fitted, tagged and logged afterwards. The representative records it in a daily written report to the owner."
         }
       },
       {
         "@type": "Question",
-        "name": "What is a first break and why did it matter at Martinez?",
+        "name": "Does an owner's representative replace the operator or the contractor's supervisor?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A first break, also called an initial line break, is the first time a piece of process equipment is opened after it has been isolated and taken out of service. Because it is the moment when the isolation is proven for real, many refinery policies require a qualified operator to be physically present while the bolts are loosened. At Martinez the permit was marked as a first break and the refinery's policy required an operator to be present, but because of a miscommunication the operator was not there when the contractors opened the wrong flange. The CSB concluded that PBF Energy could have prevented the incident by having a knowledgeable person present to ensure workers unfamiliar with the equipment disassembled the correct flange. After the fire, PBF changed its procedure so that operators issue one permit per blind, only once the crew is at the job site and ready to start."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What did the Contra Costa County root cause report say about contractors and SB 54?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The independent root cause analysis commissioned by Contra Costa Health under its Industrial Safety Ordinance and prepared by JEM Advisors stated the root cause as: 'Operations Monitoring and Control of Work was inadequate for current Maintenance Contractor Organizational Capability.' Contributing causes included hard-to-read handwritten permits, refinery operations not reviewing the contractor's job safety analysis because of co-employment concerns, a zero-energy verification done a week earlier by a different contractor that was not repeated, a blind tag on the correct flange that the crew did not use, and inadequate contractor supervision. A draft also listed California Senate Bill 54, which requires refinery maintenance contractors to come through approved apprenticeship programmes, as a contributing cause that limited access to experienced turnaround workers; that finding was removed from the final report after objections from the oversight committee and the public. The final recommendations focus on more operator presence during contractor work, operations review of contractor JSAs, legible permits with enforced revalidation, reinforced blind-tag procedures, zero-energy verification with personal locks, and auditing of contractor training and journeyman certification."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What should a contractor crew do before installing a blind during a turnaround?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Lessons drawn from the Martinez case: treat a first break without the operator present as a stop, not a delay; hang a personal lock or tag on every isolation valve so that each worker physically finds the valves and learns what is live on each side; make the walkdown a confirmation by every participant, with the fitter pointing back at the flange and naming it, rather than one person pointing a laser; treat a permit issued hours before the job as stale and ask for it to be issued at the flange; and if tooling unexpectedly fights the bolts on a joint that should be dead, put the tools down and find the operator. A permit that says 'out of service' describes the system you were sent to, not necessarily the pipe on the other side of the valve, so ask which side is live before touching a bolt."
+          "text": "No. The operator issues permits and runs the unit, and the contractor's supervisor runs the crew. The owner's representative adds an independent view, shift by shift, of whether isolations, blinds and entry rules are actually followed, and reports planned against actual manpower, time lost and why, safety observations and escalations."
         }
       }
     ]
