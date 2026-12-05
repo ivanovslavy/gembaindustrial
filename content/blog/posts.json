@@ -793,162 +793,186 @@
   {
     "slug": "channelview-acid-spill-cleanup-osha",
     "date": "2026-07-14",
-    "lastUpdated": "2026-07-14",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
+      "manpower supply",
+      "fit test",
+      "ba crew",
+      "subcontractors",
       "osha",
-      "sulfuric-acid",
-      "hazwoper",
-      "post-emergency-response",
-      "contractor-chain",
-      "respirator-fit-test",
-      "tank-terminal",
-      "houston-ship-channel",
-      "spill-cleanup",
-      "contractors"
+      "catalyst changeout"
     ],
     "title": {
-      "en": "Bottom of the Contract Chain: The Channelview Acid Lesson",
-      "bg": "Дъното на договорната верига: Урокът с киселината от Channelview",
-      "es": "El fondo de la cadena de contratos: La lección del ácido de Channelview"
+      "en": "Catalyst Changeout Manpower Supply: Channelview Lessons",
+      "bg": "Персонал за подмяна на катализатор: уроците от Channelview",
+      "es": "Personal para cambio de catalizador: lecciones de Channelview"
     },
     "excerpt": {
-      "en": "A million gallons of sulfuric acid spilled at BWC Terminals in Channelview. OSHA's $3.5M in fines landed hardest on the last contractor in the chain.",
-      "bg": "Милион галона сярна киселина се разляха в BWC Terminals в Channelview. Глобите на OSHA от $3,5 млн. удариха най-тежко последния контрактор във веригата.",
-      "es": "Un millón de galones de ácido sulfúrico se derramaron en BWC Terminals en Channelview. Las multas de OSHA de $3,5M cayeron con más peso sobre el último contratista de la cadena."
+      "en": "Catalyst changeout manpower supply runs through contractor chains. What the Channelview fines teach about checking BA crews before mobilisation.",
+      "bg": "Осигуряването на персонал за подмяна на катализатор минава през вериги от изпълнители. Какво учи случаят Channelview за проверката на BA екипите.",
+      "es": "El suministro de personal para cambio de catalizador pasa por cadenas de contratistas. Lo que enseña Channelview sobre revisar cuadrillas BA."
     },
-    "readingTime": 13,
+    "readingTime": 4,
     "hero": "/images/blog/channelview-acid-spill-cleanup-osha/hero.jpg",
     "heroRetina": "/images/blog/channelview-acid-spill-cleanup-osha/hero@2x.jpg",
     "source_url": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20260626",
     "source_type": "osha_incident",
     "source_date": "2026-06-26",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2620,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 853,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "catalyst changeout manpower supply",
+      "bg": "осигуряване на персонал за подмяна на катализатор",
+      "es": "suministro de personal para cambio de catalizador"
+    },
+    "heroAlt": {
+      "en": "Storage tanks of a waterfront terminal under a dark storm sky, the kind of site where catalyst changeout manpower supply and cleanup labour are bought through layers of contractors",
+      "bg": "Резервоари на пристанищен терминал под тъмно бурно небе, типичен обект, където осигуряването на персонал за подмяна на катализатор и за почистване минава през няколко нива подизпълнители",
+      "es": "Tanques de almacenamiento de una terminal portuaria bajo un cielo de tormenta, el tipo de instalación donde el suministro de personal para cambio de catalizador y para limpiezas se compra a través de varias capas de contratistas"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "fawley-lpg-tower-collapse-hse",
     "date": "2026-07-07",
-    "lastUpdated": "2026-07-07",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "hse-uk",
-      "fawley-refinery",
-      "lpg-release",
+      "turnaround planning",
       "corrosion",
-      "structural-steel",
-      "asset-integrity",
-      "ageing-plant",
-      "mechanical-integrity",
-      "comah",
-      "contractors"
+      "deferred maintenance",
+      "hse uk",
+      "lpg",
+      "scope freeze"
     ],
     "title": {
-      "en": "The Tower They Flagged in 2010: Fawley's LPG Lesson",
-      "bg": "Кулата, сигнализирана през 2010 г.: Урокът с LPG от Fawley",
-      "es": "La torre señalada en 2010: La lección de GLP de Fawley"
+      "en": "Turnaround Planning in Oil and Gas: The Fawley Deferral",
+      "bg": "Планиране на turnaround в нефт и газ: отлагането във Fawley",
+      "es": "Planificación de paradas en petróleo y gas: el caso Fawley"
     },
     "excerpt": {
-      "en": "In November 2022 a corroded steel tower at Esso's Fawley refinery partially collapsed, releasing 2,400 kg of LPG. The corrosion was flagged in 2010.",
-      "bg": "През ноември 2022 г. корозирала стоманена кула в рафинерията на Esso във Fawley частично се срути и изпусна 2 400 кг LPG. Корозията беше сигнализирана през 2010 г.",
-      "es": "En noviembre de 2022 una torre de acero corroída en la refinería de Esso en Fawley se derrumbó parcialmente, liberando 2.400 kg de GLP. La corrosión se señaló en 2010."
+      "en": "Turnaround planning in oil and gas must decide which old defects get fixed. Fawley's tower, corroded since 2010, shows how deferrals become collapses.",
+      "bg": "Планирането на turnaround в нефт и газ решава кои стари дефекти се оправят. Кулата във Fawley, корозирала от 2010 г., показва цената на отлагането.",
+      "es": "La planificación de paradas en petróleo y gas decide qué defectos viejos se reparan. La torre de Fawley, corroída desde 2010, muestra el coste."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/fawley-lpg-tower-collapse-hse/hero.jpg",
     "heroRetina": "/images/blog/fawley-lpg-tower-collapse-hse/hero@2x.jpg",
     "source_url": "https://press.hse.gov.uk/2026/06/15/esso-fined-1-million-after-major-gas-leak-at-fawley-refinery/",
     "source_type": "hse_uk_alert",
     "source_date": "2026-06-15",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2050,
+    "word_count": 866,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "turnaround planning oil and gas",
+      "bg": "планиране на turnaround в нефт и газ",
+      "es": "planificación de paradas en petróleo y gas"
+    },
+    "heroAlt": {
+      "en": "Refinery towers and stacks against a deep blue dusk sky with a flare burning between them, the kind of plant where turnaround planning in oil and gas decides which old findings get fixed",
+      "bg": "Кули и комини на рафинерия срещу тъмносиньо вечерно небе с горящ факел между тях, завод, в който планирането на turnaround в нефт и газ решава кои стари находки ще се оправят",
+      "es": "Torres y chimeneas de una refinería contra un cielo azul oscuro al anochecer, con una antorcha encendida entre ellas, el tipo de planta donde la planificación de paradas en petróleo y gas decide qué hallazgos antiguos se reparan"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "valaris-121-grating-fall-hse",
     "date": "2026-07-05",
-    "lastUpdated": "2026-07-05",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "hse-uk",
-      "deck-grating",
-      "walking-surfaces",
-      "fall-through",
-      "rig-move",
-      "transient-operations",
-      "grating-fixings",
-      "inspection",
-      "turnaround",
-      "contractors"
+      "scc vca",
+      "grating",
+      "working at height",
+      "hse uk",
+      "turnaround safety",
+      "openings"
     ],
     "title": {
-      "en": "The Grating Under Your Boots: The Valaris 121 Lesson",
-      "bg": "Решетката под ботушите ти: Урокът от Valaris 121",
-      "es": "La rejilla bajo tus botas: La lección del Valaris 121"
+      "en": "SCC VCA Certified Crew: What Valaris 121 Shows It Can't Cover",
+      "bg": "Екип със сертификат SCC/VCA: какво не покрива, по Valaris 121",
+      "es": "Equipo certificado SCC/VCA: lo que no cubre, según la Valaris 121"
     },
     "excerpt": {
-      "en": "On 22 January 2023 a crane operator on the Valaris 121 stepped onto deck grating the sea had already lifted loose. HSE's 2026 sentencing tells the rest.",
-      "bg": "На 22 януари 2023 г. кранист на Valaris 121 стъпи върху палубна решетка, която морето вече беше повдигнало. Присъдата на HSE от 2026 г. разказва останалото.",
-      "es": "El 22 de enero de 2023 un operador de grúa del Valaris 121 pisó una rejilla de cubierta que el mar ya había soltado. La sentencia del HSE de 2026 cuenta el resto."
+      "en": "An SCC VCA certified crew knows permits and openings, but not if a grating is fixed. Lessons from the Valaris 121 fall for turnaround decks.",
+      "bg": "Екип със сертификат SCC/VCA познава разрешителните и отворите, но не знае дали решетката е закрепена. Уроците от Valaris 121 за ремонтите.",
+      "es": "Un equipo certificado SCC/VCA conoce permisos y huecos, pero no si una rejilla está fijada. Lecciones de la caída en la Valaris 121 para paradas."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/valaris-121-grating-fall-hse/hero.jpg",
     "heroRetina": "/images/blog/valaris-121-grating-fall-hse/hero@2x.jpg",
     "source_url": "https://press.hse.gov.uk/2026/05/18/offshore-firm-fined-following-death-of-worker-on-valaris-121-whose-body-was-never-recovered/",
     "source_type": "hse_uk_alert",
     "source_date": "2026-05-18",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2050,
+    "word_count": 827,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "SCC VCA certified crew",
+      "bg": "екип със сертификат SCC/VCA",
+      "es": "equipo certificado SCC/VCA"
+    },
+    "heroAlt": {
+      "en": "An offshore jack-up platform under tow with support vessels on open water, a structure whose decks an SCC VCA certified crew would cross without a second thought",
+      "bg": "Самоповдигаща се офшорна платформа на буксир, заобиколена от съдове за поддръжка в открито море, конструкция, чиито палуби екип със сертификат SCC/VCA пресича, без да се замисли",
+      "es": "Una plataforma autoelevable remolcada en mar abierto rodeada de buques de apoyo, una estructura cuyas cubiertas un equipo certificado SCC/VCA cruza sin pensarlo dos veces"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "marathon-martinez-fired-heater-tube-rupture-csb",
     "date": "2026-06-23",
-    "lastUpdated": "2026-06-23",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "fired-heater",
-      "tube-rupture",
-      "renewable-diesel",
-      "hydroprocessing",
+      "reactor technicians",
       "start-up",
-      "safe-operating-limits",
-      "remote-shutdown",
-      "contractors",
-      "process-safety"
+      "fired heater",
+      "csb",
+      "handover",
+      "catalyst loading"
     ],
     "title": {
-      "en": "Sent to the Heater: The Marathon Martinez Lesson",
-      "bg": "Изпратен до пещта: Урокът от Marathon Martinez",
-      "es": "Enviado al horno: La lección de Marathon Martinez"
+      "en": "Reactor Technicians at Start-Up: Lessons from Martinez",
+      "bg": "Реакторните техници при пуска: уроците от Martinez",
+      "es": "Técnicos de reactor en el arranque: lecciones de Martinez"
     },
     "excerpt": {
-      "en": "On 19 November 2023 a field operator was sent to manually shut burners on an overheating fired heater at Marathon Martinez. The tube ruptured. Here's the longer version.",
-      "bg": "На 19 ноември 2023 г. полеви оператор беше изпратен да изключи ръчно горелките на прегряваща пещ в Marathon Martinez. Тръбата се спука. Ето по-дългата версия.",
-      "es": "El 19 de noviembre de 2023 un operador de campo fue enviado a apagar manualmente los quemadores de un horno sobrecalentado en Marathon Martinez. El tubo se rompió. Aquí está la versión larga."
+      "en": "Where should reactor technicians be when a unit restarts after a catalyst change? The Martinez heater fire and a handover checklist for crews.",
+      "bg": "Къде трябва да са реакторните техници, когато инсталацията тръгва след подмяна? Пожарът в пещта в Martinez и списък за предаване от екипа.",
+      "es": "¿Dónde deben estar los técnicos de reactor cuando la unidad arranca tras un cambio de catalizador? El incendio de Martinez y una lista de entrega."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/marathon-martinez-fired-heater-tube-rupture-csb/hero.jpg",
     "heroRetina": "/images/blog/marathon-martinez-fired-heater-tube-rupture-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/marathon-martinez-renewable-fuels-fire-/",
     "source_type": "csb_investigation",
     "source_date": "2025-03-12",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1949,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 779,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "reactor technicians",
+      "bg": "реакторни техници",
+      "es": "técnicos de reactor"
+    },
+    "heroAlt": {
+      "en": "A process plant lit up at night with structures and stacks glowing against a black sky, the start-up hours when reactor technicians should be clear of fired equipment",
+      "bg": "Технологична инсталация, осветена нощем, конструкции и комини светят срещу черното небе, часовете на пуска, когато реакторните техници трябва да са далеч от огневите съоръжения",
+      "es": "Una planta de proceso iluminada de noche, con estructuras y chimeneas brillando contra un cielo negro, las horas del arranque en que los técnicos de reactor deben estar lejos de los equipos con fuego"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "axens-eurecat-catalyst-changeout-crews",
@@ -1000,81 +1024,94 @@
   {
     "slug": "geismar-hydrogen-fluoride-gasket-csb",
     "date": "2026-06-09",
-    "lastUpdated": "2026-06-09",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
+      "contractor oversight",
+      "line breaking",
+      "hydrogen fluoride",
+      "isolation",
       "csb",
-      "hydrogen-fluoride",
-      "hf-alkylation",
-      "mechanical-integrity",
-      "management-of-change",
-      "gasket-failure",
-      "permit-to-work",
-      "line-breaking",
-      "contractors",
-      "process-safety"
+      "permits"
     ],
     "title": {
-      "en": "The Gasket They Meant to Replace: Geismar's HF Lesson",
-      "bg": "Уплътнението, което смятаха да сменят: Урокът от Geismar с HF",
-      "es": "La junta que pensaban reemplazar: La lección de HF de Geismar"
+      "en": "Turnaround Contractor Oversight at Line Breaks: Geismar HF",
+      "bg": "Надзор над изпълнителите при ремонт: отваряне на линии, Geismar",
+      "es": "Supervisión de contratistas en paradas: aperturas de línea, Geismar"
     },
     "excerpt": {
-      "en": "Three HF releases in under three years at Honeywell Geismar. The CSB found every one was preventable. Here is the longer version for the crews who break HF lines.",
-      "bg": "Три изпускания на HF за по-малко от три години в Honeywell Geismar. CSB установи, че всяко от тях е било предотвратимо. Ето по-дългата версия за екипите, които отварят HF линии.",
-      "es": "Tres fugas de HF en menos de tres años en Honeywell Geismar. La CSB concluyó que todas eran evitables. Aquí está la versión larga para los equipos que abren líneas de HF."
+      "en": "Turnaround contractor oversight starts at the flange. Three HF releases at Geismar show why 'drained' on a permit needs proof at the joint.",
+      "bg": "Надзорът над изпълнителите при ремонт започва от фланеца. Три изтичания на HF в Geismar показват защо „източено“ иска доказателство.",
+      "es": "La supervisión de contratistas en paradas empieza en la brida. Tres fugas de HF en Geismar muestran por qué «drenado» exige una prueba."
     },
-    "readingTime": 13,
+    "readingTime": 4,
     "hero": "/images/blog/geismar-hydrogen-fluoride-gasket-csb/hero.jpg",
     "heroRetina": "/images/blog/geismar-hydrogen-fluoride-gasket-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-issues-final-report-on-toxic-hydrogen-fluoride-incidents/",
     "source_type": "csb_investigation",
     "source_date": "2025-05-27",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2792,
+    "word_count": 860,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "turnaround contractor oversight",
+      "bg": "надзор над изпълнителите при ремонт",
+      "es": "supervisión de contratistas en paradas"
+    },
+    "heroAlt": {
+      "en": "A chemical plant lit up at night with steam plumes rising over process structures, the kind of site where turnaround contractor oversight decides who verifies a line before it is opened",
+      "bg": "Химически завод, осветен нощем, с пара над технологичните конструкции, обект, където надзорът над изпълнителите при ремонт решава кой проверява линията, преди да бъде отворена",
+      "es": "Una planta química iluminada de noche con columnas de vapor sobre las estructuras de proceso, el tipo de instalación donde la supervisión de contratistas en paradas decide quién verifica una línea antes de abrirla"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "givaudan-caramel-runaway-reactor-csb",
     "date": "2026-06-02",
-    "lastUpdated": "2026-06-02",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
+      "reactor oversight",
+      "runaway reaction",
+      "relief sizing",
       "csb",
-      "runaway-reaction",
-      "pressure-relief",
-      "reactive-hazard",
-      "batch-reactor",
-      "facility-siting",
-      "control-room",
-      "contractors",
-      "process-safety"
+      "owner's representative",
+      "turnaround"
     ],
     "title": {
-      "en": "When Caramel Explodes: The Givaudan Reactor Lesson",
-      "bg": "Когато карамелът избухва: Урокът от реактора на Givaudan",
-      "es": "Cuando el caramelo explota: La lección del reactor de Givaudan"
+      "en": "Independent Reactor Oversight: What Givaudan Teaches Owners",
+      "bg": "Независим надзор на реактори: какво учи Givaudan собствениците",
+      "es": "Supervisión independiente de reactores: la lección de Givaudan"
     },
     "excerpt": {
-      "en": "The CSB's final report on the 2024 Givaudan explosion: a stuck vent valve and a relief system four times too small. Here is the longer version.",
-      "bg": "Окончателният доклад на CSB за експлозията в Givaudan от 2024 г.: заклещен вентилационен клапан и предпазна система четири пъти по-малка от необходимото. Ето по-дългата версия.",
-      "es": "El informe final de la CSB sobre la explosión de Givaudan de 2024: una válvula de venteo atascada y un sistema de alivio cuatro veces más pequeño de lo necesario. Aquí está la versión larga."
+      "en": "Independent reactor oversight questions what teams stop seeing. The Givaudan runaway shows how an untested assumption sized a relief system wrong.",
+      "bg": "Независимият надзор на реактори пита за това, което екипите вече не виждат. Взривът в Givaudan показва цената на една непроверена предпоставка.",
+      "es": "La supervisión independiente de reactores cuestiona lo que los equipos ya no ven. Givaudan muestra cómo un supuesto sin ensayar falló el alivio."
     },
-    "readingTime": 9,
+    "readingTime": 4,
     "hero": "/images/blog/givaudan-caramel-runaway-reactor-csb/hero.jpg",
     "heroRetina": "/images/blog/givaudan-caramel-runaway-reactor-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-releases-final-report-on-fatal-2024-explosion-at-givaudan-facility-in-louisville-kentucky/",
     "source_type": "csb_investigation",
     "source_date": "2026-05-27",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1730,
+    "word_count": 829,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "independent reactor oversight",
+      "bg": "независим надзор на реактори",
+      "es": "supervisión independiente de reactores"
+    },
+    "heroAlt": {
+      "en": "An industrial process complex at dusk with towers and vessels lit against a darkening sky, the kind of plant where independent reactor oversight questions inherited assumptions",
+      "bg": "Промишлен технологичен комплекс по здрач, кули и съдове, осветени срещу притъмняващото небе, завод, в който независимият надзор на реактори поставя под въпрос наследените допускания",
+      "es": "Un complejo industrial de proceso al anochecer, con torres y recipientes iluminados contra un cielo que oscurece, el tipo de planta donde la supervisión independiente de reactores cuestiona los supuestos heredados"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "topsoe-tk-939-d-sel-hydrocracker-crews",

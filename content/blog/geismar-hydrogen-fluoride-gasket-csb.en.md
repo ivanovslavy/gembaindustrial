@@ -1,128 +1,61 @@
-On June 7, 2024, two workers at Honeywell's Geismar, Louisiana plant opened a flanged connection to swap out a gasket. A flange is just a bolted joint between two pipe sections; the gasket is the seal between them. One of the two workers was a contractor. They had a permit. They had done this job before. The line was supposed to be empty.
+![A chemical plant lit up at night with steam plumes rising over process structures, the kind of site where turnaround contractor oversight decides who verifies a line before it is opened](/images/blog/geismar-hydrogen-fluoride-gasket-csb/hero.jpg)
 
-It was not. Less than a pound of anhydrous hydrogen fluoride — HF — was still inside. When the flange came apart, that HF found the contractor's face. He spent two days in a hospital with second-degree burns.
+*Image: Unsplash.*
 
-Less than a pound. And here is the part that should make you sit up: that was the *small* one. The U.S. Chemical Safety Board investigated three separate HF releases at this single site over a stretch of under three years.
+A permit says the line is drained. The contractor loosens the flange. Who has actually checked that the joint is empty? That gap between a status on paper and a fact at the steel is where turnaround contractor oversight earns its keep. Three hydrogen fluoride releases at one US plant show how it opens, and what an owner can do about it.
 
-*Image: PilMo Kang on Unsplash.*
+## What the CSB found at Geismar
 
-The CSB's final report on the Honeywell Geismar hydrogen fluoride incidents came out May 27, 2025, and it walks through all three. The headline finding is the kind of sentence that should stop a turnaround planner cold. Every one of these releases, the Board concluded, was preventable — using systems the company already had on paper. CSB Chairperson Steve Owens put it plainly: "Not only were these three serious incidents completely unacceptable, our investigation found that they also were entirely preventable."
+In May 2025 the US Chemical Safety Board published its final report on three hydrogen fluoride (HF) releases at the Honeywell plant in Geismar, Louisiana:
 
-This post is for the people who actually break HF lines. The maintenance crews. The breathing-apparatus specialists. The contractor at the manway who was told the line was clear. Because the contractor in the June 2024 incident did everything the training card told him to do, and it still went wrong.
+- **October 2021:** during a start-up, a corroded flange gasket failed and HF hit an operator, who died that day. Corrosion of that gasket type had been known since 2007; the site chose to replace the gaskets by attrition, and the failed one was still in service.
+- **January 2023:** a reboiler ruptured, releasing over 360 kg (800 lb) of HF and over 720 kg (1,600 lb) of chlorine. A replacement had been approved in 2022 but was never funded or carried out, partly because of personnel changes.
+- **June 2024:** a contract worker without face or respiratory protection was burned when residual HF, trapped between a valve plug and a flange, came out as the flange fasteners were loosened. Nobody on the job knew the piping had not been cleared.
 
-## What hydrogen fluoride actually does, so the stakes are clear
+The CSB called all three entirely preventable: the safety systems existed but were not followed.
 
-If you have never worked an HF unit, give the chemistry thirty seconds. It explains why "a small leak" is not a small problem.
+## Why "drained" is a status, not a fact
 
-Anhydrous HF boils at about 19.5 °C (67 °F). That is room temperature. So a release does not pool on the deck the way a heavy oil would — it flashes into a vapor cloud and rides the wind. That is exactly why the January 2023 release at Geismar (more on it below) sent neighboring facilities into shelter-in-place.
+The June 2024 case is the one a turnaround team can act on. The permit said one thing; the pipe held another. Liquid hides in low points, dead legs and the cavities of valves. A bulk drain does not reach them.
 
-On skin, HF does not behave like a normal acid. Technically it is a *weak* acid — and that is precisely what makes it dangerous. It soaks through intact skin before your nerves feel much pain. Then, deep in the tissue, it breaks apart into fluoride ions. Those ions grab the calcium and magnesium your cells need to function. The result is tissue that dies and liquefies from the inside out. And for a burn of any real size, the body can drop so low on calcium — systemic hypocalcemia — that it can stop a heart.
+On a reactor job the same pattern shows up at every joint the crew opens: unheading the top cover, removing nozzle flanges, swinging blinds, breaking the outlet collector. The process side issues the permit; the contractor holds the spanner. Unless someone checks the step between the two, each side assumes the other did.
 
-The medical literature flags burns larger than about 160 cm² (25 square inches) as a serious systemic-toxicity risk. The pain is treacherous, too: at concentrations at or below 20%, you might not feel it for up to 24 hours. A worker can get splashed, feel almost nothing, drive home, and then fall apart overnight.
+The other two Geismar cases point the same way. A known defect was "managed by attrition", and a known repair lost its owner when people changed.
 
-The antidote is calcium gluconate — a gel you massage into the skin until the pain stops, plus IV calcium for systemic exposure. If your HF site does not have it staged right at the unit and in the medical bay, that is a gap, full stop. None of this is exotic knowledge inside an HF unit. The point is simply what it costs when a "cleared" line turns out not to be.
-
-## Three releases in under three years
-
-Here is the catalog, in the order the CSB lays it out.
-
-**October 21, 2021 — the fatal one.** During a unit startup, a flanged piping connection failed and released roughly 39 pounds of anhydrous HF. A process operator was caught in it. The report's language is flat and devastating: his personal protective equipment "was not sufficient to protect against either skin or respiratory exposure to HF." He was taken to a hospital and died that day. Property damage came to about $14 million. The gasket that failed was a known problem — and we will come back to *how* known.
-
-**January 23, 2023 — the one the neighbors felt.** During another startup, a reboiler ruptured. (A reboiler is a heat exchanger that boils liquid back into the process.) It released over 800 pounds of anhydrous HF along with more than 1,600 pounds of chlorine gas. The vessel wall had thinned from corrosion. By luck of timing and position, no one was injured — but the cloud was serious enough that nearby facilities sheltered in place. Property damage: about $4 million.
-
-**June 7, 2024 — the contractor's burn.** The incident this post opened with. Two workers opened HF piping to replace gaskets; the connection "was not adequately emptied of HF prior to the start of the work." The release was under a pound. The contract worker took serious facial burns and two days in the hospital.
-
-One fatality. One serious injury. Roughly $18 million in damage. Three different failure modes — a gasket, a vessel, a line isolation. And a single conclusion ties them all together. The CSB found that "all three incidents resulted from the ineffective implementation of Honeywell's existing safety management systems. Had Honeywell followed its existing normal procedures, policies, and practices, it could have, and likely would have, prevented each of the three incidents."
-
-Read that twice. The problem was not that they lacked a procedure. The problem was the gap between the procedure on the shelf and the work at the flange. And that gap is where contractors live.
-
-## The 2007 decision that set the table
-
-The October 2021 fatality did not start in 2021. It started in 2007.
-
-That year, Honeywell identified a new gasket technology for the HF service and ran a Management of Change analysis on it — the formal review you do before changing equipment or a procedure. The engineering recognized the corrosion problem. The fix existed. And then the company made a decision that sounds reasonable in a budget meeting and is lethal on a fourteen-year horizon. Rather than proactively replacing the gaskets across the whole unit, it would replace them **by attrition** — swap each one out only when it happened to come apart for some other reason.
-
-"By attrition" is a quiet phrase. Here is what it means in practice. A gasket flagged as a corrosion risk stays in service — holding back a chemical that flashes to vapor at room temperature — until something else gives you a reason to open that specific flange. The gasket that failed in October 2021 was still in the unit fourteen years after the better option was identified. It had simply never been *its turn*.
-
-The CSB also found that inspectors at the site "did not use available technologies" that would have caught the deterioration earlier — including HF atmospheric monitors and acid-indicating paint, which changes color wherever HF is weeping. The tools to see the problem existed. They were just not being used.
-
-![Close-up of a corroded industrial pipe and vent fitting, the kind of weathered connection that hides wall loss and weeping until a flange is opened.](/images/blog/geismar-hydrogen-fluoride-gasket-csb/mid.jpg)
+![Close-up of a corroded industrial pipe and vent fitting, the kind of weathered joint where turnaround contractor oversight should ask for proof that the line is clear](/images/blog/geismar-hydrogen-fluoride-gasket-csb/mid.jpg)
 
 *Image: Eric Prouzet on Unsplash.*
 
-This is the part that should land for anyone who has ever stood at a manway with a torque wrench. Mechanical integrity failures rarely announce themselves. A gasket "managed by attrition" looks exactly like a gasket that is fine — right up until you break the joint. The crew on a line never gets to see the 2007 MoC analysis. They just inherit its consequences.
+## What turnaround contractor oversight should check at a line break
 
-## The engineer who left in April 2022
+An owner's representative on the reactor side does not replace the permit system. The job is to check, every shift, that the system is being used as written. For any line break on or around the reactor:
 
-The January 2023 reboiler rupture has a different shape. And it is the one the CSB pushed hardest on — all the way up to recommending that OSHA change a federal regulation.
+| Check | What good looks like | Red flag |
+|---|---|---|
+| Isolation list | Every valve and blind on a signed list, matching the P&ID | "Operations isolated it" with no list |
+| Draining and venting | Low points and dead legs named and drained, valve cavities vented | Drained "from the main drain" only |
+| Proof at the joint | Pressure gauge or bleed checked, first bolts cracked away from the face | Fasteners removed evenly, all at once |
+| PPE for residual product | Face and respiratory protection matched to the substance, not to the task | "It is drained, so normal PPE" |
+| First aid for the hazard | Specific antidote or kit at the work front (for HF, calcium gluconate) | Kit in the medical building only |
+| Permit prepared in time | Isolations done the evening before | Crew waits at the flange while isolations are set |
 
-The reboiler's poor condition was known. A capital project to replace it had been approved. But the project was unfunded and never executed — and the reason is almost mundane. The CSB found that only one employee at the Geismar site had a real working knowledge of the reboiler's condition. When that engineer left the company in April 2022, Honeywell never reassigned the capital project to anyone else. The knowledge walked out the door. The project quietly died. And nine months later the vessel let go, with 800 pounds of HF and 1,600 pounds of chlorine behind it.
+Two of these are also schedule items. Permits and isolations not prepared the evening before are one of the places where a turnaround loses hours, and the pressure to recover that time lands on the person at the flange.
 
-Honeywell had a system for exactly this. It is called Management of Organizational Change. The idea is simple: when a person leaves or a role gets restructured, you ask *what did they know that the next person needs to know, and what were they holding that now has no owner?* The system existed. It just was not applied to the departure.
+## Writing it down so it gets acted on
 
-The CSB considered this important enough to recommend that OSHA amend its Process Safety Management standard — to require reviews of organizational changes that affect process safety. Not just changes to equipment and chemistry, but changes to *people and roles*. That is a notable thing to put in a refinery-adjacent report, because every turnaround is an organizational-change event in miniature. People rotate in. Knowledge that lived in one operator's head gets handed to a contractor crew who arrived last week. The Geismar reboiler is what it looks like when that handover does not happen, and the gap runs for months instead of a shift.
+Oversight is only useful if the owner reads it. A daily written report should cover planned against actual crew, work done, the critical path, lost time with its cause, safety observations and escalations. A line break done without proof at the joint belongs in that report on the same day, without names and without blame, as a question the contractor can answer: was the joint verified, and by whom?
 
-## "The line was empty" — the June 2024 incident up close
+Where phones are banned, the record is the permit, the isolation list and the timesheet signed by the client's supervisor. A fact written into a signed timesheet is hard to argue with later.
 
-Now back to the contractor. His incident is the one a crew lead can do the most about.
+## What to check before your next turnaround
 
-Walk it from his side of the flange. He has a permit. On paper, the line has been isolated and drained. He is replacing a gasket — routine maintenance, the most ordinary task on an HF unit, the kind of job that fills a turnaround punch list. He breaks the joint expecting nothing, because nothing is what the permit promised. And the connection "was not adequately emptied of HF" — so a residual amount, less than a pound, sprays his face.
+- Ask for the isolation list for every planned line break on reactor and catalyst vessels before the shutdown starts.
+- Make "proof at the joint" a written step in the line-break procedure, signed by the person who opens it.
+- Match PPE for line breaks to the worst residual product, not to the job title.
+- Check that substance-specific first aid sits at the work front.
+- List every known defect "managed by attrition" in the scope and decide which ones this turnaround closes.
+- Give every approved repair a named owner, and reassign it when that person leaves.
 
-The training card covers the visible hazards. It tells you HF is dangerous, tells you the PPE, tells you the antidote. What the card does not cover is the gap between two statements. One is "the line has been isolated and drained" — a checkbox. The other is "I have personally verified this specific joint is empty and depressurized" — a physical fact. Those are not the same statement. The first is a status someone upstream asserted. The second is something you confirm at the steel, with your own monitor, before the last bolts come off.
+**Source:** [CSB final report on the toxic hydrogen fluoride incidents at Honeywell Geismar](https://www.csb.gov/us-chemical-safety-board-issues-final-report-on-toxic-hydrogen-fluoride-incidents/)
 
-Residual HF in a drained line is not a freak event. Low points trap liquid. Dead legs — sections of pipe with no flow through them — hold inventory a bulk drain never touches. A line can read "drained" at the operations panel and still have a pocket of HF waiting at the exact flange you are about to open. The standard procedure for line-breaking on toxic service exists for precisely this reason: "we drained it" is not proof that *this joint* is clear.
-
-The honest lesson here is not "the contractor made a mistake." Based on what the report documents, he followed the permit. The lesson is that an HF line-break is a job where the person breaking the joint has to be empowered — and expected — to verify isolation independently, and to stop if that verification is missing. That is a culture and a permit-system question more than an individual one.
-
-```mermaid
-sequenceDiagram
-    participant Ops as Operations (isolation owner)
-    participant PTW as Permit issuer
-    participant Lead as Entry / break lead
-    participant Crew as Crew at the flange
-    Ops->>PTW: Line isolated, drained, depressured
-    PTW->>Lead: Permit issued
-    Lead->>Crew: Brief, PPE, antidote staged
-    Crew->>Crew: Independent check — monitor at the joint, crack & verify zero
-    Crew-->>Lead: STOP if any reading, pressure, or doubt
-    Crew->>Crew: Break joint only after own verification
-```
-
-The diagram is not clever. It is deliberately boring — because the failure in June 2024 was the loss of that one verification step, the crew's own check between "the permit says clear" and "I take the bolts off." On HF, that step is not bureaucracy. It is the difference between a routine gasket swap and two days in a burns unit.
-
-## What this means for HF alky crews
-
-A fair objection: Geismar is a fluorochemical plant making refrigerant, not a refinery. True. But HF is HF, and the hazard transfers directly to the place a lot of our readers work — the HF **alkylation** unit.
-
-Roughly 42 U.S. refineries ran HF alkylation as of late 2024 — about a third of the operating fleet. In an HF alky unit, hydrofluoric acid is the *catalyst*: it drives the reaction that turns light olefins into high-octane blendstock. And because it is a catalyst, it is not used up — it circulates, in large inventory, indefinitely. The documented period of greatest exposure potential is not normal running. It is **equipment maintenance**. Which is to say: turnarounds. Which is to say: contractor crews.
-
-That is the whole reason a report about a Louisiana refrigerant plant belongs on a contractor's blog. Every one of the three Geismar failure modes has a turnaround twin:
-
-- **The gasket by attrition** is the line item that keeps getting deferred to "next TA." The corrosion is known, the better spec exists, and the replacement keeps losing to budget — until a joint you are paid to open turns out to be the one that was overdue.
-- **The reboiler with no owner** is the knowledge that walks off site between turnarounds — the long-service operator who retires, the process engineer who transfers, taking the unwritten history of which vessel is thin and which line traps liquid.
-- **The line that wasn't empty** is the most ordinary task on the unit, the gasket swap, on a system where "drained" upstream and "empty at this joint" are not the same fact.
-
-Our crew trains breathing-apparatus work and toxic line-breaking against exactly this scenario — the residual-inventory case, where the panel says clear and the flange disagrees. SCC/VCA refresher drills cover the HF and H2S line-break sequence every year. But the Geismar report is a useful corrective for anyone who thinks training closes the gap by itself. The failures there were not training failures. They were the gaps between a system on paper and the work at the steel — a deferred gasket, an unowned project, a verification step that got skipped because the permit already said the line was clear.
-
-Training tells a crew what the right step is. It does not guarantee the step happens on a Tuesday when the line "is obviously drained" and the schedule is tight. Closing that last gap is a crew-lead and permit-system job.
-
-## Questions a crew lead should ask before the next HF job
-
-Turn the report into a pre-job checklist. None of these are exotic. All three Geismar incidents would have been touched by at least one.
-
-1. **Who owns the isolation, and have I personally verified this joint?** Not "is the line drained" — "is *this flange* empty and at zero pressure, confirmed with a monitor at the joint." Treat the permit as the start of verification, not the end of it.
-2. **Is calcium gluconate gel staged at the unit, and does the standby team know the burn protocol — including that the pain can be delayed?** Antidote in a cabinet across the plant is not staged.
-3. **What got deferred from the last turnaround on this line?** If the answer is "a gasket or a vessel flagged for corrosion," you are working on borrowed time someone else borrowed.
-4. **What knowledge left since we were last here?** If the operator or engineer who knew this unit's quirks is gone, assume the unwritten history left with them and re-verify the basics.
-5. **Are the corrosion-detection tools actually in use** — HF monitors, acid-indicating paint — or are they in a drawer? Geismar had them and did not use them.
-
-## Credit and further reading
-
-- **U.S. Chemical Safety Board**, final investigation report on the toxic hydrogen fluoride incidents at the Honeywell Performance Materials and Technologies facility in Geismar, Louisiana — released May 27, 2025. [News release and report](https://www.csb.gov/us-chemical-safety-board-issues-final-report-on-toxic-hydrogen-fluoride-incidents/) and the [full PDF](https://www.csb.gov/assets/1/6/honeywell_geismar_investigation_report_-_final.pdf).
-- **OSHA**, [Hazard Information Bulletin: Use of Hydrofluoric Acid in the Petroleum Refining Alkylation Process](https://www.osha.gov/publications/hib19931119) — background on HF as an alkylation catalyst and maintenance exposure.
-- **NIOSH**, [Hydrogen Fluoride / Hydrofluoric Acid: Systemic Agent](https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750030.html) — toxicology, exposure limits, and decontamination.
-- *A review of hydrofluoric acid burn management*, [PMC / NIH](https://pmc.ncbi.nlm.nih.gov/articles/PMC4116323/) — calcium gluconate protocol and systemic toxicity thresholds.
-
-We anonymize the workers in this account on purpose. The report names them; the lesson does not need their names, and their families do not need this page in a search result. What the crews at the sharp end need is the part the training card leaves out — that on HF, the line you were told was empty is a claim, not a fact, until you check it yourself.
-
-*GEMBA Industrial Services runs SCC/VCA-certified breathing-apparatus and confined-space crews out of Varna, Bulgaria, with field experience at Shell, ExxonMobil, BP, Neste and ORLEN sites. If your turnaround has HF or H2S line-breaking on the critical path, [talk to us](https://gembaindustrial.com/en/contact).*
+For more on flanges that were not what the permit said, read our posts on [the wrong flange at Martinez Refining](/en/blog/martinez-refining-wrong-flange-turnaround-blind-csb) and on [flange misidentification at PEMEX Deer Park](/en/blog/pemex-deer-park-flange-misidentification). To put independent eyes on your contractors, see our [reactor oversight service](/en/services/reactor-oversight).
