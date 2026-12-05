@@ -163,7 +163,12 @@
       "send": "Send message",
       "sending": "Sending...",
       "success": "Message sent successfully!",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "privacy_note": {
+        "before": "By sending this form you acknowledge that we process the data in it to reply to you, as described in our ",
+        "link": "Privacy Policy",
+        "after": "."
+      }
     }
   },
   "footer": {
@@ -172,7 +177,6 @@
     "eik": "EIK: 208656371",
     "location": "Varna, Bulgaria",
     "privacy": "Privacy",
-    "terms": "Terms",
     "rights": "All rights reserved"
   },
   "availability": {
@@ -390,5 +394,94 @@
       }
     ],
     "cta": "Discuss your turnaround"
+  },
+  "privacy": {
+    "page_title": "Privacy Policy",
+    "updated_label": "Last updated",
+    "updated": "05.12.2026",
+    "intro": "This page explains what personal data the gembaindustrial.com website processes, why, for how long and who receives it. It describes how the site actually works: a contact form, no user accounts, no database, no analytics.",
+    "sections": [
+      {
+        "h": "1. Who is responsible (controller)",
+        "p": [
+          "GEMBA EOOD (ГЕМБА ЕООД), EIK 208656371, Varna, Bulgaria. GEMBA Industrial Services is the industrial division of GEMBA EOOD.",
+          "For any question about your data, or to exercise your rights, write to contacts@gembaindustrial.com."
+        ]
+      },
+      {
+        "h": "2. What data we process",
+        "p": [
+          "When you send the contact form:"
+        ],
+        "li": [
+          "your name, your email address and your message (required) and a subject (optional);",
+          "the IP address from which the form was sent."
+        ],
+        "p2": [
+          "When you only visit the site, our web server records a standard access log entry: IP address, date and time, the requested address, the referring page and the browser identifier (user agent)."
+        ]
+      },
+      {
+        "h": "3. Why we process it and on what legal basis",
+        "li": [
+          "To answer your enquiry and, where it concerns our services, to take steps at your request before a possible contract: Art. 6(1)(b) GDPR.",
+          "To answer business correspondence that does not lead to a contract, and to protect the form and the site against spam, abuse and attacks (the Cloudflare Turnstile check, a limit of 5 messages per hour per IP address, server logs): our legitimate interest, Art. 6(1)(f) GDPR."
+        ],
+        "p2": [
+          "Providing your data is voluntary. Without a name, an email address and a message we cannot answer you. We do not use your data for marketing, profiling or automated decision-making."
+        ]
+      },
+      {
+        "h": "4. What happens to a form message",
+        "li": [
+          "The message is not stored on the web server or in any database. The server forwards it as an email to our mailbox contacts@gembaindustrial.com; the email contains the form fields and the sender's IP address.",
+          "An automatic confirmation email is sent to the address you entered.",
+          "For the rate limit, the IP address is kept only in the server's memory, for at most one hour."
+        ]
+      },
+      {
+        "h": "5. How long we keep it",
+        "li": [
+          "Form messages stay in our mailbox for as long as they are needed to handle your enquiry and the business relationship that may follow. If a contract follows, the correspondence is kept for the periods required by law (for example, accounting and tax rules). Otherwise we delete it when it is no longer needed, or earlier at your request.",
+          "Web server access logs are deleted automatically after 14 days.",
+          "Technical error logs of the server application are overwritten automatically once their size limit is reached, in practice within days. They contain no form content; an email address can appear in them only if sending an email fails."
+        ]
+      },
+      {
+        "h": "6. Who receives the data",
+        "li": [
+          "Hosting: Hetzner Online GmbH, Germany. Both the web server and our mail server (the mailbox contacts@gembaindustrial.com) run on servers at Hetzner in Germany.",
+          "Cloudflare, Inc.: every request to the site passes through Cloudflare's network (CDN and protection), so Cloudflare processes your IP address and the request data. The anti-spam check Cloudflare Turnstile is loaded from Cloudflare on the site's pages; it evaluates technical signals from your browser, and our server sends the check token and your IP address to Cloudflare for verification when you submit the form.",
+          "Google: the site's fonts are loaded from Google Fonts (fonts.googleapis.com, fonts.gstatic.com), so your browser sends your IP address to Google when it loads them."
+        ],
+        "p2": [
+          "Cloudflare and Google are based in the USA and may process data outside the EU; both participate in the EU–U.S. Data Privacy Framework. We do not sell or pass your data to anyone else."
+        ]
+      },
+      {
+        "h": "7. Cookies and similar technologies",
+        "p": [
+          "The site itself sets no cookies and uses no analytics, advertising or tracking tools. It stores only your choice of light or dark theme in your browser's local storage (key \"gemba-theme\"); this stays on your device and is not sent to us. Cloudflare's own processing for the CDN and Turnstile is described in Cloudflare's privacy policy."
+        ]
+      },
+      {
+        "h": "8. Your rights",
+        "p": [
+          "You have the right to access your data, to have it corrected or erased, to restrict its processing, to data portability, and to object to processing based on our legitimate interest. Write to contacts@gembaindustrial.com; we answer within one month."
+        ]
+      },
+      {
+        "h": "9. Right to complain",
+        "p": [
+          "You can lodge a complaint with the Bulgarian supervisory authority, the Commission for Personal Data Protection (Комисия за защита на личните данни, КЗЛД), www.cpdp.bg, or with the supervisory authority of the EU country where you live or work."
+        ]
+      },
+      {
+        "h": "10. Changes",
+        "p": [
+          "When the way the site processes data changes, we update this page and the date at the top."
+        ]
+      }
+    ]
   }
 }

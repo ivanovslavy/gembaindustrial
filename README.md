@@ -84,6 +84,22 @@ the rendered pages). The only shared link is to the parent page, https://gembate
 (`parentOrganization` in JSON-LD, footer "GEMBA Team", `llms.txt` "Parent").
 Do not add links to gembait.com or the software products here.
 
+## Privacy policy (2026-12-05)
+
+`/en/privacy`, `/bg/privacy`, `/es/privacy` — `src/pages/Privacy.jsx`, text in
+`src/i18n/<lang>.json` → `privacy`, meta in `src/seo/pages.json` → `privacy` (so it is
+prerendered with canonical/hreflang, gets its own share card, a sitemap entry and a section
+in `llms-full.txt`; `llms.txt` lists it under Key Pages). Linked from the footer
+(`footer.privacy`) and from a note under the contact form (`contact.form.privacy_note`).
+The unused `footer.terms` key was removed — there is no terms page.
+
+The text describes what the code does. **When you change any of these, update the policy
+in all three languages and its date:** the fields `/api/contact` accepts or where it mails
+them (`server.cjs`), the rate limit, the auto-reply, anything stored on disk or in a
+database, third-party resources in `index.html` (today: Cloudflare Turnstile and Google
+Fonts), cookies/localStorage (today: only `gemba-theme`), the hosting, the Apache log
+rotation (today: 14 days) or the journald limit.
+
 ## License
 
 Released under the [MIT License](./LICENSE).

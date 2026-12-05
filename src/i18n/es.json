@@ -163,7 +163,12 @@
       "send": "Enviar",
       "sending": "Enviando...",
       "success": "¡Mensaje enviado!",
-      "error": "Algo salió mal. Inténtalo de nuevo."
+      "error": "Algo salió mal. Inténtalo de nuevo.",
+      "privacy_note": {
+        "before": "Al enviar este formulario acepta que tratemos sus datos para responderle, según se describe en nuestra ",
+        "link": "Política de privacidad",
+        "after": "."
+      }
     }
   },
   "footer": {
@@ -172,7 +177,6 @@
     "eik": "EIK: 208656371",
     "location": "Varna, Bulgaria",
     "privacy": "Privacidad",
-    "terms": "Términos",
     "rights": "Todos los derechos reservados"
   },
   "availability": {
@@ -390,5 +394,94 @@
       }
     ],
     "cta": "Hablemos de su parada"
+  },
+  "privacy": {
+    "page_title": "Política de privacidad",
+    "updated_label": "Última actualización",
+    "updated": "05.12.2026",
+    "intro": "Esta página explica qué datos personales trata el sitio gembaindustrial.com, para qué, durante cuánto tiempo y quién los recibe. Describe cómo funciona realmente el sitio: un formulario de contacto, sin cuentas de usuario, sin base de datos y sin analítica.",
+    "sections": [
+      {
+        "h": "1. Responsable del tratamiento",
+        "p": [
+          "GEMBA EOOD (ГЕМБА ЕООД), EIK 208656371, Varna, Bulgaria. GEMBA Industrial Services es la división industrial de GEMBA EOOD.",
+          "Para cualquier pregunta sobre sus datos o para ejercer sus derechos, escriba a contacts@gembaindustrial.com."
+        ]
+      },
+      {
+        "h": "2. Qué datos tratamos",
+        "p": [
+          "Cuando envía el formulario de contacto:"
+        ],
+        "li": [
+          "su nombre, su dirección de correo electrónico y su mensaje (obligatorios) y un asunto (opcional);",
+          "la dirección IP desde la que se envió el formulario."
+        ],
+        "p2": [
+          "Cuando solo visita el sitio, nuestro servidor web registra una entrada estándar en el registro de accesos: dirección IP, fecha y hora, la dirección solicitada, la página de procedencia y el identificador del navegador (user agent)."
+        ]
+      },
+      {
+        "h": "3. Para qué los tratamos y con qué base jurídica",
+        "li": [
+          "Para responder a su consulta y, cuando se refiere a nuestros servicios, para aplicar a petición suya medidas previas a un posible contrato: art. 6, apartado 1, letra b) del RGPD.",
+          "Para responder a correspondencia comercial que no lleva a un contrato y para proteger el formulario y el sitio contra spam, abusos y ataques (la verificación Cloudflare Turnstile, un límite de 5 mensajes por hora y dirección IP, registros del servidor): nuestro interés legítimo, art. 6, apartado 1, letra f) del RGPD."
+        ],
+        "p2": [
+          "Facilitar sus datos es voluntario. Sin nombre, correo electrónico y mensaje no podemos responderle. No usamos sus datos para marketing, elaboración de perfiles ni decisiones automatizadas."
+        ]
+      },
+      {
+        "h": "4. Qué ocurre con un mensaje del formulario",
+        "li": [
+          "El mensaje no se guarda en el servidor web ni en ninguna base de datos. El servidor lo reenvía como correo electrónico a nuestro buzón contacts@gembaindustrial.com; el correo contiene los campos del formulario y la dirección IP del remitente.",
+          "Se envía un correo automático de confirmación a la dirección que usted indicó.",
+          "Para el límite de envíos, la dirección IP se guarda solo en la memoria del servidor, como máximo una hora."
+        ]
+      },
+      {
+        "h": "5. Cuánto tiempo los conservamos",
+        "li": [
+          "Los mensajes del formulario permanecen en nuestro buzón mientras sean necesarios para atender su consulta y la relación comercial que pueda seguir. Si se celebra un contrato, la correspondencia se conserva durante los plazos que exige la ley (por ejemplo, las normas contables y fiscales). En otro caso la eliminamos cuando ya no es necesaria, o antes si usted lo solicita.",
+          "Los registros de acceso del servidor web se eliminan automáticamente a los 14 días.",
+          "Los registros técnicos de errores de la aplicación del servidor se sobrescriben automáticamente al alcanzar su límite de tamaño, en la práctica en pocos días. No contienen el contenido del formulario; una dirección de correo solo puede aparecer en ellos si falla el envío de un correo."
+        ]
+      },
+      {
+        "h": "6. Quién recibe los datos",
+        "li": [
+          "Alojamiento: Hetzner Online GmbH, Alemania. Tanto el servidor web como nuestro servidor de correo (el buzón contacts@gembaindustrial.com) funcionan en servidores de Hetzner en Alemania.",
+          "Cloudflare, Inc.: cada solicitud al sitio pasa por la red de Cloudflare (CDN y protección), por lo que Cloudflare trata su dirección IP y los datos de la solicitud. La verificación antispam Cloudflare Turnstile se carga desde Cloudflare en las páginas del sitio; evalúa señales técnicas de su navegador y, al enviar el formulario, nuestro servidor envía a Cloudflare el código de la verificación y su dirección IP para confirmarla.",
+          "Google: las fuentes tipográficas del sitio se cargan desde Google Fonts (fonts.googleapis.com, fonts.gstatic.com), por lo que su navegador envía su dirección IP a Google al cargarlas."
+        ],
+        "p2": [
+          "Cloudflare y Google tienen su sede en EE. UU. y pueden tratar datos fuera de la UE; ambas participan en el Marco de Privacidad de Datos UE-EE. UU. (EU–U.S. Data Privacy Framework). No vendemos ni cedemos sus datos a nadie más."
+        ]
+      },
+      {
+        "h": "7. Cookies y tecnologías similares",
+        "p": [
+          "El sitio no instala cookies propias ni usa herramientas de analítica, publicidad o seguimiento. Solo guarda su elección de tema claro u oscuro en el almacenamiento local de su navegador (clave \"gemba-theme\"); se queda en su dispositivo y no se nos envía. El tratamiento propio de Cloudflare para la CDN y Turnstile se describe en la política de privacidad de Cloudflare."
+        ]
+      },
+      {
+        "h": "8. Sus derechos",
+        "p": [
+          "Tiene derecho a acceder a sus datos, a rectificarlos o suprimirlos, a limitar su tratamiento, a la portabilidad y a oponerse al tratamiento basado en nuestro interés legítimo. Escriba a contacts@gembaindustrial.com; respondemos en el plazo de un mes."
+        ]
+      },
+      {
+        "h": "9. Derecho a reclamar",
+        "p": [
+          "Puede presentar una reclamación ante la autoridad de control búlgara, la Comisión para la Protección de Datos Personales (Комисия за защита на личните данни, КЗЛД), www.cpdp.bg, o ante la autoridad de control del país de la UE donde vive o trabaja."
+        ]
+      },
+      {
+        "h": "10. Cambios",
+        "p": [
+          "Cuando cambie la forma en que el sitio trata los datos, actualizaremos esta página y la fecha que figura al principio."
+        ]
+      }
+    ]
   }
 }

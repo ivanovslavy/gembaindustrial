@@ -1,10 +1,11 @@
 import { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 const TURNSTILE_SITEKEY = '0x4AAAAAAC-GigJLFZlSeJKL';
 
 export default function Contact() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState(null);
@@ -48,6 +49,7 @@ export default function Contact() {
             {status==='success'&&<div className="text-sm font-medium px-4 py-3 rounded-lg text-center" style={{backgroundColor:'rgba(5,150,105,0.08)',color:'#059669'}}>{t('contact.form.success')}</div>}
             {status==='error'&&<div className="text-sm font-medium px-4 py-3 rounded-lg text-center" style={{backgroundColor:'rgba(220,38,38,0.08)',color:'#DC2626'}}>{t('contact.form.error')}</div>}
             <div className="pt-1 flex justify-center"><button type="submit" disabled={sending} className="btn-primary text-sm" style={{opacity:sending?0.6:1}}>{sending?t('contact.form.sending'):`${t('contact.form.send')} →`}</button></div>
+            <p className="text-xs text-center" style={{ color: 'var(--text-tertiary)', lineHeight: 1.6 }}>{t('contact.form.privacy_note.before')}<Link to={`/${i18n.language}/privacy`} style={{ color: 'var(--color-primary)' }}>{t('contact.form.privacy_note.link')}</Link>{t('contact.form.privacy_note.after')}</p>
           </form>
         </div>
       </div>

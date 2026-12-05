@@ -15,6 +15,7 @@ import BlogPost from './pages/BlogPost';
 import Team from './pages/Team';
 import Contact from './pages/Contact';
 import Availability from './pages/Availability';
+import Privacy from './pages/Privacy';
 
 function LangWrapper({ children }) {
   const { lang } = useParams();
@@ -52,6 +53,7 @@ export default function App() {
             <Route path="/:lang/team" element={<LangWrapper><Team /></LangWrapper>} />
             <Route path="/:lang/availability" element={<LangWrapper><Availability /></LangWrapper>} />
             <Route path="/:lang/contact" element={<LangWrapper><Contact /></LangWrapper>} />
+            <Route path="/:lang/privacy" element={<LangWrapper><Privacy /></LangWrapper>} />
             <Route path="*" element={<Navigate to="/en" replace />} />
           </Routes>
         </main>

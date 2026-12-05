@@ -36,6 +36,7 @@ export default function Footer() {
         </div>
         <div className="mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3" style={{ borderTop: '1px solid var(--border-color)' }}>
           <p className="text-xs" style={{ color: 'var(--text-tertiary)' }}>© 2026 {t('footer.company')}. {t('footer.rights')}.</p>
+          <Link to={`/${lang}/privacy`} className="text-xs no-underline" style={{ color: 'var(--text-tertiary)' }}>{t('footer.privacy')}</Link>
         </div>
       </div>
     </footer>

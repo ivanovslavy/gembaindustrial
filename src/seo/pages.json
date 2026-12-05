@@ -128,5 +128,18 @@
       "bg": "Свържете се с нас за реакторни екипи или независим надзор на реакторен ремонт. Варна, България, работим в цяла Европа.",
       "es": "Contáctenos para equipos de reactor o supervisión independiente de paradas de reactores. Varna, Bulgaria, trabajamos en toda Europa."
     }
+  },
+  "privacy": {
+    "pathSuffix": "/privacy",
+    "title": {
+      "en": "Privacy Policy | GEMBA Industrial",
+      "bg": "Политика за поверителност | ГЕМБА Индустриални",
+      "es": "Política de privacidad | GEMBA Industrial"
+    },
+    "description": {
+      "en": "How gembaindustrial.com handles personal data: the contact form, what is sent where, retention, recipients (hosting, Cloudflare), your GDPR rights and the right to complain to the CPDP.",
+      "bg": "Как gembaindustrial.com обработва лични данни: формата за контакт, кое къде отива, срокове, получатели (хостинг, Cloudflare), правата Ви по GDPR и жалба до КЗЛД.",
+      "es": "Cómo trata gembaindustrial.com los datos personales: el formulario de contacto, qué se envía y adónde, plazos, destinatarios (alojamiento, Cloudflare), sus derechos RGPD y reclamación."
+    }
   }
 }

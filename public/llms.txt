@@ -58,6 +58,7 @@ SCC/VCA (TÜV Rheinland), BA/N2 inert entry, Confined Space Entry, Rigging, Fork
 - About: https://gembaindustrial.com/en/about
 - Blog: https://gembaindustrial.com/en/blog
 - Contact: https://gembaindustrial.com/en/contact
+- Privacy policy (contact form data, retention, recipients, GDPR rights): https://gembaindustrial.com/en/privacy
 Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Full text of every page (English): https://gembaindustrial.com/llms-full.txt
 

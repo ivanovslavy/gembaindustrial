@@ -322,6 +322,38 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- /privacy -->
+  <url>
+    <loc>https://gembaindustrial.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/privacy"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gembaindustrial.com/bg/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/privacy"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://gembaindustrial.com/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gembaindustrial.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://gembaindustrial.com/bg/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gembaindustrial.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gembaindustrial.com/en/privacy"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
   <!-- Blog posts -->
   <url>
     <loc>https://gembaindustrial.com/en/blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors</loc>

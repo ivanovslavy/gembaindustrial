@@ -26,6 +26,7 @@ const staticPages = [
   { path: '/team', changefreq: 'monthly', priority: '0.7', src: ['src/pages/Team.jsx'], lastmod: '2026-09-15' },
   { path: '/availability', changefreq: 'weekly', priority: '0.9', src: ['src/pages/Availability.jsx'], lastmod: '2026-09-18' },
   { path: '/contact', changefreq: 'monthly', priority: '0.8', src: ['src/pages/Contact.jsx'], lastmod: '2026-09-15' },
+  { path: '/privacy', changefreq: 'yearly', priority: '0.3', src: ['src/pages/Privacy.jsx'], lastmod: '2026-12-05' },
 ];
 
 // Date (YYYY-MM-DD) of the newest commit touching any of the files. Runs as root from
