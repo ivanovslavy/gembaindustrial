@@ -1003,79 +1003,94 @@
   {
     "slug": "topsoe-tk-939-d-sel-hydrocracker-crews",
     "date": "2026-05-26",
-    "lastUpdated": "2026-05-26",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
     "category": "Industry Commentary",
     "cluster": "industry-commentary",
     "tags": [
-      "topsoe",
-      "tk-939-d-sel",
       "hydrocracker",
-      "catalyst-changeout",
-      "middle-distillate",
-      "niw-catalyst",
-      "contractors",
-      "turnaround"
+      "catalyst changeout",
+      "catalyst loading",
+      "dense loading",
+      "inert entry",
+      "turnaround planning"
     ],
     "title": {
-      "en": "Topsoe TK-939 D-sel: Notes for Hydrocracker Crews",
-      "bg": "Topsoe TK-939 D-sel: Бележки за хидрокрекинг екипи",
-      "es": "Topsoe TK-939 D-sel: Notas para equipos de hidrocracker"
+      "en": "Hydrocracker Catalyst Changeout After a Grade Switch",
+      "bg": "Смяна на катализатор в хидрокрекинг след смяна на марката",
+      "es": "Cambio de catalizador del hidrocraqueo tras cambiar de grado"
     },
     "excerpt": {
-      "en": "Topsoe's May 2026 case study credits TK-939 D-sel with $7.6M of extra profit per cycle at a European refinery. Here is what the same decision looks like at the manway.",
-      "bg": "Customer case-ът на Topsoe от май 2026 г. приписва на TK-939 D-sel $7.6 млн. допълнителна печалба на цикъл в европейска рафинерия. Ето как изглежда същото решение при manway-а.",
-      "es": "El caso de cliente de Topsoe de mayo de 2026 atribuye a TK-939 D-sel un beneficio extra de 7,6 M$ por ciclo en una refinería europea. Esto es lo que la misma decisión parece en la boca de hombre."
+      "en": "A new catalyst grade changes the loading diagram, the bags and the unloading time. What to check before a hydrocracker catalyst changeout.",
+      "bg": "Новата марка катализатор променя схемата, чувалите и времето за разтоварване. Какво да проверите преди смяна на катализатор в хидрокрекинг.",
+      "es": "Un nuevo grado cambia el esquema, los sacos y el tiempo de descarga. Qué comprobar antes del cambio de catalizador del hidrocraqueo."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/topsoe-tk-939-d-sel-hydrocracker-crews/hero.jpg",
     "heroRetina": "/images/blog/topsoe-tk-939-d-sel-hydrocracker-crews/hero@2x.jpg",
     "source_url": "https://www.topsoe.com/our-resources/knowledge/customer-cases",
-    "source_type": "catalyst_bulletin",
+    "source_type": "industry_publication",
     "source_date": "2026-05-18",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2100,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 870,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "hydrocracker catalyst changeout",
+      "bg": "смяна на катализатор в хидрокрекинг",
+      "es": "cambio de catalizador del hidrocraqueo"
+    },
+    "heroAlt": {
+      "en": "Petrochemical complex on a waterway at dusk, barges in front of lit pipework and stacks, the kind of refinery site where a hydrocracker catalyst changeout is planned",
+      "bg": "Нефтохимически комплекс край воден път по здрач, шлепове пред осветени тръбопроводи и комини: обект, на който се планира смяна на катализатор в хидрокрекинг",
+      "es": "Complejo petroquímico junto a una vía navegable al atardecer, barcazas delante de tuberías y chimeneas iluminadas: el tipo de refinería donde se planifica un cambio de catalizador del hidrocraqueo"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "pce-lake-worth-buried-tank-benzene",
     "date": "2026-05-19",
-    "lastUpdated": "2026-05-19",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Practical Guides",
+    "cluster": "practical-guides",
     "tags": [
-      "osha",
-      "confined-space-entry",
-      "permit-to-work",
+      "scc vca",
+      "confined space",
       "benzene",
-      "toluene",
-      "tank-cleaning",
-      "contractors",
-      "respiratory-protection",
-      "hazard-communication"
+      "fit testing",
+      "tank cleaning",
+      "osha"
     ],
     "title": {
-      "en": "Buried Tank, No Permit: The PCE Lake Worth Lesson",
-      "bg": "Заровен резервоар, без разрешение: Урокът от PCE Lake Worth",
-      "es": "Tanque enterrado, sin permiso: La lección de PCE Lake Worth"
+      "en": "What an SCC VCA Certified Crew Card Does Not Prove",
+      "bg": "Какво не доказва екипът със SCC/VCA сертификат",
+      "es": "Lo que no demuestra una cuadrilla con certificación SCC/VCA"
     },
     "excerpt": {
-      "en": "OSHA's March 2026 citation against a Florida tank contractor: 12 violations, a buried gasoline tank, benzene exposure. Here is what the training card misses.",
-      "bg": "Цитирането на OSHA от март 2026 г. срещу флоридски tank контрагент: 12 нарушения, заровен бензинов резервоар, експозиция на бензен. Ето какво пропуска обучителната карта.",
-      "es": "La citación de OSHA de marzo de 2026 contra un contratista de tanques de Florida: 12 violaciones, un tanque de gasolina enterrado, exposición a benceno. Esto es lo que la tarjeta de formación pasa por alto."
+      "en": "An SCC VCA certified crew passed an exam. The Lake Worth tank death shows what the site must still provide: programme, gas tests, fit tests.",
+      "bg": "Екипът със SCC/VCA сертификат е взел изпит. Смъртта в резервоара в Лейк Уърт показва какво остава за обекта: програма, замерване, fit тест.",
+      "es": "Una cuadrilla con certificación SCC/VCA aprobó un examen. La muerte de Lake Worth muestra lo que falta en obra: programa, mediciones y ajuste."
     },
-    "readingTime": 9,
+    "readingTime": 4,
     "hero": "/images/blog/pce-lake-worth-buried-tank-benzene/hero.jpg",
     "heroRetina": "/images/blog/pce-lake-worth-buried-tank-benzene/hero@2x.jpg",
     "source_url": "https://www.osha.gov/news/newsreleases/atlanta/20260303",
     "source_type": "osha_incident",
     "source_date": "2026-03-03",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 1880,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 868,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "SCC VCA certified crew",
+      "bg": "екип със SCC/VCA сертификат",
+      "es": "cuadrilla con certificación SCC/VCA"
+    },
+    "heroAlt": {
+      "en": "Large fuel storage tanks against a green landscape, the kind of tank-cleaning site where an SCC VCA certified crew is expected to work under a written entry programme",
+      "bg": "Големи резервоари за горива на фона на зелен пейзаж: обект за почистване на резервоари, където от екип със SCC/VCA сертификат се очаква да работи по писмена програма за влизане",
+      "es": "Grandes tanques de almacenamiento de combustible sobre un paisaje verde: el tipo de obra de limpieza de tanques donde a una cuadrilla con certificación SCC/VCA se le exige trabajar con un programa escrito de entrada"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "catalyst-refiners-h2s-decommissioning-csb",
@@ -1118,151 +1133,187 @@
   {
     "slug": "argon-pit-asphyxiation-bacchus-csb",
     "date": "2026-05-05",
-    "lastUpdated": "2026-05-05",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
+      "confined space",
+      "inert entry",
       "argon",
-      "inert-gas-asphyxiation",
-      "confined-space-entry",
-      "autoclave",
-      "contractors",
-      "oxygen-monitoring",
-      "northrop-grumman-bacchus"
+      "nitrogen",
+      "rescue",
+      "life support",
+      "csb"
     ],
     "title": {
-      "en": "When the Pit Fills with Argon: The Bacchus Lesson",
-      "bg": "Когато ямата се напълни с аргон: Урокът от Bacchus",
-      "es": "Cuando el foso se llena de argón: La lección de Bacchus"
+      "en": "Confined Space Entry in a Reactor: The Argon Pit Lesson",
+      "bg": "Влизане в затворено пространство на реактор: урокът с аргона",
+      "es": "Entrada a espacio confinado en un reactor: la lección del argón"
     },
     "excerpt": {
-      "en": "On January 30, 2023, two workers died in an argon-flooded pit beneath an autoclave at Northrop Grumman Bacchus. The CSB's Volume 4 report puts the lesson in one sentence — here is the longer version.",
-      "bg": "На 30 януари 2023 г. двама работници загинаха в яма, изпълнена с аргон, под автоклав в Northrop Grumman Bacchus. Докладът на CSB във Volume 4 свежда урока до едно изречение — ето по-дългата версия.",
-      "es": "El 30 de enero de 2023, dos trabajadores murieron en un foso inundado de argón bajo un autoclave en Northrop Grumman Bacchus. El informe Volume 4 de la CSB resume la lección en una frase — aquí está la versión larga."
+      "en": "Two workers died in an argon-filled pit. What a confined space entry into a reactor needs: deep gas tests, isolation, life support, rescue.",
+      "bg": "Двама загиват в шахта с аргон. Какво иска влизането в затворено пространство на реактор: замерване, изолация, въздух, спасяване.",
+      "es": "Dos trabajadores murieron en un foso con argón. Qué exige la entrada a espacio confinado en un reactor: mediciones, aislamiento y rescate."
     },
-    "readingTime": 13,
+    "readingTime": 4,
     "hero": "/images/blog/argon-pit-asphyxiation-bacchus-csb/hero.jpg",
     "heroRetina": "/images/blog/argon-pit-asphyxiation-bacchus-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-releases-volume-4-of-incident-reports/",
     "source_type": "csb_investigation",
     "source_date": "2026-02-18",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2700,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 865,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "confined space entry reactor",
+      "bg": "влизане в затворено пространство на реактор",
+      "es": "entrada a espacio confinado en reactor"
+    },
+    "heroAlt": {
+      "en": "Petrochemical plant lit at night against a dark sky, the kind of facility where a confined space entry into a reactor or pit can hide pooled inert gas",
+      "bg": "Нефтохимически завод, осветен нощем на тъмно небе: съоръжение, при което влизането в затворено пространство на реактор или шахта може да крие натрупан инертен газ",
+      "es": "Planta petroquímica iluminada de noche contra un cielo oscuro: el tipo de instalación donde la entrada a espacio confinado en un reactor o foso puede esconder gas inerte acumulado"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "forgotten-work-lights-dow-plaquemine-fme",
     "date": "2026-04-28",
-    "lastUpdated": "2026-04-28",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "foreign-material-exclusion",
-      "fme",
-      "confined-space-entry",
+      "box-up",
+      "foreign material exclusion",
+      "reactor internals",
+      "vessel closure",
       "turnaround",
-      "contractors",
-      "ethylene-oxide",
-      "dow-plaquemine"
+      "csb"
     ],
     "title": {
-      "en": "Forgotten Work Lights: The Dow Plaquemine FME Lesson",
-      "bg": "Забравени работни лампи: Урокът от FME при Dow Plaquemine",
-      "es": "Lámparas de trabajo olvidadas: La lección FME de Dow Plaquemine"
+      "en": "Reactor Internals Box-Up: What the Sign-Off Must Prove",
+      "bg": "Затваряне на реактора (box-up): какво трябва да доказва подписът",
+      "es": "Cierre de internos del reactor (box-up): qué debe demostrar la firma"
     },
     "excerpt": {
-      "en": "The CSB's February 2026 report on the Dow Plaquemine ethylene oxide explosion comes down to one detail: portable work lights left inside a reflux drum. Here is what the closure form missed.",
-      "bg": "Докладът на CSB от февруари 2026 г. за експлозията на етиленов оксид в Dow Plaquemine се свежда до един детайл: преносими работни лампи, оставени в reflux drum. Ето какво е пропуснал closure form-ът.",
-      "es": "El informe de febrero de 2026 de la CSB sobre la explosión de óxido de etileno en Dow Plaquemine se reduce a un detalle: lámparas de trabajo portátiles dejadas dentro de un reflux drum. Esto es lo que pasó por alto el formulario de cierre."
+      "en": "Two work lights left in a drum led to the Dow Plaquemine blast. What a reactor internals box-up sign-off must cover: tool log, inspection, repairs.",
+      "bg": "Две лампи, оставени в барабан, водят до взрива в Dow. Какво да покрива затварянето на реактора (box-up): дневник, оглед, ремонти.",
+      "es": "Dos lámparas olvidadas causaron la explosión de Dow. Qué debe cubrir el cierre de internos del reactor: registro, inspección y reparaciones."
     },
-    "readingTime": 9,
+    "readingTime": 4,
     "hero": "/images/blog/forgotten-work-lights-dow-plaquemine-fme/hero.jpg",
     "heroRetina": "/images/blog/forgotten-work-lights-dow-plaquemine-fme/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-releases-investigation-report-on-the-2023-explosion-and-toxic-ethylene-oxide-release-at-dow-plant-in-plaquemine-louisiana/",
     "source_type": "csb_investigation",
     "source_date": "2026-02-26",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 1900,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 822,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "reactor internals box-up",
+      "bg": "затваряне на реактора (box-up)",
+      "es": "cierre de internos del reactor (box-up)"
+    },
+    "heroAlt": {
+      "en": "Chemical plant lit at night seen from a distance, the kind of unit that restarts after a reactor internals box-up and runs for years on what was left inside",
+      "bg": "Химически завод, осветен нощем, гледан отдалеч: инсталация, която се пуска след затваряне на реактора (box-up) и работи години с това, което е останало вътре",
+      "es": "Planta química iluminada de noche vista a distancia: una unidad que arranca tras el cierre de internos del reactor (box-up) y funciona años con lo que quedó dentro"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "honeywell-johnson-matthey-catalyst-crews",
     "date": "2026-04-24",
-    "lastUpdated": "2026-04-24",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
     "category": "Industry Commentary",
     "cluster": "industry-commentary",
     "tags": [
-      "honeywell",
-      "johnson-matthey",
-      "catalyst-technologies",
-      "uop",
-      "turnaround",
-      "contractors",
-      "syngas",
-      "hydrogen"
+      "catalyst handling",
+      "catalyst loading",
+      "methanol",
+      "tubular reactors",
+      "catalyst suppliers",
+      "changeout planning"
     ],
     "title": {
-      "en": "Honeywell-Johnson Matthey: Notes for Catalyst Crews",
-      "bg": "Honeywell-Johnson Matthey: Бележки за катализаторни екипи",
-      "es": "Honeywell-Johnson Matthey: Notas para equipos de catalizadores"
+      "en": "Catalyst Handling Technicians and a Supplier Takeover",
+      "bg": "Техниците по катализатори при смяна на собственика на доставчика",
+      "es": "Técnicos de manipulación de catalizadores ante un cambio de dueño"
     },
     "excerpt": {
-      "en": "Honeywell's amended GBP1.325bn deal for Johnson Matthey's Catalyst Technologies closes by end of August 2026. Here's what changeout crews should track now.",
-      "bg": "Изменената сделка на Honeywell от 1.325 млрд. британски лири за Catalyst Technologies на Johnson Matthey приключва до края на август 2026 г. Ето какво трябва да следят changeout екипите сега.",
-      "es": "El acuerdo modificado de Honeywell por 1.325 mil millones de libras para Catalyst Technologies de Johnson Matthey cierra a finales de agosto de 2026. Esto es lo que los equipos de changeout deben seguir ahora."
+      "en": "Honeywell is buying Johnson Matthey's catalyst business. What catalyst handling technicians and plants should confirm before the next changeout.",
+      "bg": "Honeywell купува катализаторния бизнес на Johnson Matthey. Какво да потвърдят техниците по катализатори и заводите преди смяната.",
+      "es": "Honeywell compra el negocio de catalizadores de Johnson Matthey. Qué deben confirmar los técnicos de manipulación de catalizadores."
     },
-    "readingTime": 9,
+    "readingTime": 4,
     "hero": "/images/blog/honeywell-johnson-matthey-catalyst-crews/hero.jpg",
     "heroRetina": "/images/blog/honeywell-johnson-matthey-catalyst-crews/hero@2x.jpg",
     "source_url": "https://www.honeywell.com/us/en/press/2026/02/honeywell-enters-into-amended-agreement-to-acquire-johnson-matthey-s-catalyst-technologies-business",
     "source_type": "industry_publication",
     "source_date": "2026-02-23",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 1942,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 818,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "catalyst handling technicians",
+      "bg": "техници по катализатори",
+      "es": "técnicos de manipulación de catalizadores"
+    },
+    "heroAlt": {
+      "en": "Vertical pipework and process equipment at a petrochemical plant, the installed base where catalyst handling technicians work whoever owns the catalyst supplier",
+      "bg": "Вертикални тръбопроводи и процесно оборудване в нефтохимически завод: инсталациите, в които работят техниците по катализатори, независимо кой притежава доставчика",
+      "es": "Tuberías verticales y equipos de proceso en una planta petroquímica: la base instalada donde trabajan los técnicos de manipulación de catalizadores, sea quien sea el dueño del proveedor"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "pemex-deer-park-flange-misidentification",
     "date": "2026-04-24",
-    "lastUpdated": "2026-04-24",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "hydrogen-sulfide",
-      "permit-to-work",
-      "contractors",
-      "turnaround"
+      "owner's representative",
+      "reactor oversight",
+      "line breaking",
+      "permit to work",
+      "h2s",
+      "csb"
     ],
     "title": {
-      "en": "Wrong Flange, Right Unit: Reading the PEMEX Deer Park Report",
-      "bg": "Грешен фланец, правилно звено: Прочит на доклада от PEMEX Deer Park",
-      "es": "Brida equivocada, unidad correcta: Lectura del informe de PEMEX Deer Park"
+      "en": "Owner's Site Representative in a Refinery: Deer Park Lessons",
+      "bg": "Представител на собственика в рафинерия: уроците от Deer Park",
+      "es": "Representante del propietario en refinería: lecciones de Deer Park"
     },
     "excerpt": {
-      "en": "The CSB's final report on the 2024 PEMEX Deer Park H2S release: what actually happened, what the training card misses, and what crew leads can do now.",
-      "bg": "Окончателният доклад на CSB за изпускането на H₂S в PEMEX Deer Park през 2024 г.: какво всъщност се случи, какво пропуска обучителната карта и какво могат да направят ръководителите на екипите сега.",
-      "es": "El informe final de la CSB sobre la liberación de H₂S de 2024 en PEMEX Deer Park: qué ocurrió realmente, qué pasa por alto la tarjeta de formación y qué pueden hacer los jefes de equipo ahora."
+      "en": "A wrong flange at PEMEX Deer Park killed two. What an owner's site representative in a refinery should check each shift on reactor line breaks.",
+      "bg": "Грешен фланец в PEMEX Deer Park уби двама. Какво да проверява представителят на собственика в рафинерия всяка смяна при реакторите.",
+      "es": "Una brida equivocada en PEMEX Deer Park mató a dos. Qué debe comprobar el representante del propietario en refinería en cada turno."
     },
-    "readingTime": 8,
+    "readingTime": 4,
     "hero": "/images/blog/pemex-deer-park-flange-misidentification/hero.jpg",
     "heroRetina": "/images/blog/pemex-deer-park-flange-misidentification/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-releases-investigation-report-on-fatal-hydrogen-sulfide-release-at-the-pemex-deer-park-refinery-in-texas/",
     "source_type": "csb_investigation",
     "source_date": "2026-02-23",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 1769,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 847,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "owner's site representative refinery",
+      "bg": "представител на собственика в рафинерия",
+      "es": "representante del propietario en refinería"
+    },
+    "heroAlt": {
+      "en": "Dense red and white refinery piping and valves, the kind of crowded unit where an owner's site representative in a refinery checks which flange is about to be opened",
+      "bg": "Гъсти червено-бели рафинерийни тръбопроводи и вентили: претъпкана инсталация, в която представителят на собственика в рафинерия проверява кой фланец ще се отваря",
+      "es": "Tuberías y válvulas de refinería rojas y blancas muy juntas: una unidad abarrotada donde el representante del propietario en la refinería comprueba qué brida se va a abrir"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "turnaround-planning-execution",

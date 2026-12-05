@@ -2,11 +2,11 @@
   "articleSchema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Honeywell-Johnson Matthey: Notes for Catalyst Crews",
-    "description": "Honeywell's amended GBP1.325bn deal for Johnson Matthey's Catalyst Technologies closes by end of August 2026. What changeout crews should track in the next 90 days.",
+    "headline": "Catalyst Handling Technicians and a Supplier Takeover",
+    "description": "Honeywell is buying Johnson Matthey's catalyst business. What catalyst handling technicians and plants should confirm before the next changeout.",
     "image": "https://gembaindustrial.com/images/blog/honeywell-johnson-matthey-catalyst-crews/hero.jpg",
     "datePublished": "2026-04-24",
-    "dateModified": "2026-04-24",
+    "dateModified": "2026-12-05",
     "author": {
       "@type": "Organization",
       "name": "GEMBA Industrial crew",
@@ -22,7 +22,7 @@
     },
     "mainEntityOfPage": "https://gembaindustrial.com/en/blog/honeywell-johnson-matthey-catalyst-crews",
     "articleSection": "Industry Commentary",
-    "keywords": "honeywell, johnson matthey, catalyst technologies, refinery, hydrogen, methanol, ammonia, turnaround, contractor"
+    "keywords": "catalyst handling technicians, catalyst handling, catalyst loading, methanol, tubular reactors, catalyst suppliers, changeout planning"
   },
   "faqSchema": {
     "@context": "https://schema.org",
@@ -30,34 +30,26 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "When does the Honeywell acquisition of Johnson Matthey's Catalyst Technologies close?",
+        "name": "What changes for catalyst handling technicians when a catalyst supplier is acquired?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The amended agreement announced on February 23, 2026 sets a long stop date of July 21, 2026, with a possible extension to August 21, 2026 if regulatory conditions are met. Both parties expect completion by end of August 2026."
+          "text": "The catalyst in the reactor stays the same, but loading procedures, document numbers, product codes, the technical advisor on site and the spent-catalyst counterparty can all change. Ask for the current procedure per vessel with its revision, a technical data sheet for every product code, the named advisor and escalation contact, and confirmed spent-catalyst paperwork before mobilisation."
         }
       },
       {
         "@type": "Question",
-        "name": "Does my catalyst spec change after the deal closes?",
+        "name": "Can a plant swap to an equivalent catalyst from the new owner's range?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Not on day one. The catalyst inside the vessel and the loading procedure remain the same. Trade names and procurement part numbers may be rationalised over the following 12 to 24 months as Honeywell UOP integrates the KATALCO and PURASPEC families. Specify both the JM trade code and the underlying technical data sheet on every purchase order placed before close."
+          "text": "Not without a formal requalification by the licensor and the owner. Catalysts that do a similar job can differ in particle size, density, pressure drop and loading method. A quiet substitution on a purchase order can leave a bed that does not match the design, which shows up only after start-up."
         }
       },
       {
         "@type": "Question",
-        "name": "What should a contractor crew lead verify before a 2026 or 2027 catalyst changeout on a JM-supplied unit?",
+        "name": "What should be agreed before a tubular reactor catalyst change?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Five items: identify every JM catalyst code in the unit by part number and current age; get the named technical-service contact for the next loading event in writing; re-document the catalyst spec alongside the trade name; re-paper the spent-catalyst chain of custody for the post-close counterparty; and update the day-of-job pack so it anticipates a UOP-branded technical advisor arriving with a JM-branded loading procedure."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why was the deal value reduced from GBP1.8 billion to GBP1.325 billion?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Johnson Matthey cited \"the deferral of key sustainable solutions licensing projects and reduced profitability from the supply of catalysts due to the challenging market environment\" during 2025/26. The lower price reflects slower than expected new-plant licensing activity and softer catalyst supply margins compared with the May 2025 valuation assumptions."
+          "text": "The number of tubes, the vacuum equipment for emptying them, caps or another way to mark finished tubes, and how the loading will be checked, often by a pressure-drop test per tube. Planning a tubular reactor like a fixed bed leads to missing tools, hand tracking across thousands of tubes and schedule slips."
         }
       }
     ]
