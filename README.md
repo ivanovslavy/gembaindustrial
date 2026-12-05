@@ -120,6 +120,31 @@ that line was removed.)
 renders the widget explicitly as before. If a new page gets a form, add it to `FORM_PAGE_RE`
 and load Turnstile from that component the same way — and update the privacy policy.
 
+## Blog: method and editorial calendar (2026-12-05)
+
+Owner's decision: targeted posts with the author's own thinking, not extracts from other sites.
+- **Rules for every post** (new and rewritten): `content/blog/CLAUDE.md` (git-ignored; backups in
+  `/root/gembaindustrial-blog-bak-20261205.tgz`). One question, one keyword from the calendar,
+  600–900 EN words, two images (hero + mid) with the keyword in the alt text, links to the service
+  page and 1–2 related posts, EN/BG/ES, no invented experience. First-person facts only from the
+  company's anonymised field notes.
+- **Calendar-driven auto-blog.** `auto-blog.sh` (root cron, Tuesdays 09:00) runs every week but
+  writes only when `/opt/blog-agent/briefs/gembaindustrial.calendar.json` has a slot in the current
+  ISO week (industrial = Tuesdays of odd ISO weeks, 26 slots Dec 2026 – Nov 2027). The slot is
+  passed to the writer (`/opt/blog-agent/run.mjs`, brief `/opt/blog-agent/briefs/gembaindustrial.md`),
+  the post is verified on disk and the slot is marked `published`, so it never repeats.
+  `DRY_RUN=1 ./auto-blog.sh` shows the slot without any API call. A missing/corrupt calendar, an
+  exhausted calendar, a slot week without a slot or an overdue slot e-mails alerts@ (the EXIT trap with
+  `/home/slavy/bin/blog-alert.cjs` is kept). The master calendar lives in the private
+  google-search-indexing project (`data/editorial-calendar.json`).
+- `posts.json` entries carry `kw {en,bg,es}` and `heroAlt {en,bg,es}`; `BlogPost.jsx` uses `heroAlt`
+  for the hero image. Rewritten posts keep slug and `date`, and get `lastUpdated` = rewrite date
+  (→ `dateModified` and sitemap `lastmod`).
+- **E2E:** `npm run test:e2e` (`scripts/e2e-blog.mjs`, plain node + fetch) checks /blog and the
+  newest posts (or `SLUGS=a,b`) in en/bg/es: 200, H1, description, canonical, hreflang, BlogPosting
+  JSON-LD with publisher GEMBA Industrial, ≥ 2 loaded images with alt text, share card, sitemap entry.
+  `BASE=` points it at another host.
+
 ## License
 
 Released under the [MIT License](./LICENSE).

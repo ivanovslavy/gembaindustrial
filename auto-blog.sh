@@ -1,25 +1,94 @@
 #!/bin/bash
 # ============================================================
-# Automated blog writer for gembaindustrial.com
-# 2026 community-problem SEO strategy: one grounded industrial problem
-# retold per week (CSB / HSE UK / OSHA / industry publications / Reddit).
-#   crontab: 0 9 * * 5  /gembaindustrial.com/auto-blog.sh >> /var/log/gembaindustrial-blog.log 2>&1
+# Blog writer for gembaindustrial.com — CALENDAR-DRIVEN (method of 05.12.2026)
+#   crontab (root): 0 9 * * 2  /gembaindustrial.com/auto-blog.sh >> /var/log/gembaindustrial-blog.log 2>&1
+# Runs every Tuesday, but writes ONLY when the editorial calendar has a slot in the current
+# ISO week (industrial = Tuesdays of odd ISO weeks). The slot (keyword, title, slug, angle)
+# is handed to the writer; after a verified publish the slot is marked "published", so it
+# never repeats. Calendar copy: /opt/blog-agent/briefs/gembaindustrial.calendar.json
+# (master: google-search-indexing/data/editorial-calendar.json on the laptop).
+#   DRY_RUN=1 ./auto-blog.sh   → only shows which slot would be written; no API call, no build.
 # ============================================================
 
 set -e
 
 SITE_DIR="/gembaindustrial.com"
 BLOG_DIR="$SITE_DIR/content/blog"
+CAL="${CAL_OVERRIDE:-/opt/blog-agent/briefs/gembaindustrial.calendar.json}"   # override only for tests
+ALERT="/home/slavy/bin/blog-alert.cjs"
 LOG_PREFIX="[AUTO-BLOG-IND $(date '+%Y-%m-%d %H:%M')]"
 
 echo "$LOG_PREFIX Starting..."
 
-# Failure alert (owner-approved 2026-07-05): email Slavy if this run exits non-zero
-# (auth error, crash, skipped week). Sender: /home/slavy/bin/blog-alert.cjs.
-trap 'rc=$?; if [ "$rc" -ne 0 ]; then /usr/bin/node /home/slavy/bin/blog-alert.cjs "gembaindustrial.com" "exit=$rc; $(tail -c 900 /var/log/gembaindustrial-blog.log 2>/dev/null)" || true; fi' EXIT
+# Failure alert (owner rule 2026-07-05, kept 2026-12-05): any non-zero exit e-mails
+# alerts@gembamail.com through blog-alert.cjs. Calendar errors exit non-zero on purpose.
+trap 'rc=$?; if [ "$rc" -ne 0 ] && [ -z "$DRY_RUN" ]; then /usr/bin/node '"$ALERT"' "gembaindustrial.com" "exit=$rc; $(tail -c 900 /var/log/gembaindustrial-blog.log 2>/dev/null)" || true; fi' EXIT
 cd "$SITE_DIR"
 
-TOPIC_HINT="${1:-}"   # по желание: тема от оператора
+# ── the calendar slot for this ISO week ──────────────────────────────────────
+# Exit codes of the picker: 0 = slot found (JSON on stdout) · 3 = normal week without a slot
+# · 2 = ERROR (file missing/corrupt, calendar exhausted, a slot-week without a slot,
+#   or an overdue unpublished slot) → alert.
+set +e
+SLOT=$(CAL="$CAL" BLOG_DIR="$BLOG_DIR" TODAY="${TODAY_OVERRIDE:-$(date +%F)}" /usr/bin/node - <<'JS'
+const fs = require('fs');
+const err = (m) => { console.error('CALENDAR ERROR: ' + m); process.exit(2); };
+let cal;
+try { cal = JSON.parse(fs.readFileSync(process.env.CAL, 'utf8')); }
+catch (e) { err(`cannot read ${process.env.CAL}: ${e.message}`); }
+if (!Array.isArray(cal) || !cal.length) err('calendar is not a non-empty array');
+for (const s of cal) if (!s.date || !s.slug || !s.kw || !s.title) err('slot without date/slug/kw/title: ' + JSON.stringify(s).slice(0, 200));
+const day = (s) => new Date(s + 'T12:00:00Z');
+const today = day(process.env.TODAY);
+const dow = (today.getUTCDay() + 6) % 7;                 // Monday = 0
+const mon = new Date(today); mon.setUTCDate(today.getUTCDate() - dow);
+const sun = new Date(mon);   sun.setUTCDate(mon.getUTCDate() + 6);
+const iso = (d) => { const t = new Date(d); t.setUTCDate(t.getUTCDate() + 3 - ((t.getUTCDay() + 6) % 7));
+  const y = new Date(Date.UTC(t.getUTCFullYear(), 0, 4));
+  return 1 + Math.round(((t - y) / 864e5 - 3 + ((y.getUTCDay() + 6) % 7)) / 7); };
+const open = cal.filter((s) => s.status !== 'published');
+const overdue = open.filter((s) => day(s.date) < mon);
+const week = open.filter((s) => day(s.date) >= mon && day(s.date) <= sun);
+const done = cal.filter((s) => s.status === 'published' && day(s.date) >= mon && day(s.date) <= sun);
+if (overdue.length) console.error('WARNING overdue slots (not published): ' + overdue.map((s) => s.date + ' ' + s.slug).join(', '));
+if (week.length) {
+  const s = week[0];
+  if (fs.existsSync(`${process.env.BLOG_DIR}/${s.slug}.en.md`)) err(`slot ${s.date} ${s.slug}: the post already exists but the slot is not marked published`);
+  process.stdout.write(JSON.stringify(s)); process.exit(overdue.length ? 4 : 0);
+}
+if (done.length) { console.error(`this week's slot is already published (${done[0].slug})`); process.exit(overdue.length ? 2 : 3); }
+if (!open.length) err('calendar exhausted: no planned slots left — extend the editorial calendar');
+if (overdue.length) err('overdue unpublished slot(s); nothing planned for this week');
+const odd = iso(today) % 2 === 1;
+if (odd && day(open[0].date) > sun && cal.some((s) => day(s.date) < mon)) {   // only once the calendar has started
+  // the calendar normally has a slot on every odd ISO week until it ends
+  err(`ISO week ${iso(today)} is a slot week (odd) but the calendar has no slot; next is ${open[0].date}`);
+}
+console.error(`no slot this week (ISO week ${iso(today)}); next: ${open[0].date} ${open[0].slug}`);
+process.exit(3);
+JS
+)
+PICK=$?
+set -e
+if [ "$PICK" -eq 3 ]; then
+  echo "$LOG_PREFIX No calendar slot this week — nothing to write. Done."
+  exit 0
+fi
+if [ "$PICK" -eq 4 ]; then
+  [ -n "$DRY_RUN" ] || /usr/bin/node "$ALERT" "gembaindustrial.com" "calendar warning: there are overdue unpublished slots; this week's slot is written anyway. See /var/log/gembaindustrial-blog.log" || true
+  PICK=0
+fi
+if [ "$PICK" -ne 0 ]; then
+  echo "$LOG_PREFIX CALENDAR ERROR (picker exit $PICK) — see the line above. Alerting." >&2
+  exit 2
+fi
+SLUG=$(printf '%s' "$SLOT" | /usr/bin/node -e 'let d="";process.stdin.on("data",c=>d+=c).on("end",()=>process.stdout.write(JSON.parse(d).slug))')
+echo "$LOG_PREFIX Slot: $SLOT"
+
+if [ -n "$DRY_RUN" ]; then
+  echo "$LOG_PREFIX DRY_RUN: would write slug '$SLUG' — no API call, no build, no commit."
+  exit 0
+fi
 
 if [ -f "$SITE_DIR/.env.blog" ]; then
   set -a
@@ -30,14 +99,27 @@ else
   echo "$LOG_PREFIX WARNING: .env.blog missing, hero-image generation will fail"
 fi
 
+TOPIC_HINT="CALENDAR SLOT (binding): $SLOT"
+
 # shellcheck disable=SC2016
-# 🔑 От 26.10.2026 писачът върви през Claude Agent SDK, а НЕ през Claude Code.
-#    Причината: SDK се удостоверява САМО с ANTHROPIC_API_KEY (няма връщане към
-#    абонаментната OAuth сесия), затова харчи ПРОМОЦИОНАЛНИТЕ кредити, а не купените,
-#    и отпада режимът на провал „тих OAuth logout“ от 03.08.2026.
+# 🔑 От 26.10.2026 писачът върви през Claude Agent SDK (API ключ, промоционалните кредити).
 #    Брифът живее в /opt/blog-agent/briefs/gembaindustrial.md — там се редактира, не тук.
 /usr/bin/node /opt/blog-agent/run.mjs gembaindustrial "$TOPIC_HINT"
 echo "$LOG_PREFIX Writer done."
+
+# Verify the post really exists before the slot is closed; otherwise fail loudly (alert).
+for L in en bg es; do
+  [ -s "$BLOG_DIR/$SLUG.$L.md" ] || { echo "$LOG_PREFIX writer finished but $SLUG.$L.md is missing" >&2; exit 5; }
+done
+grep -q "\"slug\": *\"$SLUG\"" "$BLOG_DIR/posts.json" || { echo "$LOG_PREFIX $SLUG is not in posts.json" >&2; exit 5; }
+
+# Mark the slot as published (atomic rewrite of the calendar copy).
+CAL="$CAL" SLUG="$SLUG" /usr/bin/node -e '
+const fs=require("fs");const c=JSON.parse(fs.readFileSync(process.env.CAL,"utf8"));
+const s=c.find(x=>x.slug===process.env.SLUG);s.status="published";s.published_at=new Date().toISOString().slice(0,10);
+fs.writeFileSync(process.env.CAL+".tmp",JSON.stringify(c,null,2)+"\n");fs.renameSync(process.env.CAL+".tmp",process.env.CAL);'
+echo "$LOG_PREFIX Calendar: slot $SLUG marked published."
+
 
 # Share cards + final build as the repo owner (2026-12-05). The writer runs `npm run build`
 # itself, but as root and only if it remembers; this step is deterministic. `prebuild`
