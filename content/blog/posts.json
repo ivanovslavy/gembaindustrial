@@ -443,83 +443,94 @@
   {
     "slug": "catalyst-refiners-h2s-update-p100-filter-csb",
     "date": "2026-09-15",
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "hydrogen-sulfide",
       "h2s",
-      "catalyst-refiners",
-      "decommissioning",
-      "respirator-cartridges",
-      "p100",
-      "gas-monitoring",
-      "rescue",
-      "chemical-incompatibility",
-      "contractors"
+      "breathing apparatus",
+      "respirator filters",
+      "fit test",
+      "inert entry",
+      "csb"
     ],
     "title": {
-      "en": "Catalyst Refiners H2S Update: Wrong Filter, No Monitor",
-      "bg": "Catalyst Refiners, H2S: Грешен филтър, никакъв детектор",
-      "es": "Catalyst Refiners y el H2S: Filtro equivocado, sin detector"
+      "en": "BA Reactor Entry Crew: Why a P100 Filter Is Not Protection",
+      "bg": "BA екип за влизане в реактор: защо филтърът P100 не пази",
+      "es": "Equipo BA de entrada a reactores: por qué un filtro P100 no protege"
     },
     "excerpt": {
-      "en": "CSB's August 2026 update on the Catalyst Refiners H2S release: a minute-by-minute rescue chain, P100 filters that stop no gas, no monitors on a site being shut down.",
-      "bg": "Докладът на CSB от август 2026 г. за H2S в Catalyst Refiners: спасителна верига минута по минута, P100 филтри, които не спират газ, и нито един детектор на затварящ се завод.",
-      "es": "La actualización de la CSB de agosto de 2026 sobre el H2S en Catalyst Refiners: cadena de rescate minuto a minuto, filtros P100 que no paran gas y ni un detector en una planta en cierre."
+      "en": "After the Catalyst Refiners H2S deaths: what a BA reactor entry crew checks before entry, from filter codes and fit tests to monitors and rescue.",
+      "bg": "След смъртните случаи с H2S в Catalyst Refiners: какво проверява BA екипът за влизане в реактор, от кода на филтъра до fit теста и спасяването.",
+      "es": "Tras las muertes por H2S en Catalyst Refiners: qué revisa un equipo BA de entrada a reactores, del código del filtro a la prueba de ajuste y el rescate."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/catalyst-refiners-h2s-update-p100-filter-csb/hero.jpg",
     "heroRetina": "/images/blog/catalyst-refiners-h2s-update-p100-filter-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/assets/1/6/FINAL_Investigation_Update_Catalyst_Refiners_.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-08-13",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2360,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 869,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "BA reactor entry crew",
+      "bg": "BA екип за влизане в реактор",
+      "es": "equipo BA de entrada a reactores"
+    },
+    "heroAlt": {
+      "en": "Abandoned production hall with red pipework, a shovel against a tank and daylight through a broken roof: the kind of half-emptied plant where a BA reactor entry crew must not trust the filter on the mask",
+      "bg": "Изоставен производствен цех с червени тръби, лопата до резервоар и дневна светлина през пробит покрив: полупразен завод, в който BA екипът за влизане в реактор не бива да се доверява на филтъра на маската",
+      "es": "Nave de producción abandonada con tuberías rojas, una pala apoyada en un tanque y luz entrando por un tejado roto: una planta a medio vaciar donde un equipo BA de entrada a reactores no debe fiarse del filtro de la máscara"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "mossmorran-cui-five-leaks-hse",
     "date": "2026-09-08",
-    "lastUpdated": "2026-09-08",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "hse-uk",
-      "corrosion-under-insulation",
+      "turnaround planning",
       "cui",
-      "mossmorran",
-      "ethylene-plant",
-      "risk-based-inspection",
-      "asset-integrity",
-      "comah",
-      "loss-of-containment",
-      "contractors"
+      "corrosion under insulation",
+      "risk-based inspection",
+      "hse uk",
+      "scope"
     ],
     "title": {
-      "en": "Five Leaks, One Smell: Mossmorran's CUI Lesson",
-      "bg": "Пет теча, една миризма: Урокът за CUI от Mossmorran",
-      "es": "Cinco fugas, un olor: La lección de CUI de Mossmorran"
+      "en": "Turnaround Planning in Oil and Gas: Mossmorran's CUI Lesson",
+      "bg": "Планиране на ремонта в нефт и газ: урокът от Мосморан",
+      "es": "Planificación de paradas en petróleo y gas: la lección de Mossmorran"
     },
     "excerpt": {
-      "en": "HSE inspectors smelled a leak ExxonMobil's Fife Ethylene Plant had known about for four months. Five CUI leaks, one inspection system scored from the ground.",
-      "bg": "Инспектори на HSE помирисаха теч, известен на завода на ExxonMobil във Fife от четири месеца. Пет теча от CUI, една инспекция, оценявана от земята.",
-      "es": "Inspectores del HSE olieron una fuga que ExxonMobil conocía en Fife desde hacía cuatro meses. Cinco fugas por CUI, una inspección puntuada desde el suelo."
+      "en": "Five CUI leaks at Mossmorran were missed by ground-level checks. How turnaround planning in oil and gas can build a CUI worklist from real evidence.",
+      "bg": "Пет теча от CUI в Мосморан убегнаха на проверките от земята. Как планирането на ремонта в нефт и газ да изгради списък за CUI по доказателства.",
+      "es": "Cinco fugas por CUI en Mossmorran escaparon a las revisiones desde el suelo. Cómo la planificación de paradas en petróleo y gas puede corregirlo."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/mossmorran-cui-five-leaks-hse/hero.jpg",
     "heroRetina": "/images/blog/mossmorran-cui-five-leaks-hse/hero@2x.jpg",
     "source_url": "https://press.hse.gov.uk/2026/08/26/six-figure-fine-for-exxonmobil-after-five-leaks-of-extremely-flammable-hydrocarbons-at-fife-chemical-plant/",
     "source_type": "hse_uk_alert",
     "source_date": "2026-08-26",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2450,
+    "word_count": 882,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "turnaround planning oil and gas",
+      "bg": "планиране на ремонта в нефтената и газовата индустрия",
+      "es": "planificación de paradas en petróleo y gas"
+    },
+    "heroAlt": {
+      "en": "Rusted overhead pipework, valves and a corroded grating platform seen from ground level against a blue sky, the view that turnaround planning in oil and gas must not rely on for insulated lines",
+      "bg": "Ръждясали надземни тръбопроводи, арматура и корозирала решетъчна площадка, гледани от земята на фона на синьо небе: гледката, на която планирането на ремонта в нефтената и газовата индустрия не бива да разчита при изолирани линии",
+      "es": "Tuberías aéreas oxidadas, válvulas y una plataforma de rejilla corroída vistas desde el suelo contra el cielo azul: la vista en la que la planificación de paradas en petróleo y gas no debe confiar para las líneas aisladas"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "fleetpride-tanker-trailer-confined-space-osha",
@@ -564,162 +575,186 @@
   {
     "slug": "clairton-coke-valve-water-wash-csb",
     "date": "2026-08-18",
-    "lastUpdated": "2026-08-18",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "coke-oven-gas",
-      "cast-iron-valve",
+      "reactor oversight",
+      "owner's representative",
+      "procedure drift",
       "overpressure",
-      "water-washing",
-      "unwritten-procedure",
-      "facility-siting",
-      "us-steel-clairton",
-      "pump-truck",
-      "contractors"
+      "contractor management",
+      "csb"
     ],
     "title": {
-      "en": "The Wash That Broke the Valve: The Clairton Lesson",
-      "bg": "Измиването, което счупи вентила: Урокът от Clairton",
-      "es": "El lavado que rompió la válvula: La lección de Clairton"
+      "en": "Independent Reactor Oversight: What Clairton's Valve Wash Shows",
+      "bg": "Независим надзор на реактори: урокът от шибъра в Клеъртън",
+      "es": "Supervisión independiente de reactores: la lección de Clairton"
     },
     "excerpt": {
-      "en": "Two workers died when a 1953 cast iron valve burst during a water wash at U.S. Steel Clairton. The CSB's report: an ad hoc practice, three years old.",
-      "bg": "Двама работници загинаха, когато чугунен вентил от 1953 г. се спука при водно измиване в U.S. Steel Clairton. Докладът на CSB: импровизирана практика, стара три години.",
-      "es": "Dos trabajadores murieron cuando una válvula de hierro fundido de 1953 reventó durante un lavado con agua en U.S. Steel Clairton. El informe de la CSB: una práctica improvisada de tres años."
+      "en": "A routine valve wash drifted from procedure for years until it killed two at Clairton. What independent reactor oversight checks on every shift.",
+      "bg": "Рутинно промиване на шибър се отклонява от процедурата години наред до смъртта на двама в Клеъртън. Какво следи независимият надзор на реактори.",
+      "es": "Un lavado rutinario de válvula se apartó del procedimiento durante años y mató a dos. Qué revisa la supervisión independiente de reactores."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/clairton-coke-valve-water-wash-csb/hero.jpg",
     "heroRetina": "/images/blog/clairton-coke-valve-water-wash-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-issues-final-report-on-august-2025-fatal-coke-oven-gas-explosion-at-us-steel-clairton-coke-works/",
     "source_type": "csb_investigation",
     "source_date": "2026-08-10",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2250,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 863,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "independent reactor oversight",
+      "bg": "независим надзор на реактори",
+      "es": "supervisión independiente de reactores"
+    },
+    "heroAlt": {
+      "en": "Coke works and blast furnace structures lit red at night, with stacks and gas piping against a dark sky: the kind of plant where independent reactor oversight looks for the gap between plan and practice",
+      "bg": "Съоръжения на коксохимичен завод и доменна пещ, осветени в червено през нощта, с комини и газопроводи на тъмното небе: завод, в който независимият надзор на реактори търси разликата между плана и практиката",
+      "es": "Estructuras de una coquería y un alto horno iluminadas en rojo de noche, con chimeneas y tuberías de gas contra el cielo oscuro: el tipo de planta donde la supervisión independiente de reactores busca la distancia entre el plan y la práctica"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "converse-crawl-space-excavator-osha",
     "date": "2026-08-11",
-    "lastUpdated": "2026-08-11",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "osha",
-      "confined-space-entry",
-      "crawl-space",
-      "mini-excavator",
-      "rops",
-      "permit-to-work",
-      "temporary-workers",
-      "staffing-agency",
-      "construction",
-      "contractors"
+      "confined space",
+      "reactor entry",
+      "rescue",
+      "machinery hazards",
+      "temporary workers",
+      "osha"
     ],
     "title": {
-      "en": "The Excavator They Cut to Fit: The Converse Lesson",
-      "bg": "Багерът, който орязаха, за да влезе: Урокът от Конвърс",
-      "es": "La excavadora recortada para caber: La lección de Converse"
+      "en": "Confined Space Entry in a Reactor: Hazards Beyond the Gas Test",
+      "bg": "Влизане в реактор като затворено пространство: отвъд газовия тест",
+      "es": "Espacios confinados en reactores: peligros más allá del gas"
     },
     "excerpt": {
-      "en": "A worker died in a school crawl space in Converse, Texas. OSHA's citations: an excavator cut down to fit, and a confined space nobody named.",
-      "bg": "Работник загина в crawl space под училище в Конвърс, Тексас. Цитатите на OSHA: багер, орязан, за да влезе, и ограничено пространство, което никой не назова.",
-      "es": "Un trabajador murió en el crawl space de una escuela en Converse, Texas. Las citaciones de OSHA: una excavadora recortada para caber y un espacio confinado que nadie nombró."
+      "en": "A crawl-space death in Texas shows what a confined space entry reactor assessment often misses: machinery, falling material, geometry and rescue.",
+      "bg": "Смърт под училище в Тексас показва какво пропуска оценката при влизане в реактор като затворено пространство: машини, геометрия и спасяване.",
+      "es": "Una muerte bajo una escuela en Texas muestra qué olvida la entrada a espacios confinados en reactores: maquinaria, geometría y rescate."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/converse-crawl-space-excavator-osha/hero.jpg",
     "heroRetina": "/images/blog/converse-crawl-space-excavator-osha/hero@2x.jpg",
     "source_url": "https://www.osha.gov/news/newsreleases/dallas/20260713",
     "source_type": "osha_incident",
     "source_date": "2026-07-13",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2050,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 863,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "confined space entry reactor",
+      "bg": "влизане в реактор като затворено пространство",
+      "es": "entrada a espacios confinados en reactores"
+    },
+    "heroAlt": {
+      "en": "A lone excavator working in darkness with its headlights cutting through dust: machinery inside a tight space, a hazard that confined space entry reactor planning must assess as seriously as the atmosphere",
+      "bg": "Самотен багер, който работи в тъмнина, а фаровете му прорязват праха: машина в тясно пространство, опасност, която планирането на влизане в реактор като затворено пространство трябва да оцени толкова сериозно, колкото и атмосферата",
+      "es": "Una excavadora solitaria trabajando a oscuras, con los faros atravesando el polvo: maquinaria en un espacio estrecho, un peligro que la planificación de la entrada a espacios confinados en reactores debe evaluar tan en serio como la atmósfera"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "nippon-dynawave-tank-implosion-csb",
     "date": "2026-07-28",
-    "lastUpdated": "2026-07-28",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "tank-implosion",
-      "white-liquor",
-      "pulp-mill",
-      "facility-siting",
-      "mechanical-integrity",
-      "vacuum-collapse",
-      "shift-change",
-      "storage-tanks",
-      "contractors"
+      "owner's representative",
+      "facility siting",
+      "temporary buildings",
+      "storage tanks",
+      "turnaround planning",
+      "csb"
     ],
     "title": {
-      "en": "The Break Room Next to the Tank: The Longview Lesson",
-      "bg": "Стаята за почивка до резервоара: Урокът от Лонгвю",
-      "es": "La sala de descanso junto al tanque: La lección de Longview"
+      "en": "Owner's Representative on a Turnaround: Where Crews Gather",
+      "bg": "Представителят на собственика при ремонт: къде се събират хората",
+      "es": "Representante del propietario en paradas: dónde se reúne la gente"
     },
     "excerpt": {
-      "en": "Eleven workers died when a 900,000-gallon white liquor tank imploded at a Longview, WA paper mill — fifteen minutes after shift change began.",
-      "bg": "Единадесет работници загинаха, когато резервоар с 900 000 галона бяла луга имплодира в завод за хартия в Лонгвю — петнадесет минути след началото на смяната.",
-      "es": "Once trabajadores murieron cuando un tanque de 900.000 galones de licor blanco implosionó en una papelera de Longview — quince minutos después del cambio de turno."
+      "en": "Longview's tank failure hit people at shift change. What an owner's representative on a turnaround checks about cabins, tanks and gathering points.",
+      "bg": "Аварията в Лонгвю удари хората при смяната. Какво проверява представителят на собственика при ремонт за фургоните, резервоарите и местата за събиране.",
+      "es": "El fallo del tanque de Longview alcanzó a la gente en el cambio de turno. Qué revisa un representante del propietario en paradas sobre casetas y tanques."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/nippon-dynawave-tank-implosion-csb/hero.jpg",
     "heroRetina": "/images/blog/nippon-dynawave-tank-implosion-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-opens-investigation-into-fatal-chemical-tank-implosion-at-nippon-dynawave-paper-mill-in-washington/",
     "source_type": "csb_investigation",
     "source_date": "2026-05-27",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2050,
+    "word_count": 889,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "owner's representative turnaround",
+      "bg": "представител на собственика при ремонт",
+      "es": "representante del propietario en paradas"
+    },
+    "heroAlt": {
+      "en": "Large riveted storage tanks rising above a treeline under a grey sky in black and white: the kind of tank farm an owner's representative on a turnaround should map before deciding where crews gather",
+      "bg": "Големи нитовани резервоари над линия от дървета под сиво небе, в черно-бяло: резервоарен парк, който представителят на собственика при ремонт трябва да нанесе на плана, преди да реши къде се събират екипите",
+      "es": "Grandes tanques remachados sobre una línea de árboles bajo un cielo gris, en blanco y negro: el tipo de parque de tanques que un representante del propietario en paradas debe situar en el plano antes de decidir dónde se reúnen los equipos"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "woodland-pulp-h2s-acid-sewer-csb",
     "date": "2026-07-21",
-    "lastUpdated": "2026-07-21",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "hydrogen-sulfide",
-      "acid-sewer",
-      "pulp-mill",
-      "shutdown",
-      "gas-detection",
-      "personnel-accounting",
-      "automation",
-      "process-safety",
-      "contractors"
+      "inert entry",
+      "h2s",
+      "entry log",
+      "life support system",
+      "communications",
+      "csb"
     ],
     "title": {
-      "en": "Nobody Knew They Were Inside: Woodland Pulp's H2S Lesson",
-      "bg": "Никой не знаеше, че са вътре: Урокът с H2S от Woodland Pulp",
-      "es": "Nadie sabía que estaban dentro: La lección de H2S de Woodland Pulp"
+      "en": "Inert Entry Technicians: Knowing Who Is Inside, Every Minute",
+      "bg": "Техници за инертно влизане: да знаеш кой е вътре, всяка минута",
+      "es": "Técnicos de entrada inerte: saber quién está dentro en todo momento"
     },
     "excerpt": {
-      "en": "Two engineers died at Woodland Pulp in Maine when an automated acid feed brewed H2S in a process sewer during a shutdown. Nobody knew they were inside.",
-      "bg": "Двама инженери загинаха в Woodland Pulp в Мейн, когато автоматично дозиране на киселина създаде H2S в канал по време на спиране. Никой не знаеше, че са вътре.",
-      "es": "Dos ingenieros murieron en Woodland Pulp cuando una dosificación automática de ácido generó H2S en un colector durante una parada. Nadie sabía que estaban dentro."
+      "en": "Two engineers at Woodland Pulp lay unfound for hours. How inert entry technicians track every entrant: entry log, wired comms, LSS and headcounts.",
+      "bg": "Двама инженери във Woodland Pulp лежаха с часове неоткрити. Как техниците за инертно влизане следят всеки влизащ: дневник, кабелна връзка, LSS.",
+      "es": "Dos ingenieros de Woodland Pulp pasaron horas sin ser hallados. Cómo los técnicos de entrada inerte controlan a cada entrante: registro, voz y LSS."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/woodland-pulp-h2s-acid-sewer-csb/hero.jpg",
     "heroRetina": "/images/blog/woodland-pulp-h2s-acid-sewer-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/csb-issues-woodland-pulp-investigation-update/",
     "source_type": "csb_investigation",
     "source_date": "2026-07-14",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2210,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 877,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "inert entry technicians",
+      "bg": "техници за инертно влизане",
+      "es": "técnicos de entrada inerte"
+    },
+    "heroAlt": {
+      "en": "Riverside pulp mill under a heavy grey sky with steam drifting from process buildings and a tall stack reflected in the water: the kind of plant where inert entry technicians need to know who is inside at every moment",
+      "bg": "Целулозна фабрика на брега на река под тежко сиво небе, с пара над производствените сгради и висок комин, отразен във водата: завод, в който техниците за инертно влизане трябва да знаят кой е вътре във всеки момент",
+      "es": "Fábrica de celulosa junto a un río bajo un cielo gris y pesado, con vapor sobre los edificios de proceso y una chimenea alta reflejada en el agua: el tipo de planta donde los técnicos de entrada inerte deben saber quién está dentro en todo momento"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "channelview-acid-spill-cleanup-osha",
