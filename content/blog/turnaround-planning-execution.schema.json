@@ -1,0 +1,57 @@
+{
+  "articleSchema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refinery Unit Shutdown Planning: Reactor Work, Step by Step",
+    "description": "Refinery unit shutdown planning for the reactors: what to ask months ahead, where turnaround time goes, and the loading defects that surface at start-up.",
+    "image": "https://gembaindustrial.com/images/blog/turnaround-planning-execution/hero.webp",
+    "datePublished": "2026-04-15",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial crew",
+      "url": "https://gembaindustrial.com/en/about"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GEMBA Industrial Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://gembaindustrial.com/favicon.svg"
+      }
+    },
+    "mainEntityOfPage": "https://gembaindustrial.com/en/blog/turnaround-planning-execution",
+    "articleSection": "Practical Guides",
+    "keywords": "refinery unit shutdown planning, turnaround, shutdown-planning, catalyst-changeout, catalyst-loading, mobilisation, reactor-crew"
+  },
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What should refinery unit shutdown planning include for the reactors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Before pricing or staffing, get the reactor type and tube count, a drawing of every bed, the material volume (about 200 m³ means 220 to 250 big bags and pallets), spare vacuum equipment, hoses and mesh, a man-riding winch with fall arresters over the manway, and a clear clause on who pays if the plant stops the work halfway."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is time usually lost during catalyst unloading and loading?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Typical losses are crews smaller than declared, vacuum or screening equipment undersized for the bed, shifts that start late and end early, waiting for permits and isolations that were not prepared the evening before, a sequence that creates idle time, skipped steps in screening and loading, small changes turned into extras, and shortcuts on inert entry and life support."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do catalyst loading errors matter if the unit starts up anyway?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Loading defects stay hidden until the unit runs. A bed loaded without a sock or supervision can cone, pack unevenly and finish below the design level, which later shows up as uneven flow, hot spots and a shorter run. Measuring the bed profile during loading and supervising the method on every shift, especially at night, prevents this."
+        }
+      }
+    ]
+  }
+}

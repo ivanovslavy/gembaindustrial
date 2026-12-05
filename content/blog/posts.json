@@ -184,46 +184,49 @@
   {
     "slug": "zeeland-refinery-inert-entry-catalyst-diver-dsb",
     "date": "2026-10-25",
-    "lastUpdated": "2026-10-25",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "dutch-safety-board",
-      "zeeland-refinery",
       "inert-entry",
       "catalyst-unloading",
-      "nitrogen",
-      "confined-space",
+      "zeeland-refinery",
+      "dutch-safety-board",
       "rescue",
-      "breathing-apparatus",
-      "catalyst-changeout",
-      "hydrocracker",
-      "buried-under-catalyst",
-      "csb",
-      "valero-delaware-city",
-      "contractors"
+      "life-support",
+      "nitrogen"
     ],
     "title": {
-      "en": "Zeeland Refinery: The Diver Who Could Not Be Hoisted Out",
-      "bg": "Zeeland Refinery: „водолазът“, когото не успяха да изтеглят",
-      "es": "Zeeland Refinery: el «buzo» que no pudieron izar"
+      "en": "Inert Entry Catalyst Unloading: Lessons from Zeeland Refinery",
+      "bg": "Изпразване на катализатор с инертно влизане: поуките от Zeeland",
+      "es": "Descarga de catalizador con entrada inerte: lecciones de Zeeland"
     },
     "excerpt": {
-      "en": "Dutch Safety Board report on the 2023 Zeeland Refinery inert-entry death: a catalyst diver buried under nitrogen, three failed rescue attempts, and a verdict that inert entry is inherently unsafe.",
-      "bg": "Докладът на Холандския съвет за безопасност за смъртния случай при инертно влизане в Zeeland Refinery през 2023 г.: техник, затрупан от катализатор под азот, три неуспешни опита за спасяване и присъда „по същество опасно“.",
-      "es": "Informe del Consejo de Seguridad neerlandés sobre la muerte por entrada inerte en Zeeland Refinery en 2023: un «buzo» sepultado bajo catalizador en nitrógeno, tres rescates fallidos y un veredicto de «intrínsecamente inseguro»."
+      "en": "Inert entry catalyst unloading after the Zeeland Refinery death: why the Dutch Safety Board calls it inherently unsafe and what to settle before entry.",
+      "bg": "Изпразване на катализатор с инертно влизане след смъртта в Zeeland Refinery: защо е „по същество опасно“ и какво да решите преди влизане.",
+      "es": "Descarga de catalizador con entrada inerte tras la muerte en Zeeland Refinery: por qué es «intrínsecamente insegura» y qué resolver antes de entrar."
     },
-    "readingTime": 13,
+    "readingTime": 4,
     "hero": "/images/blog/zeeland-refinery-inert-entry-catalyst-diver-dsb/hero.jpg",
     "heroRetina": "/images/blog/zeeland-refinery-inert-entry-catalyst-diver-dsb/hero@2x.jpg",
     "source_url": "https://onderzoeksraad.nl/wp-content/uploads/2025/06/Fatal-accident-in-a-reactor.pdf",
-    "source_type": "industry_publication",
+    "source_type": "dsb_investigation",
     "source_date": "2026-04-14",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 3020,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 871,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "inert entry catalyst unloading",
+      "bg": "изпразване на катализатор с инертно влизане",
+      "es": "descarga de catalizador con entrada inerte"
+    },
+    "heroAlt": {
+      "en": "Refinery process unit at night with two tall columns, pipe racks and stairways, the type of plant where inert entry catalyst unloading takes place",
+      "bg": "Рафинерийна инсталация нощем с две високи колони, тръбни естакади и стълби, завод като тези, в които се прави изпразване на катализатор с инертно влизане",
+      "es": "Unidad de proceso de refinería de noche con dos columnas altas, racks de tuberías y escaleras, el tipo de planta donde se hace la descarga de catalizador con entrada inerte"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "mrpl-mangaluru-cold-separator-rupture-contractors",
@@ -274,45 +277,49 @@
   {
     "slug": "motor-oil-corinth-refinery-cover-explosion-contractors",
     "date": "2026-10-13",
-    "lastUpdated": "2026-10-13",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Industry Commentary",
-    "cluster": "industry-commentary",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
       "motor-oil-hellas",
-      "agioi-theodoroi",
-      "corinth-refinery",
       "heat-exchanger",
-      "trapped-pressure",
       "isolation",
-      "permit-to-work",
-      "hsg253",
-      "line-of-fire",
-      "maintenance",
+      "zero-energy",
+      "contractors",
       "turnaround",
-      "greece",
-      "contractors"
+      "greece"
     ],
     "title": {
-      "en": "Two Contractors, One Cover: The Motor Oil Corinth Lesson",
-      "bg": "Двама изпълнители, един капак: Урокът от Motor Oil в Коринт",
-      "es": "Dos contratistas, una tapa: la lección de Motor Oil en Corinto"
+      "en": "Motor Oil Hellas Explosion at Corinth Refinery: What Happened",
+      "bg": "Експлозията в Motor Oil Hellas край Коринт: какво се случи",
+      "es": "Explosión de Motor Oil Hellas en Corinto: qué ocurrió"
     },
     "excerpt": {
-      "en": "Two contract workers died after a heat exchanger cover came off under pressure at Motor Oil's Corinth refinery on 9 October 2026. No fire, four arrests, and the minute before the first bolt.",
-      "bg": "Двама работници на изпълнител загинаха, след като капак на топлообменник излетя под налягане в рафинерията на Motor Oil в Коринт на 9 октомври 2026 г. Без пожар, четири ареста и минутата преди първия болт.",
-      "es": "Dos trabajadores contratistas murieron cuando la tapa de un intercambiador salió despedida bajo presión en la refinería de Motor Oil en Corinto el 9 de octubre de 2026. Sin incendio, cuatro detenciones y el minuto antes del primer perno."
+      "en": "Motor Oil Hellas explosion, 9 Oct 2026: two contractors died when an exchanger cover blew off at Corinth. Timeline and lessons for turnaround crews.",
+      "bg": "Експлозията в Motor Oil Hellas, 9.10.2026: двама работници загинаха при излетял капак на топлообменник. Хронология и поуки за ремонтните екипи.",
+      "es": "Explosión de Motor Oil Hellas, 9-10-2026: dos trabajadores de contrata murieron al saltar la tapa de un intercambiador. Cronología y lecciones."
     },
-    "readingTime": 12,
+    "readingTime": 4,
     "hero": "/images/blog/motor-oil-corinth-refinery-cover-explosion-contractors/hero.jpg",
     "heroRetina": "/images/blog/motor-oil-corinth-refinery-cover-explosion-contractors/hero@2x.jpg",
     "source_url": "https://www.hydrocarbonprocessing.com/news/2026/10/two-seriously-injured-in-incident-at-oil-refinery-near-athens/",
     "source_type": "industry_publication",
     "source_date": "2026-10-09",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2300,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 849,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "motor oil hellas explosion",
+      "bg": "експлозия в Motor Oil Hellas",
+      "es": "explosión de Motor Oil Hellas"
+    },
+    "heroAlt": {
+      "en": "Mediterranean refinery on a clear day with silver columns and red-and-white stacks, the type of plant where the Motor Oil Hellas explosion killed two contractors",
+      "bg": "Средиземноморска рафинерия в ясен ден със сребристи колони и червено-бели комини, завод като този, в който експлозията в Motor Oil Hellas уби двама работници на изпълнител",
+      "es": "Refinería mediterránea en un día despejado con columnas plateadas y chimeneas rojas y blancas, una planta como aquella en la que la explosión de Motor Oil Hellas mató a dos trabajadores de contrata"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "bp-toledo-naphtha-fuel-gas-mix-drum-csb",
@@ -402,43 +409,49 @@
   {
     "slug": "shell-monaca-furnace-backflow-explosion-csb",
     "date": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
       "shell-monaca",
-      "ethane-cracker",
-      "furnace-explosion",
-      "backflow",
-      "motor-operated-valve",
-      "human-machine-interface",
-      "administrative-controls",
-      "alarm-suppression",
+      "csb",
+      "furnace",
+      "return-to-service",
+      "shutdown-planning",
       "exclusion-zone",
       "contractors"
     ],
     "title": {
-      "en": "Shell Monaca Furnace Explosion: One Digit, Two Open Valves",
-      "bg": "Експлозията в Shell Monaca: Една цифра, два отворени клапана",
-      "es": "Explosión en Shell Monaca: Un dígito, dos válvulas abiertas"
+      "en": "Shell Monaca Furnace Explosion: CSB Final Report Explained",
+      "bg": "Експлозията в пещта на Shell Monaca: докладът на CSB накратко",
+      "es": "Explosión del horno de Shell Monaca: el informe final de la CSB"
     },
     "excerpt": {
-      "en": "CSB's September 2026 final report on the Shell Polymers Monaca furnace explosion: a wrong click on a valve screen, six minutes of backflow, lit pilots, and a contractor in the elevator next door.",
-      "bg": "Окончателният доклад на CSB от септември 2026 г. за експлозията на пещ в Shell Polymers Monaca: грешен клик на екран с клапани, шест минути обратен поток, запалени пилотни горелки и изпълнител в съседния асансьор.",
-      "es": "El informe final de la CSB de septiembre de 2026 sobre la explosión de un horno en Shell Polymers Monaca: un clic equivocado en una pantalla de válvulas, seis minutos de retroceso, pilotos encendidos y un contratista en el ascensor de al lado."
+      "en": "The Shell Monaca furnace explosion in three lines, why 'not a start-up' was the real failure, and what crews near a unit returning to service should ask.",
+      "bg": "Експлозията в пещта на Shell Monaca в три реда, защо „не е пускане“ беше истинският провал и какво да пита екипът до инсталация, връщана в работа.",
+      "es": "La explosión del horno de Shell Monaca en tres líneas, por qué «no es un arranque» fue el fallo real y qué debe preguntar la cuadrilla junto a la unidad."
     },
-    "readingTime": 12,
+    "readingTime": 4,
     "hero": "/images/blog/shell-monaca-furnace-backflow-explosion-csb/hero.jpg",
     "heroRetina": "/images/blog/shell-monaca-furnace-backflow-explosion-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/assets/1/6/Shell_Investigation_Report_Publication.pdf",
     "source_type": "csb_investigation",
     "source_date": "2026-09-16",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2660,
+    "word_count": 851,
     "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "Shell Monaca furnace explosion",
+      "bg": "експлозия в пещта на Shell Monaca",
+      "es": "explosión del horno de Shell Monaca"
+    },
+    "heroAlt": {
+      "en": "Petrochemical plant at night with cracking furnaces and columns lit green and white, the type of unit where the Shell Monaca furnace explosion happened",
+      "bg": "Нефтохимически завод нощем с пещи за крекинг и колони, осветени в зелено и бяло, инсталация като тази, в която стана експлозията в пещта на Shell Monaca",
+      "es": "Planta petroquímica de noche con hornos de craqueo y columnas iluminados en verde y blanco, una unidad como la de la explosión del horno de Shell Monaca"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "catalyst-refiners-h2s-update-p100-filter-csb",
@@ -535,42 +548,49 @@
   {
     "slug": "fleetpride-tanker-trailer-confined-space-osha",
     "date": "2026-08-25",
-    "lastUpdated": "2026-08-25",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "Safety & Compliance",
-    "cluster": "safety-compliance",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
+      "fleetpride",
       "osha",
-      "confined-space-entry",
+      "confined-space",
       "tanker-trailer",
-      "mobile-confined-space",
       "asphyxiation",
-      "atmospheric-testing",
-      "attendant",
       "rescue",
-      "respiratory-protection",
-      "contractors"
+      "attendant"
     ],
     "title": {
-      "en": "The Confined Space on Wheels: The FleetPride Lesson",
-      "bg": "Ограниченото пространство на колела: Урокът от FleetPride",
-      "es": "El espacio confinado sobre ruedas: La lección de FleetPride"
+      "en": "FleetPride Tanker Trailer Confined Space Death: 19 OSHA Citations",
+      "bg": "FleetPride: смърт в цистерна, ограничено пространство и 19 нарушения",
+      "es": "FleetPride: muerte en un remolque cisterna y 19 sanciones de OSHA"
     },
     "excerpt": {
-      "en": "A technician died inside a tanker trailer at a FleetPride yard in Corpus Christi. OSHA's 19 citations: a confined space program that didn't exist.",
-      "bg": "Техник загина в автоцистерна в двора на FleetPride в Корпъс Кристи. 19-те цитата на OSHA: програма за ограничени пространства, която не съществуваше.",
-      "es": "Un técnico murió dentro de una cisterna en un patio de FleetPride en Corpus Christi. Las 19 citaciones de OSHA: un programa de espacios confinados inexistente."
+      "en": "A FleetPride tanker trailer was a confined space nobody listed; OSHA citations followed a fatal entry. How to catch mobile confined spaces on your site.",
+      "bg": "Цистерната на FleetPride беше ограничено пространство, което никой не вписа; OSHA наложи 19 нарушения. Как да хванете подвижните пространства на обекта.",
+      "es": "El remolque cisterna de FleetPride era un espacio confinado sin listar; OSHA impuso 19 sanciones. Cómo detectar espacios confinados móviles en su planta."
     },
-    "readingTime": 13,
+    "readingTime": 4,
     "hero": "/images/blog/fleetpride-tanker-trailer-confined-space-osha/hero.jpg",
     "heroRetina": "/images/blog/fleetpride-tanker-trailer-confined-space-osha/hero@2x.jpg",
     "source_url": "https://www.osha.gov/news/newsreleases/dallas/20260715",
     "source_type": "osha_incident",
     "source_date": "2026-07-15",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2800,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 856,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "FleetPride tanker trailer confined space",
+      "bg": "FleetPride цистерна ограничено пространство",
+      "es": "FleetPride remolque cisterna espacio confinado"
+    },
+    "heroAlt": {
+      "en": "Tanker truck with a long cylindrical steel tank against an industrial backdrop, the kind of vehicle at the centre of the FleetPride tanker trailer confined space case",
+      "bg": "Автоцистерна с дълъг цилиндричен стоманен резервоар на индустриален фон, превозно средство като това в случая FleetPride с цистерната като ограничено пространство",
+      "es": "Camión cisterna con un largo tanque cilíndrico de acero sobre un fondo industrial, el tipo de vehículo del caso de FleetPride, un remolque cisterna convertido en espacio confinado"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "clairton-coke-valve-water-wash-csb",
@@ -919,42 +939,49 @@
   {
     "slug": "axens-eurecat-catalyst-changeout-crews",
     "date": "2026-06-16",
-    "lastUpdated": "2026-06-16",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
     "category": "Industry Commentary",
     "cluster": "industry-commentary",
     "tags": [
       "axens",
       "eurecat",
-      "catalyst-circularity",
-      "ex-situ-activation",
       "catalyst-changeout",
       "inert-entry",
-      "presulfided-catalyst",
-      "spent-catalyst",
-      "reactor-services",
-      "contractors"
+      "life-support",
+      "contracts",
+      "oversight"
     ],
     "title": {
-      "en": "Axens Buys Eurecat: The Changeout Crew's View",
-      "bg": "Axens купува Eurecat: Погледът на changeout екипа",
-      "es": "Axens compra Eurecat: La visión del equipo de changeout"
+      "en": "Axens–Eurecat Acquisition: What It Means for Catalyst Changeout",
+      "bg": "Axens купи Eurecat: какво значи това за смяната на катализатор",
+      "es": "Axens compra Eurecat: qué significa para el cambio de catalizador"
     },
     "excerpt": {
-      "en": "On 5 February 2026 Axens closed its purchase of catalyst-services firm Eurecat. Here is what \"catalyst circularity\" actually means at the reactor manway.",
-      "bg": "На 5 февруари 2026 г. Axens придоби фирмата за катализаторни услуги Eurecat. Ето какво всъщност означава „кръговратът на катализатора\" при manway-а на реактора.",
-      "es": "El 5 de febrero de 2026 Axens cerró la compra de la firma de servicios de catalizadores Eurecat. Esto es lo que la \"circularidad del catalizador\" significa en la boca de hombre del reactor."
+      "en": "The Axens Eurecat acquisition puts catalyst supply, loading, unloading and regeneration in one hand. What a catalyst changeout crew should ask for.",
+      "bg": "С придобиването на Eurecat от Axens доставката, зареждането, изпразването и регенерацията са в една ръка. Какво да иска екипът за смяна на катализатор.",
+      "es": "Con la adquisición de Eurecat por Axens, suministro, carga, descarga y regeneración quedan en una mano. Qué debe pedir la cuadrilla de cambio."
     },
-    "readingTime": 10,
+    "readingTime": 4,
     "hero": "/images/blog/axens-eurecat-catalyst-changeout-crews/hero.jpg",
     "heroRetina": "/images/blog/axens-eurecat-catalyst-changeout-crews/hero@2x.jpg",
     "source_url": "https://www.axens.net/resources-events/news/axens-completes-acquisition-eurecat-enhance-global-catalyst-service",
     "source_type": "industry_publication",
     "source_date": "2026-02-05",
-    "emotional_hook": "the_training_doesnt_cover_this",
-    "word_count": 2050,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 782,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "Axens Eurecat acquisition",
+      "bg": "придобиване на Eurecat от Axens",
+      "es": "adquisición de Eurecat por Axens"
+    },
+    "heroAlt": {
+      "en": "Petrochemical plant lit up at night with stacks and process structures, the kind of asset whose catalyst services are affected by the Axens Eurecat acquisition",
+      "bg": "Нефтохимически завод, осветен нощем, с комини и технологични конструкции, съоръжение, чиито услуги по катализатора засяга придобиването на Eurecat от Axens",
+      "es": "Planta petroquímica iluminada de noche con chimeneas y estructuras de proceso, el tipo de instalación cuyos servicios de catalizador se ven afectados por la adquisición de Eurecat por Axens"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "geismar-hydrogen-fluoride-gasket-csb",
@@ -1130,40 +1157,49 @@
   {
     "slug": "catalyst-refiners-h2s-decommissioning-csb",
     "date": "2026-05-12",
-    "lastUpdated": "2026-05-12",
+    "lastUpdated": "2026-12-05",
     "author": "GEMBA Industrial crew",
-    "category": "On-the-Job Stories",
-    "cluster": "on-the-job",
+    "category": "Incident Lessons",
+    "cluster": "incident-lessons",
     "tags": [
-      "csb",
-      "hydrogen-sulfide",
-      "decommissioning",
-      "tank-cleaning",
-      "chemical-compatibility",
-      "contractors",
       "catalyst-refiners",
-      "ames-goldsmith"
+      "csb",
+      "h2s",
+      "decommissioning",
+      "chemical-compatibility",
+      "catalyst-unloading",
+      "respiratory-protection"
     ],
     "title": {
-      "en": "When Cleaning Made the Gas: The Catalyst Refiners Lesson",
-      "bg": "Когато почистването създаде газа: Урокът от Catalyst Refiners",
-      "es": "Cuando la limpieza generó el gas: La lección de Catalyst Refiners"
+      "en": "Catalyst Refiners (Nitro, WV) H2S Deaths: Acid Met a Sulfur Chemical",
+      "bg": "Catalyst Refiners (Нитро): H2S от киселина и серен химикал",
+      "es": "Catalyst Refiners (Nitro, WV): ácido, azufre y dos muertos por H2S"
     },
     "excerpt": {
-      "en": "On April 22, 2026, two workers died at Ames Goldsmith's Catalyst Refiners plant in Nitro, West Virginia when nitric acid met a tank-cleaning agent during decommissioning. Here is the longer version.",
-      "bg": "На 22 април 2026 г. двама работници загинаха в завода на Ames Goldsmith Catalyst Refiners в Нитро, Западна Вирджиния, когато азотна киселина се смеси с агент за почистване на резервоар по време на извеждане от експлоатация. Ето по-дългата версия.",
-      "es": "El 22 de abril de 2026, dos trabajadores murieron en la planta de Catalyst Refiners de Ames Goldsmith en Nitro, Virginia Occidental, cuando el ácido nítrico se mezcló con un agente de limpieza de tanques durante el desmantelamiento. Aquí está la versión larga."
+      "en": "At Catalyst Refiners in Nitro, WV, nitric acid met a sulfur chemical during decommissioning and made H2S. What it means for catalyst unloading plans.",
+      "bg": "В Catalyst Refiners в Нитро азотна киселина срещна серен химикал при извеждане от експлоатация и отдели H2S. Какво значи за изпразването на катализатор.",
+      "es": "En Catalyst Refiners, en Nitro (WV), el ácido nítrico se encontró con un compuesto de azufre y generó H2S. Qué implica para descargar catalizador."
     },
-    "readingTime": 11,
+    "readingTime": 4,
     "hero": "/images/blog/catalyst-refiners-h2s-decommissioning-csb/hero.jpg",
     "heroRetina": "/images/blog/catalyst-refiners-h2s-decommissioning-csb/hero@2x.jpg",
     "source_url": "https://www.csb.gov/us-chemical-safety-board-opens-investigation-into-fatal-chemical-incident-at-catalyst-refiners-facility-in-west-virginia-/",
     "source_type": "csb_investigation",
     "source_date": "2026-04-23",
-    "emotional_hook": "what_looked_routine_went_sideways",
-    "word_count": 2280,
-    "first_hand_story_used": false,
-    "hero_status": "unsplash"
+    "word_count": 869,
+    "first_hand_story_used": true,
+    "hero_status": "unsplash",
+    "kw": {
+      "en": "catalyst refiners nitro wv",
+      "bg": "Catalyst Refiners Нитро",
+      "es": "Catalyst Refiners Nitro WV"
+    },
+    "heroAlt": {
+      "en": "Weathered steel storage tank wall with rust streaks below the vents, a vessel out of service but not yet empty, as at Catalyst Refiners in Nitro, WV",
+      "bg": "Стена на изветрял стоманен резервоар с ръждиви следи под вентилите, съд извън работа, но още непразен, както в Catalyst Refiners в Нитро, Западна Вирджиния",
+      "es": "Pared de un tanque de acero envejecido con regueros de óxido bajo los venteos, un recipiente fuera de servicio pero aún no vacío, como en Catalyst Refiners en Nitro, WV"
+    },
+    "rewritten": "2026-12-05"
   },
   {
     "slug": "argon-pit-asphyxiation-bacchus-csb",
@@ -1353,27 +1389,46 @@
   {
     "slug": "turnaround-planning-execution",
     "date": "2026-04-15",
-    "author": "GEMBA Industrial",
-    "category": "Refinery Operations",
+    "author": "GEMBA Industrial crew",
+    "category": "Practical Guides",
     "tags": [
       "turnaround",
-      "refinery",
-      "maintenance",
-      "catalyst",
-      "planning"
+      "shutdown-planning",
+      "catalyst-changeout",
+      "catalyst-loading",
+      "mobilisation",
+      "reactor-crew"
     ],
     "title": {
-      "en": "Turnaround Planning and Execution: Inside the Most Critical Weeks in Refinery Operations",
-      "bg": "Планиране и изпълнение на технологичен престой: Вътре в най-критичните седмици в работата на рафинерията",
-      "es": "Planificación y ejecución de paradas: Dentro de las semanas más críticas en las operaciones de refinería"
+      "en": "Refinery Unit Shutdown Planning: Reactor Work, Step by Step",
+      "bg": "Планиране на спирането на рафинерийна инсталация: реакторите",
+      "es": "Planificación de la parada de una unidad de refinería: reactores"
     },
     "excerpt": {
-      "en": "A refinery turnaround is not just a maintenance event — it is a precisely coordinated shutdown that determines whether a plant runs profitably for the next four to six years. Here is how we approach them.",
-      "bg": "Технологичният престой на рафинерия не е просто събитие по поддръжка — той е прецизно координирано спиране, което определя дали предприятието ще работи рентабилно през следващите четири до шест години. Ето как ние подхождаме към тях.",
-      "es": "Una parada de refinería no es simplemente un evento de mantenimiento, es un cierre coordinado con precisión que determina si una planta funciona de forma rentable durante los próximos cuatro a seis años. Así es como los afrontamos."
+      "en": "Refinery unit shutdown planning for the reactors: what to ask months ahead, where turnaround time goes, and the loading defects that surface at start-up.",
+      "bg": "Планиране на спирането на рафинерийна инсталация за реакторите: какво да питате месеци напред, къде отива времето и дефектите, които излизат при пуска.",
+      "es": "Planificación de la parada de una unidad de refinería para los reactores: qué preguntar meses antes, dónde se va el tiempo y qué falla al arrancar."
     },
     "hero": "/images/blog/turnaround-planning-execution/hero.webp",
     "heroRetina": "/images/blog/turnaround-planning-execution/hero@2x.webp",
-    "hero_status": "generated"
+    "hero_status": "generated",
+    "lastUpdated": "2026-12-05",
+    "cluster": "practical-guides",
+    "kw": {
+      "en": "refinery unit shutdown planning",
+      "bg": "планиране на спирането на рафинерийна инсталация",
+      "es": "planificación de la parada de una unidad de refinería"
+    },
+    "heroAlt": {
+      "en": "Illustration of a refinery at dusk with lit columns and pipe racks, the setting for refinery unit shutdown planning",
+      "bg": "Илюстрация на рафинерия привечер с осветени колони и тръбни естакади, обстановката, в която се прави планирането на спирането на рафинерийна инсталация",
+      "es": "Ilustración de una refinería al atardecer con columnas iluminadas y racks de tuberías, el escenario de la planificación de la parada de una unidad de refinería"
+    },
+    "readingTime": 4,
+    "word_count": 843,
+    "source_url": null,
+    "source_type": "none",
+    "first_hand_story_used": true,
+    "rewritten": "2026-12-05"
   }
 ]

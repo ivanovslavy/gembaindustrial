@@ -1,65 +1,66 @@
-![Refinería al atardecer con torres de proceso iluminadas](https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80)
+![Ilustración de una refinería al atardecer con columnas iluminadas y racks de tuberías, el escenario de la planificación de la parada de una unidad de refinería](/images/blog/turnaround-planning-execution/hero.webp)
 
-Una parada de refinería es uno de los eventos más importantes que afronta una planta, tanto en lo operativo como en lo económico. Es un cierre programado en el que se detiene la unidad, se abre y se repara. Si se hace bien, alarga la vida del equipo, recupera la capacidad de procesamiento y mantiene la unidad funcionando con seguridad hasta la siguiente parada planificada. Si se hace mal, puede costar a la refinería millones de euros al día por el tiempo de parada que se alarga, y dejar el equipo en peor estado que antes de empezar.
+*Imagen: ilustración generada (Flux.1).*
 
-Hemos participado en paradas por toda Europa — en instalaciones de Shell, ExxonMobil, BP, Neste y ORLEN. Y algo lo tenemos claro: que una parada salga bien o mal casi siempre se decide en la preparación, no en lo que ocurre durante los días de trabajo.
+¿Qué debe cubrir la planificación de la parada de una unidad de refinería en lo que toca a los reactores, desde el día en que la unidad sale de servicio hasta que vuelve a arrancar? La mayoría de los planes de parada detallan el trabajo mecánico y se quedan cortos en el catalizador. Esta guía sigue a un reactor a lo largo de la parada y recoge las preguntas que, según nuestra experiencia, deciden si el trabajo de catalizador termina a tiempo.
 
-## ¿Qué es una parada de refinería?
+## Meses antes: la planificación de la parada de una unidad de refinería empieza por el recipiente
 
-Una parada es el cierre temporal y planificado de una unidad de proceso. Se detiene para poder inspeccionarla, mantenerla, repararla y modificarla — cosas que no se pueden hacer mientras la unidad está en marcha.
+Pida esto antes de presupuestar o dimensionar la cuadrilla:
 
-Lo habitual es programarla cada cuatro a seis años. Pero algunas unidades necesitan atención más a menudo, según las condiciones del proceso y los intervalos de inspección que marca el regulador.
+- **Tipo de reactor.** Un reactor tubular no es un lecho fijo. En una planta de metanol europea en 2026 el alcance incluía dos reactores tubulares, pero el trabajo se había planificado como un cambio de lecho fijo: sin tubos de vacío para vaciar los tubos, sin tapones para marcar los tubos terminados y con el avance anotado a mano en miles de tubos. El plazo se retrasó unos diez días. Pregunte por el número de tubos, los tubos de vacío y los tapones antes de movilizar.
+- **Un plano de cada lecho.** Los recipientes multilecho tienen platos distribuidores y zonas de quench; los lechos no son iguales.
+- **Volumen de material.** Unos 200 m³ de material son entre 220 y 250 big bags y otros tantos palés. Planifique la zona de acopio para ellos.
+- **Repuestos.** Malla y paneles de soporte de reserva, una unidad de vacío de respaldo y mangueras de repuesto (6", 4", 2", 1") con adaptadores. Una línea atascada se arregla en obra; una máquina averiada para el trabajo.
+- **Acceso y rescate.** Un pórtico en A con dos anticaídas y un cabrestante homologado para personas sobre la boca de hombre, con un juego de reserva.
+- **Cláusula de espera.** Si la planta detiene el trabajo a mitad, ¿quién paga la cuadrilla parada? El propio sistema de permisos de la planta no es fuerza mayor.
 
-La escala cambia muchísimo de un caso a otro. Una parada de una sola unidad puede juntar a un equipo de 50 personas durante tres semanas. Una parada completa de refinería puede movilizar a miles de trabajadores de decenas de contratistas a la vez — andamiaje, inspección, cambio de catalizador, reparaciones mecánicas, trabajos eléctricos y puesta en marcha, todo en paralelo.
+## Movilización: papeles y el largo primer día
 
-## Fase 1: Desarrollo del alcance
+Para cuadrillas desplazadas dentro de la UE, el certificado A1 (qué seguridad social se aplica) suele ser el cuello de botella más estrecho; solicítelo pronto. Compruebe que las pruebas de ajuste cubren las máscaras reales: una prueba con mascarilla desechable no cubre máscaras completas ni equipos respiratorios.
 
-La parada no empieza con una llave inglesa, sino con una lista. El desarrollo del alcance — es decir, definir qué se va a hacer — empieza 18 a 24 meses antes de la fecha prevista. Aquí, los equipos de mantenimiento y operaciones de la refinería reúnen cada orden de trabajo que exige tener la unidad fuera de servicio: desde inspecciones de los internos de los reactores hasta reparaciones de revestimientos refractarios y sustitución de válvulas.
+Acuerde de antemano cómo cuenta el día de viaje. Una jornada de movilización puede empezar a las 05:00 con un convoy, un ferri, cuatro horas de carretera y la descarga en la planta. Son de 16 a 18 horas que muchos contratos cuentan como ocho.
 
-Definir bien el alcance lo es todo. Si añades demasiado, alargas la parada sin necesidad. Si dejas fuera algo crítico, acabas negociando una ampliación de alcance de urgencia a mitad de la parada, y eso revienta a la vez el programa y el presupuesto.
+## Parada y descarga: dónde se va el tiempo
 
-Por eso entramos pronto en la revisión del alcance, sobre todo para el trabajo con reactores. Nuestra labor aquí es valorar qué trabajos de inspección y de catalizador caben de verdad dentro de las ventanas de tiempo previstas. Y señalar de antemano dónde el acceso o las herramientas pueden causar retrasos si no se resuelven a tiempo.
+Con la unidad parada, el tiempo se pierde siempre en los mismos sitios:
 
-## Fase 2: Planificación y movilización de recursos
+| Dónde se va el tiempo | Qué lo evita |
+|---|---|
+| Cuadrillas menores que las declaradas | Recuento diario de personas declaradas frente a reales |
+| Vacío, filtración o cribado pequeños para el lecho | Equipos dimensionados según los planos de los lechos |
+| Turnos que empiezan tarde y acaban pronto | Relevo junto al recipiente, no en la caseta |
+| «Esperando a la planta» cuando la planta está lista | Permisos y aislamientos preparados la tarde anterior |
+| Una secuencia que crea tiempos muertos | Descarga, cribado y carga planificados como una sola cadena |
+| Pasos saltados en el cribado y la carga | Método escrito, revisado en cada turno |
+| Pequeños cambios convertidos en extras | Reglas para variaciones acordadas antes de empezar |
+| Atajos en la entrada inerte y el soporte vital | Ninguna entrada sin el montaje completo |
 
-Una vez cerrado el alcance — o tan cerrado como puede estar — empieza de verdad la planificación. Y avanza por varias vías a la vez:
+El cribado suele estar en el camino crítico cuando el material cribado vuelve a entrar. Aliméntelo despacio desde tolvas con salida regulable, no directamente desde el big bag, o la criba se desborda y las fracciones se mezclan.
 
-**Desarrollo de paquetes de trabajo.** Cada tarea recibe un procedimiento detallado, una evaluación de riesgos y una lista de materiales antes de que haya nadie en el campo. Un paquete de trabajo mal redactado en la oficina se convierte en un incidente de seguridad o en un retraso del programa sobre el terreno.
+![Ilustración de un gran recipiente de refinería al atardecer con la boca de hombre abierta para la parada, el punto al que la planificación de la parada de una unidad de refinería debe llegar a tiempo](/images/blog/turnaround-planning-execution/mid.webp)
 
-**Diseño del andamiaje.** Los reactores y cambiadores de calor complejos necesitan andamios calculados por ingeniería, a veces con cálculos de soporte estructural especializado. Eso no se puede improvisar el día del acceso.
+*Imagen: ilustración generada (Flux.1).*
 
-**Análisis de la ruta crítica.** El planificador identifica qué trabajos deben terminar antes de que otros puedan empezar. El acceso al reactor no puede iniciarse hasta que se confirmen las condiciones de purga e inertes — es decir, hasta que dentro no haya una atmósfera peligrosa. El primer catalizador no puede cargarse hasta que se verifique que el soporte del lecho está intacto y bien instalado.
+## Carga: los defectos que aparecen en el arranque
 
-**Coordinación de contratistas.** Hay que ordenar en su secuencia a muchos equipos de distintas disciplinas — mecánicos, inspectores, especialistas en catalizadores, montadores de andamiaje, electricistas — sin crear cuellos de botella ni zonas de trabajo que se solapen y comprometan la seguridad o el acceso.
+Los errores de carga quedan ocultos hasta que la unidad funciona. Dos casos de 2026 muestran por qué el método gana a la prisa.
 
-Para nuestros trabajos con catalizador e internos de reactores, nos coordinamos de cerca con el equipo de inspección de la refinería y con el representante técnico del proveedor de catalizador ya desde esta fase. Los planes de carga se redactan, se revisan y se vuelven a revisar antes de abrir ninguna escotilla.
+En una refinería europea, 50 big bags de catalizador entraron en un recipiente grande sin embudo, sin manga, sin nadie dentro y sin extracción de polvo, con presión para ir rápido. El material formó un cono, el centro quedó más compacto y el lecho terminó cerca de un metro por debajo de la cota de diseño: después, flujo irregular, puntos calientes y un ciclo más corto.
 
-![Trabajadores industriales con equipo de seguridad en una pasarela de planta](https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80)
+En un reactor tubular, un turno de noche cargó sobre una malla de soporte aceptada sin observaciones. Hacia el big bag número 16, las bolas cerámicas empezaron a escaparse por la malla rota. En el reactor idéntico de al lado, nuestra cuadrilla cargó desde las paredes hacia el centro, mantuvo la manga inclinada y en movimiento por todo el diámetro para repartir la energía de una caída de más de 15 m, y midió el perfil cada cinco big bags. Misma malla, mismo material: ningún daño.
 
-## Fase 3: Ejecución — donde el plan se encuentra con la realidad
+## Arranque y cierre: cierre también los papeles
 
-Ninguna parada sale exactamente según el plan. El equipo casi siempre está en peor estado del que sugieren los registros de inspección. Un reactor que debía tardar tres días en descargarse tarda cuatro, porque el catalizador gastado está más compactado de lo esperado. Una modificación del andamio retrasa la primera entrada media jornada. Una lluvia imprevista detiene el trabajo al aire libre.
+Antes del cierre, registre los niveles finales de los lechos, los internos instalados y cualquier reparación hecha por orden del cliente. Si reparó algo que había evaluado como no apto, deje por escrito los límites de esa reparación. Para más sobre secuencias, vea [el caso de la brida equivocada en Martinez](/es/blog/martinez-refining-wrong-flange-turnaround-blind-csb) y [el informe de entrada inerte de Zeeland](/es/blog/zeeland-refinery-inert-entry-catalyst-diver-dsb).
 
-¿Qué distingue a un equipo de parada con experiencia de uno sin ella? La capacidad de adaptarse sin perder el hilo de la ruta crítica. Hemos trabajado en condiciones que van desde el invierno búlgaro hasta el verano finlandés. Y la disciplina que aportamos a las reuniones diarias de progreso y a las actualizaciones del programa es justo lo que mantiene un trabajo bajo control cuando empieza a desviarse.
+## Lista de comprobación para su próxima parada
 
-**Las reuniones matinales no son negociables.** Cada supervisor confirma lo que se avanzó durante la noche, señala los obstáculos del momento y se compromete con lo que va a entregar ese día — antes de que empiece el turno de mañana. Si la ruta crítica está amenazada, es mucho mejor saberlo a las 07:00 que a las 17:00.
+- Tipo de reactor, número de tubos y plano de cada lecho antes de presupuestar.
+- Vacío de reserva, mangueras, malla y cabrestante para personas en obra.
+- Certificados A1, pruebas de ajuste y condiciones del día de viaje acordados antes de movilizar.
+- Permisos y aislamientos preparados la tarde anterior a cada turno.
+- Método de carga por escrito, perfil medido durante la carga y supervisión en cada turno, sobre todo de noche.
+- Niveles finales y límites de las reparaciones registrados antes del cierre.
 
-**La disciplina en los permisos previene incidentes.** En una parada activa puede haber cientos de permisos abiertos a la vez en una sola unidad. Cada entrada a espacio confinado, cada operación de trabajo en caliente, cada aislamiento de energía debe estar bien documentado y autorizado antes de que empiece el trabajo. El sistema de permiso de trabajo es la línea que separa una parada segura de una mortal.
-
-**El trabajo con catalizador sigue procedimientos escritos, siempre.** En la carga de catalizador no improvisamos. Cada paso — inertizado, entrada al recipiente, verificación del soporte del lecho, secuencia de carga, parámetros de carga densa — sigue el procedimiento escrito aprobado de antemano. Cualquier desviación exige la firma del supervisor antes de continuar.
-
-## Fase 4: Puesta en marcha y arranque
-
-La finalización mecánica no es el final de una parada. Es el comienzo de la fase de mayor riesgo. La puesta en marcha consiste en volver a meter hidrocarburos en equipos que han sido abiertos, limpiados y montados de nuevo por cientos de manos. Un ciego olvidado, una brida mal apretada o una válvula dejada en la posición equivocada pueden convertir una parada exitosa en un grave incidente de seguridad de proceso.
-
-Por eso nos quedamos en el sitio durante la reducción y activación del catalizador de cualquier reactor que hayamos cargado. Observar el primer calentamiento, vigilar los perfiles de temperatura del lecho y estar disponibles para asesorar ante cualquier anomalía es parte del servicio que consideramos no negociable.
-
-![Operador de sala de control monitorizando pantallas de proceso](https://images.unsplash.com/photo-1602056820935-316884c035f8?w=800photo-1586528116311-ad8dd3c8310d?w=800&q=80q=80)
-
-## Lo que aportamos a una parada
-
-En GEMBA, nuestro equipo de paradas se construye alrededor de un equipo base certificado con amplia experiencia en trabajos de reactores y catalizadores. Estamos certificados SCC/VCA a través de TÜV Rheinland, cualificados para entrada en atmósfera inerte con BA/N2, y nuestro historial con los principales contratistas europeos refleja el estándar de ejecución que nos exigimos a nosotros mismos.
-
-Podemos integrarnos en una estructura de contratistas de parada ya existente como subcontratista especializado en internos de reactores y trabajos de catalizador. O coordinar el alcance completo del reactor en nombre de la refinería — el modelo que mejor encaje con las necesidades del cliente.
-
-Si está planificando una parada en 2026 o 2027 y necesita un equipo de catalizador e internos de reactores con experiencia real en el sector, estaremos encantados de mantener una conversación.
+¿Planifica una parada con trabajos en reactores? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews) o [la disponibilidad de cuadrillas](/es/availability).
