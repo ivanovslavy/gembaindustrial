@@ -37,3 +37,6 @@ server-configs/
 
 # build-time SSR bundle used only by prerender.cjs
 .ssr-build/
+
+# share cards: drawn on every build by scripts/generate-og-images.mjs (prebuild)
+public/og/

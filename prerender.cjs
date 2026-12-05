@@ -74,15 +74,25 @@ function escapeAttr(s) {
 
 const OG_LOCALE = { en: 'en_US', bg: 'bg_BG', es: 'es_ES' };
 
-// Share card for a static page: public/og/<lang>/<page>.png, 1200×630, made by
-// scripts/generate-og-images.mjs. Falls back to the home card of the same language.
-function ogCardFor(pageKey, lang) {
-  const name = (pageKey === 'home' ? 'home' : pageKey.replace(/\//g, '-'));
-  for (const rel of [`/og/${lang}/${name}.png`, `/og/${lang}/home.png`, `/og/en/home.png`]) {
-    if (fs.existsSync(path.join(__dirname, 'public', rel))) return { url: rel, width: 1200, height: 630, type: 'image/png' };
+// Share cards (og:image), drawn by scripts/generate-og-images.mjs in `prebuild`:
+//   public/og/<lang>/<page>.png            static pages (flat card, palette PNG)
+//   public/og/<lang>/blog/<slug>.jpg|.png  blog posts (hero photo card, or flat if no own hero)
+// Every page has its own card, 1200×630, < 100 KB. No fallback to another page's card:
+// a missing card leaves the page without og:image and scripts/check-og.cjs fails the build.
+// OG_V is the cache-buster chat apps key their preview cache on — bump it when the card
+// design changes. (2026-12-05)
+const OG_V = 2;
+function ogCard(rel) {
+  for (const [ext, type] of [['jpg', 'image/jpeg'], ['png', 'image/png']]) {
+    const file = `/og/${rel}.${ext}`;
+    if (fs.existsSync(path.join(__dirname, 'public', file))) {
+      return { url: `${file}?v=${OG_V}`, width: 1200, height: 630, type };
+    }
   }
   return null;
 }
+const ogCardFor = (pageKey, lang) => ogCard(`${lang}/${pageKey === 'home' ? 'home' : pageKey.replace(/\//g, '-')}`);
+const blogCardFor = (slug, lang) => ogCard(`${lang}/blog/${slug}`);
 
 function renderHead({ lang, canonicalPath, title, description, hreflangBase, article, langs, noindex, image }) {
   const canonical = `${BASE_URL}${canonicalPath}`;
@@ -111,7 +121,6 @@ function renderHead({ lang, canonicalPath, title, description, hreflangBase, art
         .join('')}`
     : '';
 
-  // Real pixel size of whatever image is declared — blog heroes are not 1200×630.
   const imageMeta = image
     ? `
     <meta property="og:image" content="${ogImage}" />
@@ -320,20 +329,6 @@ function blogJsonLd(post, lang, canonicalPath, title, excerpt) {
   return out;
 }
 
-// Real pixel size of a blog hero (they are 1200×800, 1600×1067 … — not 1200×630).
-async function heroImage(hero) {
-  if (!hero) return null;
-  const file = path.join(__dirname, 'public', hero);
-  if (!fs.existsSync(file)) return null;
-  try {
-    const sharp = require('sharp');
-    const m = await sharp(file).metadata();
-    return { url: hero, width: m.width, height: m.height, type: `image/${m.format === 'jpeg' ? 'jpeg' : m.format}` };
-  } catch (e) {
-    return null;
-  }
-}
-
 // ---- llms-full.txt: llms.txt + the plain text of every English page, built from the same
 // server render that goes into the HTML, so it cannot drift from the site. ----
 function htmlToText(html) {
@@ -394,7 +389,6 @@ async function main() {
   // Blog posts
   for (const post of blogPosts) {
     const postLangs = localesForPost(post.slug);
-    const hero = await heroImage(post.hero);
     for (const lang of LANGS) {
       const translated = postLangs.includes(lang);
       const canonicalPath = `/${lang}/blog/${post.slug}`;
@@ -414,7 +408,7 @@ async function main() {
         includeJobPosting: false,
         langs: postLangs,
         noindex: !translated,
-        image: hero || ogCardFor('blog', lang),
+        image: blogCardFor(post.slug, lang),
         extraJsonLd: blogJsonLd(post, lang, canonicalPath, title, excerpt),
         article: {
           publishedAt: post.date,

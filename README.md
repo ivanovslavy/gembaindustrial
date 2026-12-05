@@ -54,6 +54,27 @@ The site is built to `dist/` and served by `server.cjs` behind Apache (reverse p
 with TLS terminated through Cloudflare (Full strict). Secrets live only in a local,
 untracked `.env` file.
 
+## Share cards (og:image)
+
+Every page — each static page, each blog post, in every language — has its own
+1200×630 share card under 100 KB, drawn automatically on every build:
+
+- `prebuild` → `scripts/generate-og-images.mjs` (sharp only, no browser; fonts in
+  `scripts/og-fonts/`, Outfit + IBM Plex Sans, OFL) writes `public/og/` (generated,
+  not committed):
+  - `og/<lang>/<page>.png` — flat card from `src/seo/pages.json` (title, description,
+    address), palette PNG, ~10–20 KB;
+  - `og/<lang>/blog/<slug>.jpg` — the post's own hero photo, darkened, with the exact
+    title and the brand, mozjpeg, ~40–80 KB; a post without its own hero gets a flat
+    `.png` card.
+  Unchanged cards are skipped (`.cache/og-cards.json`); cards of removed pages are deleted.
+- `prerender.cjs` points `og:image` / `twitter:image` at the page's card with `?v=2`
+  (bump `OG_V` when the card design changes, so chat apps refresh their preview cache).
+- `postbuild` ends with `scripts/check-og.cjs`: it walks `dist/` and **fails the build**
+  if any page has no own card, shares one, or the file is not 1200×630 / is ≥ 100 KB.
+- The weekly blog pipeline (`auto-blog.sh`) runs `npm run build` as the repo owner after
+  the writer, so a new post ships with its card; a failed check emails an alert.
+
 ## License
 
 Released under the [MIT License](./LICENSE).

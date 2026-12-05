@@ -37,6 +37,27 @@ fi
 #    и отпада режимът на провал „тих OAuth logout“ от 03.08.2026.
 #    Брифът живее в /opt/blog-agent/briefs/gembaindustrial.md — там се редактира, не тук.
 /usr/bin/node /opt/blog-agent/run.mjs gembaindustrial "$TOPIC_HINT"
+echo "$LOG_PREFIX Writer done."
+
+# Share cards + final build as the repo owner (2026-12-05). The writer runs `npm run build`
+# itself, but as root and only if it remembers; this step is deterministic. `prebuild`
+# draws the new post's og card (scripts/generate-og-images.mjs, hero photo + title) and
+# `postbuild` ends with scripts/check-og.cjs, which fails if any page lacks its own
+# 1200×630 card under 100 KB. Files the root-run writer left are handed back to slavy
+# first, so the owner's build can overwrite them. A failure here does not stop the git
+# push below, but the script exits non-zero at the end, so the trap emails Slavy.
+BUILD_RC=0
+chown -R slavy:slavy "$SITE_DIR/dist" "$SITE_DIR/.ssr-build" "$SITE_DIR/content/blog" \
+  "$SITE_DIR/public" "$SITE_DIR/.prerender-base.html" 2>/dev/null || true
+[ -d "$SITE_DIR/.cache" ] && chown -R slavy:slavy "$SITE_DIR/.cache"
+if sudo -u slavy -H bash -c 'cd /gembaindustrial.com && npm run build' > /tmp/gembaindustrial-build.$$ 2>&1; then
+  grep -E "^og: |^og check: " /tmp/gembaindustrial-build.$$ || true
+else
+  BUILD_RC=$?
+  echo "$LOG_PREFIX BUILD / OG CHECK FAILED (exit $BUILD_RC):" >&2
+  tail -n 40 /tmp/gembaindustrial-build.$$ >&2
+fi
+rm -f /tmp/gembaindustrial-build.$$
 echo "$LOG_PREFIX Done."
 
 # Auto commit+push of new blog content (owner rule 2026-07-05).
@@ -70,3 +91,9 @@ Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>" || true
     /usr/bin/node /home/slavy/bin/blog-alert.cjs "gembaindustrial.com" "weekly post published OK but git push FAILED - push manually from /gembaindustrial.com" || true
   fi
 ) || true
+
+# Non-zero exit → the EXIT trap at the top emails Slavy with the log tail.
+if [ "$BUILD_RC" -ne 0 ]; then
+  echo "$LOG_PREFIX exiting $BUILD_RC: the build or the og-card check failed" >&2
+  exit "$BUILD_RC"
+fi
