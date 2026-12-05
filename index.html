@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#4F46E5" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- Fonts are self-hosted in public/fonts (@font-face in src/index.css). -->
+    <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     <title>GEMBA Industrial Services — Reactor & Catalyst Changeout Specialists</title>
     <meta name="description" content="Specialist reactor technician and catalyst changeout crews across Europe. 10+ years at Shell, ExxonMobil, BP, Neste, ORLEN. SCC/VCA certified. Varna, Bulgaria." />
@@ -70,7 +70,7 @@
     }
     </script>
 
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    <!-- Cloudflare Turnstile is loaded only on the contact page (prerender.cjs + Contact.jsx). -->
   </head>
   <body>
     <div id="root"></div>

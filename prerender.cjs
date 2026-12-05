@@ -135,9 +135,8 @@ function renderHead({ lang, canonicalPath, title, description, hreflangBase, art
     <meta name="theme-color" content="#4F46E5" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     <title>${escapeAttr(title)}</title>
     <meta name="description" content="${escapeAttr(description)}" />
@@ -163,10 +162,17 @@ ${xDefault}
 
 // Extract scripts/styles block from original index.html (everything after </script> tags we want to keep at the bottom of head)
 function extractAssetsBlock(html) {
-  // Keep Turnstile script + the built JS/CSS
-  const matches = html.match(/<script src="https:\/\/challenges\.cloudflare\.com[^"]+"[^>]*><\/script>\s*<script type="module"[^<]*<\/script>\s*<link rel="stylesheet"[^>]*>/);
-  return matches ? matches[0] : '';
+  // Keep the built JS/CSS. Turnstile is no longer in index.html (2026-12-05): it is added
+  // below only to the pages with a form, and Contact.jsx loads it on client-side navigation.
+  const matches = html.match(/<script type="module"[^<]*<\/script>\s*<link rel="stylesheet"[^>]*>/);
+  if (!matches) throw new Error('prerender: built JS/CSS tags not found in the vite index.html');
+  return matches[0];
 }
+
+// Cloudflare Turnstile only where there is a form (today: /<lang>/contact). Same URL as
+// TURNSTILE_SRC in src/pages/Contact.jsx, so the component finds it and adds no second copy.
+const TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+const FORM_PAGE_RE = /^\/(en|bg|es)\/contact$/;
 
 function extractJsonLdBlocks(html) {
   // Keep Organization + WebSite JSON-LD on all pages; keep JobPosting only for careers
@@ -194,7 +200,7 @@ ${head}
 
     ${ld}
 
-    ${assetsBlock}
+    ${FORM_PAGE_RE.test(canonicalPath) ? `<script src="${TURNSTILE_SRC}" async defer></script>\n    ` : ''}${assetsBlock}
   </head>
   <body>
     <div id="root">${bodyHtml || ''}</div>

@@ -3,6 +3,15 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 const TURNSTILE_SITEKEY = '0x4AAAAAAC-GigJLFZlSeJKL';
+// Turnstile is loaded only on this page (2026-12-05). The prerendered /<lang>/contact HTML
+// already has this script tag (prerender.cjs, same URL); on client-side navigation we add it.
+const TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+function loadTurnstile() {
+  if (window.turnstile || document.querySelector('script[src^="https://challenges.cloudflare.com/turnstile/"]')) return;
+  const s = document.createElement('script');
+  s.src = TURNSTILE_SRC; s.async = true; s.defer = true;
+  document.head.appendChild(s);
+}
 
 export default function Contact() {
   const { t, i18n } = useTranslation();
@@ -13,6 +22,7 @@ export default function Contact() {
   const widgetIdRef = useRef(null);
 
   useEffect(() => {
+    loadTurnstile();
     const r = () => { if (window.turnstile && turnstileRef.current && widgetIdRef.current === null) { widgetIdRef.current = window.turnstile.render(turnstileRef.current, { sitekey: TURNSTILE_SITEKEY, theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light' }); } };
     if (window.turnstile) r(); else { const iv = setInterval(() => { if (window.turnstile) { r(); clearInterval(iv); } }, 200); return () => clearInterval(iv); }
     return () => { if (widgetIdRef.current !== null && window.turnstile) { try { window.turnstile.remove(widgetIdRef.current); } catch(e) {} widgetIdRef.current = null; } };

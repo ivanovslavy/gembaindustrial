@@ -96,9 +96,29 @@ The unused `footer.terms` key was removed — there is no terms page.
 The text describes what the code does. **When you change any of these, update the policy
 in all three languages and its date:** the fields `/api/contact` accepts or where it mails
 them (`server.cjs`), the rate limit, the auto-reply, anything stored on disk or in a
-database, third-party resources in `index.html` (today: Cloudflare Turnstile and Google
-Fonts), cookies/localStorage (today: only `gemba-theme`), the hosting, the Apache log
+database, third-party resources loaded by the pages (today: only Cloudflare Turnstile, and
+only on `/<lang>/contact`), cookies/localStorage (today: only `gemba-theme`), the hosting, the Apache log
 rotation (today: 14 days) or the journald limit.
+
+## Fonts and Turnstile (2026-12-05)
+
+**Fonts are self-hosted** — the site loads nothing from Google (no fonts.googleapis.com /
+fonts.gstatic.com, no preconnect). `public/fonts/` holds the exact woff2 files Google Fonts
+served (variable fonts, one file per subset): `dm-sans-latin(-ext).woff2` (DM Sans, used at
+400/500) and `outfit-latin(-ext).woff2` (Outfit, 300–700), with their licences
+`OFL-DMSans.txt` / `OFL-Outfit.txt` (SIL OFL 1.1, from github.com/google/fonts). The
+`@font-face` rules are at the top of `src/index.css` — the same weights, `unicode-range`s and
+`font-display: swap` as Google's CSS, so the look is unchanged. `index.html` and
+`prerender.cjs` preload the two latin files. Neither family has Cyrillic (Google offers only
+latin + latin-ext), so Bulgarian text uses the system sans-serif fallback, exactly as before.
+(The unused `src/App.css` — imported nowhere — had an old `@import` of Syne from Google;
+that line was removed.)
+
+**Cloudflare Turnstile only on the form page.** It is no longer in `index.html`.
+`prerender.cjs` adds `api.js?render=explicit` only to `/<lang>/contact` (`FORM_PAGE_RE`), and
+`src/pages/Contact.jsx` adds the same script on client-side navigation if it is missing, then
+renders the widget explicitly as before. If a new page gets a form, add it to `FORM_PAGE_RE`
+and load Turnstile from that component the same way — and update the privacy policy.
 
 ## License
 

@@ -451,11 +451,11 @@
         "h": "6. Quién recibe los datos",
         "li": [
           "Alojamiento: Hetzner Online GmbH, Alemania. Tanto el servidor web como nuestro servidor de correo (el buzón contacts@gembaindustrial.com) funcionan en servidores de Hetzner en Alemania.",
-          "Cloudflare, Inc.: cada solicitud al sitio pasa por la red de Cloudflare (CDN y protección), por lo que Cloudflare trata su dirección IP y los datos de la solicitud. La verificación antispam Cloudflare Turnstile se carga desde Cloudflare en las páginas del sitio; evalúa señales técnicas de su navegador y, al enviar el formulario, nuestro servidor envía a Cloudflare el código de la verificación y su dirección IP para confirmarla.",
-          "Google: las fuentes tipográficas del sitio se cargan desde Google Fonts (fonts.googleapis.com, fonts.gstatic.com), por lo que su navegador envía su dirección IP a Google al cargarlas."
+          "Cloudflare, Inc.: cada solicitud al sitio pasa por la red de Cloudflare (CDN y protección), por lo que Cloudflare trata su dirección IP y los datos de la solicitud. La verificación antispam Cloudflare Turnstile se carga desde Cloudflare solo en la página del formulario de contacto (/contact), no en las demás páginas; evalúa señales técnicas de su navegador y, al enviar el formulario, nuestro servidor envía a Cloudflare el código de la verificación y su dirección IP para confirmarla.",
+          "Las fuentes tipográficas del sitio se sirven desde nuestro propio servidor; no se carga ninguna fuente ni otro recurso desde Google."
         ],
         "p2": [
-          "Cloudflare y Google tienen su sede en EE. UU. y pueden tratar datos fuera de la UE; ambas participan en el Marco de Privacidad de Datos UE-EE. UU. (EU–U.S. Data Privacy Framework). No vendemos ni cedemos sus datos a nadie más."
+          "Cloudflare tiene su sede en EE. UU. y puede tratar datos fuera de la UE; participa en el Marco de Privacidad de Datos UE-EE. UU. (EU–U.S. Data Privacy Framework). No vendemos ni cedemos sus datos a nadie más."
         ]
       },
       {

@@ -451,11 +451,11 @@
         "h": "6. Who receives the data",
         "li": [
           "Hosting: Hetzner Online GmbH, Germany. Both the web server and our mail server (the mailbox contacts@gembaindustrial.com) run on servers at Hetzner in Germany.",
-          "Cloudflare, Inc.: every request to the site passes through Cloudflare's network (CDN and protection), so Cloudflare processes your IP address and the request data. The anti-spam check Cloudflare Turnstile is loaded from Cloudflare on the site's pages; it evaluates technical signals from your browser, and our server sends the check token and your IP address to Cloudflare for verification when you submit the form.",
-          "Google: the site's fonts are loaded from Google Fonts (fonts.googleapis.com, fonts.gstatic.com), so your browser sends your IP address to Google when it loads them."
+          "Cloudflare, Inc.: every request to the site passes through Cloudflare's network (CDN and protection), so Cloudflare processes your IP address and the request data. The anti-spam check Cloudflare Turnstile is loaded from Cloudflare only on the page with the contact form (/contact), not on the other pages; it evaluates technical signals from your browser, and our server sends the check token and your IP address to Cloudflare for verification when you submit the form.",
+          "The site's fonts are served from our own server; no fonts or other resources are loaded from Google."
         ],
         "p2": [
-          "Cloudflare and Google are based in the USA and may process data outside the EU; both participate in the EU–U.S. Data Privacy Framework. We do not sell or pass your data to anyone else."
+          "Cloudflare is based in the USA and may process data outside the EU; it participates in the EU–U.S. Data Privacy Framework. We do not sell or pass your data to anyone else."
         ]
       },
       {
