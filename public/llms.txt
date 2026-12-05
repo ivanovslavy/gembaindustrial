@@ -65,6 +65,5 @@ Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Website: https://gembaindustrial.com
 - Email: contacts@gembaindustrial.com
 - Parent: GEMBA EOOD — https://gembateam.com
-- IT Division: https://gembait.com
 
 Last updated: 2026-12-05

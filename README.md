@@ -75,6 +75,15 @@ Every page — each static page, each blog post, in every language — has its o
 - The weekly blog pipeline (`auto-blog.sh`) runs `npm run build` as the repo owner after
   the writer, so a new post ships with its card; a failed check emails an alert.
 
+## Independence from the software business (2026-12-05)
+
+GEMBA Industrial Services stands on its own. The site links to no software site:
+no link to gembait.com / GEMBA IT or to any software product in the footer, header,
+pages, JSON-LD, `llms.txt` or `llms-full.txt` (the latter is built from `llms.txt` +
+the rendered pages). The only shared link is to the parent page, https://gembateam.com
+(`parentOrganization` in JSON-LD, footer "GEMBA Team", `llms.txt` "Parent").
+Do not add links to gembait.com or the software products here.
+
 ## License
 
 Released under the [MIT License](./LICENSE).
