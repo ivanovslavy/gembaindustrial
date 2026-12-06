@@ -61,4 +61,4 @@ Woodland Pulp се случва при спокойно икономическо
 
 Свързано четиво: [сероводород при извеждане от експлоатация в Catalyst Refiners](/bg/blog/catalyst-refiners-h2s-decommissioning-csb) и [аргоновата яма в Bacchus](/bg/blog/argon-pit-asphyxiation-bacchus-csb).
 
-Търсите техници за инертно влизане със собствена дисциплина при LSS и спасително осигуряване? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews).
+Търсите техници за инертно влизане със собствена дисциплина при LSS и спасително осигуряване? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews). Как подбираме и водим екипа при влизане под азот: [техници за инертно влизане (BA/N2)](/bg/services/reactor-crews/inert-entry).

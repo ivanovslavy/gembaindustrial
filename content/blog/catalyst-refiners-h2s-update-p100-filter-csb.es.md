@@ -63,4 +63,4 @@ Por radio, di «hombre caído, gas», no «un problema con los productos». Aqu�
 
 Lectura relacionada: [nuestro primer análisis de este accidente](/es/blog/catalyst-refiners-h2s-decommissioning-csb) y [el nitrógeno, el gas que no se ve](/es/blog/foundation-food-group-nitrogen-fatal-fog-csb).
 
-¿Necesitas un equipo BA de entrada a reactores con sus propios detectores, disciplina de LSS y cobertura de rescate? Consulta nuestros [servicios de equipos para reactores](/es/services/reactor-crews).
+¿Necesitas un equipo BA de entrada a reactores con sus propios detectores, disciplina de LSS y cobertura de rescate? Consulta nuestros [servicios de equipos para reactores](/es/services/reactor-crews). Cómo formamos y dirigimos la cuadrilla en una entrada bajo nitrógeno: [técnicos de entrada inerte (BA/N2)](/es/services/reactor-crews/inert-entry).

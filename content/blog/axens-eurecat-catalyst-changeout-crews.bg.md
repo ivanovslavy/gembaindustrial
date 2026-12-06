@@ -57,4 +57,4 @@ Eurecat има обекти в Америка, Европа, Близкия из
 
 **Източник:** [Axens: Axens completes acquisition of Eurecat to enhance global catalyst service](https://www.axens.net/resources-events/news/axens-completes-acquisition-eurecat-enhance-global-catalyst-service)
 
-Планирате смяна през 2027 г.? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews) или [надзора на реактори за собственика](/bg/services/reactor-oversight).
+Планирате смяна през 2027 г.? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews) или [надзора на реактори за собственика](/bg/services/reactor-oversight). Етапите, ролите в екипа и границите на работата ни са на страницата за [екипи за подмяна на катализатор](/bg/services/reactor-crews/catalyst-changeout).

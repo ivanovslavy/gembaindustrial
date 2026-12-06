@@ -61,4 +61,4 @@ Para el peligro del nitrógeno fuera del recipiente, vea [el caso de Foundation 
 
 **Fuente:** [Consejo de Seguridad neerlandés, Fatal accident in a reactor (2025)](https://onderzoeksraad.nl/wp-content/uploads/2025/06/Fatal-accident-in-a-reactor.pdf)
 
-¿Planifica una descarga de catalizador, con o sin entrada inerte? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews).
+¿Planifica una descarga de catalizador, con o sin entrada inerte? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews). Cómo formamos y dirigimos la cuadrilla en una entrada bajo nitrógeno: [técnicos de entrada inerte (BA/N2)](/es/services/reactor-crews/inert-entry).

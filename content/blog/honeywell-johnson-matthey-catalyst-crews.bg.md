@@ -56,4 +56,4 @@
 
 **Източник:** [Съобщение на Honeywell, 23 февруари 2026 г.](https://www.honeywell.com/us/en/press/2026/02/honeywell-enters-into-amended-agreement-to-acquire-johnson-matthey-s-catalyst-technologies-business)
 
-Търсите техници по катализатори за смяна в метанолова, водородна или рафинерийна инсталация? Вижте [услугите ни за реакторни екипи](/bg/services/reactor-crews).
+Търсите техници по катализатори за смяна в метанолова, водородна или рафинерийна инсталация? Вижте [услугите ни за реакторни екипи](/bg/services/reactor-crews). Етапите, ролите в екипа и границите на работата ни са на страницата за [екипи за подмяна на катализатор](/bg/services/reactor-crews/catalyst-changeout).

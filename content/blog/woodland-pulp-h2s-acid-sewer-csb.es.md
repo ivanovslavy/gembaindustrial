@@ -61,4 +61,4 @@ Los detectores personales son para todos dentro del límite de la unidad. Los do
 
 Lectura relacionada: [H2S generado durante el desmantelamiento en Catalyst Refiners](/es/blog/catalyst-refiners-h2s-decommissioning-csb) y [el foso de argón de Bacchus](/es/blog/argon-pit-asphyxiation-bacchus-csb).
 
-¿Necesitas técnicos de entrada inerte con disciplina propia de LSS y cobertura de rescate? Consulta nuestros [servicios de equipos para reactores](/es/services/reactor-crews).
+¿Necesitas técnicos de entrada inerte con disciplina propia de LSS y cobertura de rescate? Consulta nuestros [servicios de equipos para reactores](/es/services/reactor-crews). Cómo formamos y dirigimos la cuadrilla en una entrada bajo nitrógeno: [técnicos de entrada inerte (BA/N2)](/es/services/reactor-crews/inert-entry).

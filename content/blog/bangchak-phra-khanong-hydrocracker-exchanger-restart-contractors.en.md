@@ -56,4 +56,4 @@ An inspection record is a snapshot, not a promise, and a contractor cannot check
 
 **Source:** [Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion (Thai Examiner)](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/)
 
-Planning a changeout with a restart close behind it? See our [reactor crew services](/en/services/reactor-crews) or [check crew availability](/en/availability).
+Planning a changeout with a restart close behind it? See our [reactor crew services](/en/services/reactor-crews) or [check crew availability](/en/availability). Before mobilisation: [turnaround crew supply in Europe, A1 and posting](/en/guides/posting-crews-a1).

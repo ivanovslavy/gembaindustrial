@@ -54,4 +54,4 @@ SCC и неговият нидерландско-белгийски първоо
 
 **Източник:** [HSE: Офшорна фирма глобена след смъртта на работник на Valaris 121](https://press.hse.gov.uk/2026/05/18/offshore-firm-fined-following-death-of-worker-on-valaris-121-whose-body-was-never-recovered/)
 
-За други неща, които се губят между смените, прочетете статиите ни за [забравените предмети при затварянето на съда](/bg/blog/forgotten-work-lights-dow-plaquemine-fme) и за [правото на спиране в Phillips 66 Wilmington](/bg/blog/phillips-66-wilmington-stop-work-pipe-cut-csb). Ядрото на нашия екип е сертифицирано по SCC/VCA от TÜV Rheinland; научете повече [за GEMBA Industrial](/bg/about).
+За други неща, които се губят между смените, прочетете статиите ни за [забравените предмети при затварянето на съда](/bg/blog/forgotten-work-lights-dow-plaquemine-fme) и за [правото на спиране в Phillips 66 Wilmington](/bg/blog/phillips-66-wilmington-stop-work-pipe-cut-csb). Ядрото на нашия екип е сертифицирано по SCC/VCA от TÜV Rheinland; научете повече [за GEMBA Industrial](/bg/about). Преди мобилизация: [екипи за ремонти в Европа, A1 и командироване](/bg/guides/posting-crews-a1).

@@ -56,4 +56,4 @@ Más sobre cambios de proveedor: [Axens compra Eurecat: la visión de la cuadril
 
 **Fuente:** [Nota de prensa de Honeywell, 23 de febrero de 2026](https://www.honeywell.com/us/en/press/2026/02/honeywell-enters-into-amended-agreement-to-acquire-johnson-matthey-s-catalyst-technologies-business)
 
-¿Necesita técnicos de manipulación de catalizadores para un cambio en metanol, hidrógeno o refinería? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews).
+¿Necesita técnicos de manipulación de catalizadores para un cambio en metanol, hidrógeno o refinería? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews). Las fases, las funciones de la cuadrilla y los límites de nuestro trabajo están en la página de [cuadrillas para cambio de catalizador](/es/services/reactor-crews/catalyst-changeout).

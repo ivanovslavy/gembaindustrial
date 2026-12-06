@@ -56,4 +56,4 @@
 
 **Източник:** [Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion (Thai Examiner)](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/)
 
-Планирате подмяна на катализатор, след която скоро идва пуск? Вижте нашите [реакторни екипи](/bg/services/reactor-crews) или [проверете свободните дати](/bg/availability).
+Планирате подмяна на катализатор, след която скоро идва пуск? Вижте нашите [реакторни екипи](/bg/services/reactor-crews) или [проверете свободните дати](/bg/availability). Преди мобилизация: [екипи за ремонти в Европа, A1 и командироване](/bg/guides/posting-crews-a1).

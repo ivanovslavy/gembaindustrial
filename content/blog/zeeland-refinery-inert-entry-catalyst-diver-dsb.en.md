@@ -61,4 +61,4 @@ For the nitrogen hazard outside the vessel, see [the Foundation Food Group case]
 
 **Source:** [Dutch Safety Board, Fatal accident in a reactor (2025)](https://onderzoeksraad.nl/wp-content/uploads/2025/06/Fatal-accident-in-a-reactor.pdf)
 
-Planning catalyst unloading with or without inert entry? See our [reactor crew services](/en/services/reactor-crews).
+Planning catalyst unloading with or without inert entry? See our [reactor crew services](/en/services/reactor-crews). How we staff and run an entry under nitrogen: [inert entry (BA/N2) technicians](/en/services/reactor-crews/inert-entry).

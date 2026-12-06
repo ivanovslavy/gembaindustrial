@@ -2,12 +2,12 @@
   "home": {
     "pathSuffix": "",
     "title": {
-      "en": "GEMBA Industrial Services — Reactor & Catalyst Changeout Specialists",
+      "en": "GEMBA Industrial — Catalyst Changeout Crews & Reactor Oversight",
       "bg": "ГЕМБА Индустриални услуги — Специалисти по реактори и катализатори",
       "es": "GEMBA Industrial — Especialistas en reactores y cambio de catalizadores"
     },
     "description": {
-      "en": "Specialist reactor technician and catalyst changeout crews across Europe. 10+ years at Shell, ExxonMobil, BP, Neste, ORLEN. SCC/VCA certified. Varna, Bulgaria.",
+      "en": "Certified BA/inert entry reactor technicians for catalyst changeout across Europe, and independent owner's representatives for reactor turnarounds. SCC/VCA. Check crew availability.",
       "bg": "Специализирани реакторни техници и екипи за подмяна на катализатори в цяла Европа. 10+ години опит в Shell, ExxonMobil, BP, Neste, ORLEN.",
       "es": "Técnicos de reactor y equipos de cambio de catalizadores en toda Europa. Más de 10 años en Shell, ExxonMobil, BP, Neste, ORLEN."
     }
@@ -49,6 +49,58 @@
       "en": "Independent owner's site representation for reactors, catalyst vessels, columns and reformers. Two representatives day and night, from shutdown to start-up, reporting daily in writing on every contractor.",
       "bg": "Независимо представителство на собственика за реактори, катализаторни съдове, колони и реформери. Двама представители ден и нощ, от спирането до пускането, с ежедневен писмен доклад за всеки изпълнител.",
       "es": "Representación independiente del propietario para reactores, recipientes de catalizador, columnas y reformadores. Dos representantes de día y de noche, de la parada al arranque, con informe diario por escrito."
+    }
+  },
+  "services/reactor-crews/catalyst-changeout": {
+    "pathSuffix": "/services/reactor-crews/catalyst-changeout",
+    "title": {
+      "en": "Catalyst Changeout Crew — Unloading, Screening, Loading | GEMBA Industrial",
+      "bg": "Екип за подмяна на катализатор — разтоварване, пресяване, зареждане | ГЕМБА Индустриални",
+      "es": "Cuadrilla para cambio de catalizador — descarga, cribado y carga | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Catalyst changeout crew for contractors in Europe: BA-certified technicians for unloading, screening, sock loading and dense loading. Core crew of 4, up to 12.",
+      "bg": "Екип за подмяна на катализатор за изпълнители в Европа: BA техници за разтоварване, пресяване, ръкавно и плътно зареждане. Ядро от 4 души, до 12.",
+      "es": "Cuadrilla para cambio de catalizador en Europa: técnicos BA para descarga, cribado, carga por manga y carga densa. Equipo base de 4, hasta 12."
+    }
+  },
+  "services/reactor-crews/inert-entry": {
+    "pathSuffix": "/services/reactor-crews/inert-entry",
+    "title": {
+      "en": "Inert Entry Technicians (BA/N2) — Nitrogen Entry Crew | GEMBA Industrial",
+      "bg": "Техници за инертно влизане (BA/N2) — екип под азот | ГЕМБА Индустриални",
+      "es": "Técnicos de entrada inerte (BA/N2) — cuadrilla bajo nitrógeno | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Inert entry technicians and nitrogen entry crews for catalyst unloading across Europe: BA/N2-certified, trained in rescue drills, with fixed roles on the reactor.",
+      "bg": "Техници за инертно влизане и екипи под азот за изпразване на катализатор в Европа: сертифицирани BA/N2, обучени в спасяване, с ясни роли при реактора.",
+      "es": "Técnicos de entrada inerte y cuadrillas bajo nitrógeno para descarga de catalizador en Europa: certificados BA/N2, formados en rescate, con funciones fijas."
+    }
+  },
+  "guides/licensor-inspection-vs-owner-oversight": {
+    "pathSuffix": "/guides/licensor-inspection-vs-owner-oversight",
+    "title": {
+      "en": "Licensor Inspection vs Owner's Representative in a Turnaround | GEMBA Industrial",
+      "bg": "Инспекция на лицензора срещу представител на собственика при ремонт | ГЕМБА Индустриални",
+      "es": "Inspección del licenciante frente al representante del propietario | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Who checks what in a reactor turnaround: the licensor's catalyst inspector checks the loading; an owner's representative watches every contractor from shutdown to start-up.",
+      "bg": "Кой какво проверява при ремонт на реактор: инспекторът на лицензора гледа зареждането, а представителят на собственика наблюдава всеки изпълнител от спирането до пуска.",
+      "es": "Quién comprueba qué en una parada de reactores: el inspector del licenciante revisa la carga; el representante del propietario observa a cada contratista."
+    }
+  },
+  "guides/posting-crews-a1": {
+    "pathSuffix": "/guides/posting-crews-a1",
+    "title": {
+      "en": "Turnaround Crew Supply in Europe: A1 and Posting | GEMBA Industrial",
+      "bg": "Екипи за ремонти в Европа: A1 и командироване | ГЕМБА Индустриални",
+      "es": "Cuadrillas para paradas en Europa: A1 y desplazamiento | GEMBA Industrial"
+    },
+    "description": {
+      "en": "Turnaround crew supply across Europe: what a contractor gets from us before mobilisation (A1, posting declaration, insurance, certificates) and what to agree first.",
+      "bg": "Екипи за ремонти в Европа: какво получава изпълнителят от нас преди мобилизация (A1, уведомление за командироване, застраховка, сертификати) и какво да се уговори.",
+      "es": "Cuadrillas para paradas en Europa: qué recibe el contratista antes de la movilización (A1, declaración de desplazamiento, seguro, certificados) y qué acordar."
     }
   },
   "track-record": {

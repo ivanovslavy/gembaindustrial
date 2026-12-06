@@ -57,4 +57,4 @@ For more on supplier consolidation, see [the Honeywell and Johnson Matthey deal]
 
 **Source:** [Axens: Axens completes acquisition of Eurecat to enhance global catalyst service](https://www.axens.net/resources-events/news/axens-completes-acquisition-eurecat-enhance-global-catalyst-service)
 
-Planning a 2027 changeout? See our [reactor crew services](/en/services/reactor-crews) or [owner's reactor oversight](/en/services/reactor-oversight).
+Planning a 2027 changeout? See our [reactor crew services](/en/services/reactor-crews) or [owner's reactor oversight](/en/services/reactor-oversight). The stages, crew roles and limits of our work are on the [catalyst changeout crews](/en/services/reactor-crews/catalyst-changeout) page.

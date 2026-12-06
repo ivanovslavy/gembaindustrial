@@ -53,4 +53,4 @@
 
 **Източник:** [OSHA, съобщение от 26 юни 2026 г.: предложени санкции след реакцията при разлива в Channelview](https://www.osha.gov/news/newsreleases/osha-national-news-release/20260626)
 
-За дихателната защита при работа с катализатор вижте и статията ни за [грешния филтър в Catalyst Refiners](/bg/blog/catalyst-refiners-h2s-update-p100-filter-csb), както и прочита ни на [сделката Axens и Eurecat за екипите за подмяна](/bg/blog/axens-eurecat-catalyst-changeout-crews). Търсите BA екип с изрядни документи за следващата подмяна? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews).
+За дихателната защита при работа с катализатор вижте и статията ни за [грешния филтър в Catalyst Refiners](/bg/blog/catalyst-refiners-h2s-update-p100-filter-csb), както и прочита ни на [сделката Axens и Eurecat за екипите за подмяна](/bg/blog/axens-eurecat-catalyst-changeout-crews). Търсите BA екип с изрядни документи за следващата подмяна? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews). Етапите, ролите в екипа и границите на работата ни са на страницата за [екипи за подмяна на катализатор](/bg/services/reactor-crews/catalyst-changeout).

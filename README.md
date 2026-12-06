@@ -145,6 +145,23 @@ Owner's decision: targeted posts with the author's own thinking, not extracts fr
   JSON-LD with publisher GEMBA Industrial, ≥ 2 loaded images with alt text, share card, sitemap entry.
   `BASE=` points it at another host.
 
+## Service sub-pages and guides (2026-12-06)
+Four pages by the target keywords of the google-search-indexing project, EN/BG/ES:
+- `/<lang>/services/reactor-crews/catalyst-changeout` (catalyst changeout crew: unloading, screening, sock/dense loading)
+- `/<lang>/services/reactor-crews/inert-entry` (inert entry technicians, nitrogen entry crew)
+- `/<lang>/guides/licensor-inspection-vs-owner-oversight` (owner's representative turnaround)
+- `/<lang>/guides/posting-crews-a1` (turnaround crew supply Europe: A1, posting, mobilisation)
+
+One component, `src/pages/ServiceDetail.jsx` (`k` = changeout | inert | licensor | posting); the copy
+is in `src/i18n/<lang>.json` under `detail.<k>` (what / who it is for / how we work / out of scope /
+FAQ / related posts / CTA to availability and contact). Title/description in `src/seo/pages.json`.
+`prerender.cjs` (`DETAIL_PAGES`) adds BreadcrumbList (Home › Services › parent › page), Service with
+provider GEMBA Industrial Services, FAQPage, and Article on the guides. Linked from /services,
+/services/reactor-crews, /services/reactor-oversight and from 11 related blog posts (last line).
+Facts come only from the company's anonymised field notes; catalyst washing/regeneration is
+explicitly out of scope. `npm run test:e2e` now also runs `scripts/e2e-pages.mjs`
+(`npm run test:e2e:pages` alone). The `/en` title/description now lead with "GEMBA Industrial".
+
 ## License
 
 Released under the [MIT License](./LICENSE).

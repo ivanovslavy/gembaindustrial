@@ -57,4 +57,4 @@ The [PEMEX Deer Park case](/en/blog/pemex-deer-park-flange-misidentification) sh
 
 **Source:** [CSB Incident Reports, Volume 4 (18 February 2026), case: PBF Energy, Martinez](https://www.csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf)
 
-Need an independent owner's presence on your reactors during the outage? See our [reactor oversight service](/en/services/reactor-oversight).
+Need an independent owner's presence on your reactors during the outage? See our [reactor oversight service](/en/services/reactor-oversight). How this differs from the licensor's catalyst inspection: [licensor inspection vs owner's site representative](/en/guides/licensor-inspection-vs-owner-oversight).

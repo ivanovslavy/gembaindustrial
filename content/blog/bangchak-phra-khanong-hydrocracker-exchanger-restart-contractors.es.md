@@ -56,4 +56,4 @@ Un registro de inspección es una foto fija, no una promesa, y un contratista no
 
 **Fuente:** [Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion (Thai Examiner)](https://www.thaiexaminer.com/thai-news-foreigners/2026/11/30/bangkok-oil-refinery-closed-until-early-january-as-firm-reveals-a-failed-heat-exchanger-caused-explosion/)
 
-¿Planifica un cambio de catalizador con un arranque justo detrás? Consulte nuestros [equipos para reactores](/es/services/reactor-crews) o [la disponibilidad de equipos](/es/availability).
+¿Planifica un cambio de catalizador con un arranque justo detrás? Consulte nuestros [equipos para reactores](/es/services/reactor-crews) o [la disponibilidad de equipos](/es/availability). Antes de la movilización: [cuadrillas para paradas en Europa, A1 y desplazamiento](/es/guides/posting-crews-a1).

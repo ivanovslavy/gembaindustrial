@@ -35,7 +35,8 @@
     "oversight_eyebrow": "Para propietarios de plantas",
     "oversight_title": "Supervisión de reactores",
     "oversight_desc": "Sus propios representantes en el recipiente, desde la parada hasta el arranque. Observamos cómo trabaja cada contratista en sus reactores y le informamos a diario, por escrito.",
-    "read_more": "Leer más"
+    "read_more": "Leer más",
+    "detail_title": "En detalle"
   },
   "track_record": {
     "page_title": "Dónde hemos trabajado",
@@ -483,5 +484,497 @@
         ]
       }
     ]
+  },
+  "detail": {
+    "changeout": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Equipos de reactor"
+      },
+      "eyebrow": "Para contratistas",
+      "page_title": "Cuadrillas para cambio de catalizador",
+      "subtitle": "Una cuadrilla de cambio de catalizador para el contratista que dirige el cambio: técnicos certificados en BA para descarga, cribado, carga por manga y carga densa, en reactores de lecho fijo y tubulares de toda Europa.",
+      "intro": "La cuadrilla de cambio de catalizador es el equipo que trabaja dentro y encima del reactor mientras sale el catalizador gastado y entra el nuevo. Suministramos esa cuadrilla a empresas de manipulación de catalizadores y a contratistas de paradas: un equipo base de cuatro especialistas BA, ampliable a doce, que trabaja según su procedimiento y el sistema de permisos de la planta.",
+      "sections": [
+        {
+          "title": "Qué hace la cuadrilla, fase por fase",
+          "steps": [
+            {
+              "title": "Inducción y montaje",
+              "desc": "Inducción y permisos en planta, el equipo del contratista montado sobre la boca de hombre y el plan de rescate acordado y listo antes de la primera entrada."
+            },
+            {
+              "title": "Descarga del catalizador",
+              "desc": "El catalizador gastado sale por gravedad a través de las boquillas de descarga, por vacío desde arriba o, cuando nada más funciona, con entrada bajo nitrógeno con aire suministrado. Los reactores tubulares se vacían tubo a tubo."
+            },
+            {
+              "title": "Cribado",
+              "desc": "El material que se reutiliza pasa por la criba al ritmo que la criba admite, alimentado desde tolvas con salida regulable y no directamente desde el big bag, para que salgan los finos y nada se mezcle."
+            },
+            {
+              "title": "Internos",
+              "desc": "Platos distribuidores, mallas, rejillas soporte y telas: desmontaje, acceso para inspección y nuevo montaje."
+            },
+            {
+              "title": "Carga por manga o carga densa",
+              "desc": "Bolas cerámicas y después catalizador, según el diagrama de carga del licenciante. El perfil del lecho se mide y se registra mientras sube el nivel."
+            },
+            {
+              "title": "Listo para el cierre",
+              "desc": "Niveles finales comprobados y registrados, internos en su sitio, el recipiente libre de herramientas y materiales, listo para que la planta lo cierre."
+            }
+          ]
+        },
+        {
+          "title": "Para quién es",
+          "paras": [
+            "Para empresas de manipulación de catalizadores y contratistas de paradas que necesitan más manos certificadas para un cambio, o una cuadrilla BA completa para uno o varios reactores. Trabajamos para usted y bajo su supervisión, en refinerías, petroquímica y plantas de metanol e hidrógeno.",
+            "Si usted es el propietario de la planta y quiere a alguien que observe a los contratistas en lugar de hacer el trabajo, eso es otro servicio: Supervisión de reactores. Nunca hacemos ambas cosas en la misma planta."
+          ]
+        },
+        {
+          "title": "Cómo trabajamos",
+          "list": [
+            "Carga desde altura: la manga se mueve sin parar por todo el diámetro, de la pared hacia el centro, para que el material nunca caiga en un solo punto. El catalizador que cae más de 15 metros sobre un mismo punto puede romper la malla soporte.",
+            "El perfil se mide con cinta cada cinco big bags y se anota. Un lecho que termina un metro por debajo de la altura de diseño es un defecto medible que aparece en el arranque, no una opinión.",
+            "Lo aprendimos en una planta europea de metanol en 2026: en dos reactores tubulares idénticos, las mallas soporte las montó nuestra cuadrilla. El que cargó otro equipo en turno de noche se rompió hacia el big bag número dieciséis; el que cargamos nosotros, con la misma malla y desde la misma altura, quedó sin daños.",
+            "Los reactores tubulares no son lechos fijos. Necesitan lanzas de vacío para los tubos, tapones para marcar los tubos terminados y el número de tubos en el plan. Preguntamos por las tres cosas antes de la movilización.",
+            "El vacío rompe el catalizador. Una tolva blanda, tubos de caída lenta y cribado directamente en el equipo de vacío reducen pérdidas, pero exigen más personal, así que deben estar en el plan y no en el último turno.",
+            "Si vemos que el método se desvía en el recipiente, el nuestro o el de otros, lo comunicamos por escrito al contratista que nos contrató en el mismo turno, para que conste, antes de que la planta lo descubra en el arranque."
+          ]
+        },
+        {
+          "title": "Qué preguntamos antes de ofertar",
+          "list": [
+            "Un plano de cada lecho. Los lechos de un recipiente multilecho no son iguales; como referencia, unos 200 m³ de material son 220–250 big bags y otros tantos palés.",
+            "Cómo se llega a la periferia y cómo se limpia cuando un recipiente de gran diámetro tiene una sola boca central.",
+            "Mallas y paneles de repuesto en planta, un equipo de vacío de reserva y en cuánto tiempo llega, mangueras de repuesto (6\", 4\", 2\", 1\") y adaptadores.",
+            "Sobre la boca de hombre: un trípode o A-frame con dos anticaídas y un cabrestante certificado para personas, con juego de reserva, y cables de seguridad en las uniones de manguera.",
+            "El ritmo de cribado previsto. Si el material cribado vuelve a entrar por cortes, el cribado está en el camino crítico y un ritmo optimista mueve todo el calendario.",
+            "Quién paga la espera si la planta detiene el trabajo a mitad. El propio régimen de permisos de la planta no es fuerza mayor."
+          ]
+        }
+      ],
+      "scope_out_title": "Qué queda fuera del alcance",
+      "scope_out": [
+        "Lavado, regeneración, rejuvenecimiento o reprocesado de catalizador. Cambiamos el catalizador; no lo tratamos.",
+        "Recuperación de metales, transporte y eliminación del catalizador gastado.",
+        "Suministro del catalizador o del diagrama de carga: vienen del licenciante o del proveedor.",
+        "Equipos de vacío, cribas, máquinas de carga densa y el sistema de soporte vital: son del contratista o de la planta. Los comprobamos antes de la primera entrada.",
+        "Supervisión para el propietario en una planta donde suministramos la cuadrilla.",
+        "Intercambiadores de calor, tuberías lejos del recipiente, tanques y equipos rotativos."
+      ],
+      "faq_title": "Preguntas de los contratistas",
+      "faq": [
+        {
+          "q": "¿Cuántos técnicos pueden enviar?",
+          "a": "Un equipo base de cuatro especialistas BA, ampliable a doce. En un trabajo con BA el esquema habitual es tres encima del reactor (entrada, retén, comunicaciones) y uno en el soporte vital abajo, rotando por todas las posiciones."
+        },
+        {
+          "q": "¿Trabajan también en reactores tubulares, no solo en lechos fijos?",
+          "a": "Sí, incluidos convertidores de metanol y tubos de reformador. El trabajo tubular necesita sus propias herramientas y su propio ritmo en la descarga y en la carga, así que indíquenos el número de tubos y las herramientas previstas antes de movilizar."
+        },
+        {
+          "q": "¿Qué certificados tiene la cuadrilla?",
+          "a": "SCC/VCA (TÜV Rheinland), entrada inerte BA/N2, espacios confinados, rigging, grúa y carretilla, reconocimientos médicos en vigor y reciclaje anual de BA."
+        },
+        {
+          "q": "¿Con cuánta antelación hay que reservar una cuadrilla de cambio de catalizador?",
+          "a": "Con la mayor posible. Las buenas ventanas de parada se llenan con meses de antelación. El calendario de disponibilidad muestra qué periodos ya están comprometidos."
+        }
+      ],
+      "related_title": "Relacionado",
+      "related": [
+        {
+          "to": "services/reactor-crews/inert-entry",
+          "label": "Técnicos de entrada inerte (BA/N2)"
+        },
+        {
+          "to": "guides/posting-crews-a1",
+          "label": "Cuadrillas para paradas en Europa: A1, desplazamiento y movilización"
+        },
+        {
+          "to": "services/reactor-crews",
+          "label": "Todos los servicios de equipos de reactor"
+        },
+        {
+          "to": "blog/axens-eurecat-catalyst-changeout-crews",
+          "label": "Axens y Eurecat: qué significa para las cuadrillas de cambio"
+        },
+        {
+          "to": "blog/topsoe-tk-939-d-sel-hydrocracker-crews",
+          "label": "Cambio de catalizador en hidrocraqueo tras un cambio de grado"
+        },
+        {
+          "to": "blog/channelview-acid-spill-cleanup-osha",
+          "label": "Personal para cambio de catalizador: las lecciones de Channelview"
+        }
+      ],
+      "cta_text": "¿Prepara un cambio? Envíenos el recipiente, las fechas y el método de carga, y consulte qué periodos tiene libres nuestra cuadrilla."
+    },
+    "inert": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Equipos de reactor"
+      },
+      "eyebrow": "Para contratistas",
+      "page_title": "Técnicos de entrada inerte (BA/N2)",
+      "subtitle": "Técnicos de entrada inerte y cuadrillas de entrada bajo nitrógeno para la parte del cambio de catalizador que no se puede hacer desde fuera: certificados en BA/N2, formados en simulacros de rescate, con funciones fijas sobre el recipiente.",
+      "intro": "Entrada inerte significa trabajar dentro de un recipiente que se mantiene bajo nitrógeno, normalmente porque el catalizador se calentaría o se inflamaría en contacto con el aire. Dentro no hay nada que respirar: quien entra respira aire suministrado a través de una máscara completa o un casco, y su seguridad depende de ese aire, de la línea de comunicación y de las personas en la boca de hombre. Suministramos cuadrillas para ese trabajo a empresas de manipulación de catalizadores.",
+      "sections": [
+        {
+          "title": "Cuándo se usa la entrada inerte y cuándo no debería usarse",
+          "paras": [
+            "La entrada inerte es la última opción, no la norma. Antes de planificarla hay que demostrar que el lecho no se puede vaciar sin entrar: primero van la descarga por gravedad, el vacío desde arriba y los demás métodos sin entrada.",
+            "Cuando la entrada es inevitable, las preguntas son prácticas: desde qué lecho se puede sacar de verdad a una persona inconsciente, quién controla el tiempo dentro y si las boquillas de descarga están bloqueadas mientras hay alguien en el recipiente."
+          ]
+        },
+        {
+          "title": "La cuadrilla: funciones en el reactor",
+          "steps": [
+            {
+              "title": "Entrante",
+              "desc": "Trabaja dentro con aire suministrado, con un límite de tiempo fijado y controlado desde fuera."
+            },
+            {
+              "title": "Retén",
+              "desc": "En la boca de hombre, listo para actuar, con el equipo de rescate montado y comprobado."
+            },
+            {
+              "title": "Comunicaciones",
+              "desc": "Mantiene la línea cableada con quien está dentro y con el personal exterior."
+            },
+            {
+              "title": "Soporte vital",
+              "desc": "Abajo, vigila el aire primario y secundario y el tiempo dentro."
+            }
+          ],
+          "note": "Tres encima del reactor y uno en el soporte vital. Tras una pausa, quien entró baja a descansar y arriba vuelven a quedar tres; todos rotan por todas las posiciones después de una instrucción sobre el equipo del cliente. Equipo base de cuatro, ampliable a doce."
+        },
+        {
+          "title": "Dos líneas rojas antes de entrar",
+          "list": [
+            "Soporte vital: aire primario y secundario, independientes entre sí, desde una batería de botellas, con constancia de quién certificó el sistema y un certificado de calidad del aire según EN 12021. Un compresor solo no es una solución, y botellas sueltas sin sistema de soporte vital no son aceptables. En un reactor multilecho el camino de salida es largo y el autorrescate con un equipo autónomo no es realista.",
+            "Comunicación: línea cableada con micrófono y auriculares para cada persona que entra, con máscaras adaptadas a ella. Las radios son para el personal exterior; hablar por radio con un equipo de vacío en marcha no es aceptable."
+          ],
+          "note": "Sin estas dos cosas no entramos. En un pliego de licitación que leímos, la palabra «rescate» no aparecía ni una vez."
+        },
+        {
+          "title": "Rescate: «¿cómo me van a sacar de aquí?»",
+          "paras": [
+            "Hacemos esa pregunta antes de cada entrada, con el recipiente real delante. En una refinería europea en 2026 no había trípode ni A-frame sobre la boca de hombre, ni anticaídas, ni escalera para quien estaba dentro, y el embudo de carga apoyaba en la brida de modo que no cabía ninguna viga. Nuestra cuadrilla montó un andamio dos metros por encima de la brida para una plataforma, escaleras y una viga para el anticaídas; la planta ordenó desmontarlo.",
+            "Nuestra cuadrilla está formada en simulacros de rescate según la norma DGUV 113-004, y con esa configuración no se podían realizar. Cuando la respuesta honesta es «no podemos sacarte», se aplica el derecho a parar el trabajo. En nuestros contratos ese derecho es explícito y está pagado."
+          ]
+        },
+        {
+          "title": "Certificados y formación",
+          "list": [
+            "Entrada inerte BA/N2, espacios confinados, SCC/VCA (TÜV Rheinland), rigging, grúa y carretilla, reconocimientos médicos en vigor.",
+            "Reciclaje anual de BA para técnicos de entrada en reactores según DGUV 112-190 y 113-004: equipos y máscaras, soporte vital en teoría y práctica, procedimiento de entrada inerte, trajes de protección química, arnés, simulacros de rescate, filtros de evacuación, deficiencia de oxígeno.",
+            "Prueba de ajuste: una prueba con una mascarilla desechable no cubre la máscara completa, el BA ni el soporte vital. Según el contrato, la prueba de ajuste con el modelo de máscara de la planta corresponde al contratista que contrata la cuadrilla; nosotros comprobamos que cubre la máscara que realmente se usa."
+          ]
+        }
+      ],
+      "scope_out_title": "Qué no hacemos",
+      "scope_out": [
+        "Entrar sin un plan de rescate que realmente se pueda ejecutar en ese recipiente.",
+        "Trabajar dentro solo con comunicación por radio.",
+        "Suministrar o certificar el sistema de soporte vital: es del contratista o de la planta, y lo comprobamos antes de entrar.",
+        "Elegir la entrada inerte como método: deciden la planta y el contratista; nosotros solo podemos rechazar condiciones inseguras.",
+        "Lavado, regeneración o reprocesado de catalizador.",
+        "Supervisión para el propietario en una planta donde suministramos la cuadrilla."
+      ],
+      "faq_title": "Preguntas sobre la entrada inerte",
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre una cuadrilla BA y una cuadrilla de entrada inerte?",
+          "a": "Una cuadrilla BA trabaja con equipos de respiración en cualquier atmósfera no respirable. Una cuadrilla de entrada inerte trabaja en un recipiente que se mantiene a propósito bajo nitrógeno, con aire suministrado, un sistema de soporte vital y un plan de rescate para ese recipiente. Todo técnico de entrada inerte está formado en BA; no toda cuadrilla BA está formada para entrada inerte."
+        },
+        {
+          "q": "¿Quién aporta el aire respirable y el sistema de soporte vital?",
+          "a": "El contratista o la planta. Antes de entrar comprobamos que el aire primario y el secundario son independientes, que el sistema está certificado y que la calidad del aire está documentada según EN 12021."
+        },
+        {
+          "q": "¿Puede su cuadrilla parar el trabajo?",
+          "a": "Sí. Si el rescate no se puede ejecutar o el soporte vital o la comunicación no son los acordados, la cuadrilla para. El derecho a parar el trabajo está escrito en nuestros contratos y está pagado."
+        },
+        {
+          "q": "¿Cuántos técnicos de entrada inerte suministran?",
+          "a": "Un equipo base de cuatro, que cubre entrante, retén, comunicaciones y soporte vital, ampliable a doce para varios reactores o turnos de 24 horas."
+        }
+      ],
+      "related_title": "Relacionado",
+      "related": [
+        {
+          "to": "services/reactor-crews/catalyst-changeout",
+          "label": "Cuadrillas para cambio de catalizador: descarga, cribado, carga por manga y densa"
+        },
+        {
+          "to": "services/reactor-crews",
+          "label": "Todos los servicios de equipos de reactor"
+        },
+        {
+          "to": "blog/zeeland-refinery-inert-entry-catalyst-diver-dsb",
+          "label": "Descarga de catalizador con entrada inerte: lecciones de Zeeland"
+        },
+        {
+          "to": "blog/woodland-pulp-h2s-acid-sewer-csb",
+          "label": "Técnicos de entrada inerte: saber quién está dentro en cada minuto"
+        },
+        {
+          "to": "blog/catalyst-refiners-h2s-update-p100-filter-csb",
+          "label": "Cuadrilla BA de entrada en reactor: por qué un filtro P100 no protege"
+        }
+      ],
+      "cta_text": "¿Necesita una cuadrilla de entrada bajo nitrógeno? Indíquenos el recipiente, el número de lechos y el plan de rescate, y consulte nuestras fechas libres."
+    },
+    "licensor": {
+      "parent": {
+        "to": "services/reactor-oversight",
+        "label": "Supervisión de reactores"
+      },
+      "eyebrow": "Guía · Para propietarios de plantas",
+      "page_title": "Inspección del licenciante frente al representante del propietario",
+      "subtitle": "Dos personas en el mismo reactor durante una parada, con trabajos, horarios y empleadores distintos. Quién comprueba qué, cuándo está cada uno en planta y dónde termina la responsabilidad de cada uno.",
+      "intro": "Los propietarios de plantas suelen dar por hecho que el inspector de catalizador del licenciante protege sus intereses durante el cambio. Lo hace, en la parte para la que está allí: el catalizador que entra en el reactor y cómo se distribuye. Pero la mayor parte del tiempo perdido en una parada de reactores se pierde en otro sitio: en cómo trabajan los contratistas desde el día en que se para la unidad. Ese hueco es el que cubre el representante del propietario en planta.",
+      "sections": [
+        {
+          "title": "Uno al lado del otro",
+          "table": {
+            "head": [
+              "",
+              "Inspector del licenciante",
+              "Representante del propietario"
+            ],
+            "rows": [
+              [
+                "Trabaja para",
+                "El licenciante o el proveedor del catalizador",
+                "El propietario de la planta, y solo para él"
+              ],
+              [
+                "En planta",
+                "Cuando el reactor está vacío y empieza la carga, hasta que termina",
+                "De la parada al arranque, en turnos de día y de noche, incluida la descarga"
+              ],
+              [
+                "Observa",
+                "Cantidad, método y distribución del catalizador y del material soporte frente al diagrama de carga",
+                "Cómo trabaja cada contratista en el recipiente: personal, equipos, método, ritmo, disciplina y seguridad"
+              ],
+              [
+                "Informa a",
+                "El licenciante, con un informe de carga para la planta",
+                "El jefe de parada del propietario, por escrito, cada día"
+              ],
+              [
+                "Tiempo perdido",
+                "Fuera de su cometido",
+                "El núcleo del trabajo: tiempo perdido con su causa y a cuenta de quién"
+              ],
+              [
+                "Acepta trabajos",
+                "Confirma la carga frente a los requisitos del licenciante",
+                "Nada: observa, aconseja e informa; nunca acepta trabajos en lugar de la planta"
+              ]
+            ]
+          },
+          "note": "El licenciante le dice si el catalizador se cargó correctamente. El representante del propietario le dice si los contratistas trabajaron como debían, desde el primer día, incluida la descarga. Los dos papeles no se solapan."
+        },
+        {
+          "title": "Dónde se va el tiempo antes de que llegue el inspector",
+          "paras": [
+            "Cuando el inspector del licenciante se asoma a un reactor vacío, la descarga ya ha terminado y buena parte del calendario ya se ha ganado o perdido. Estos son los nueve sitios donde suele irse:"
+          ],
+          "list": [
+            "Cuadrillas más pequeñas de lo declarado.",
+            "Equipos por debajo del tamaño del lecho: vacío, filtración, cribado.",
+            "Turnos que empiezan tarde y terminan pronto.",
+            "«Esperando a la planta» cuando la planta está lista.",
+            "Una secuencia de trabajo que genera esperas.",
+            "Permisos y aislamientos no preparados la tarde anterior.",
+            "Pasos omitidos en el cribado y la carga.",
+            "Pequeños cambios convertidos en órdenes de variación.",
+            "Atajos en la entrada inerte y el soporte vital."
+          ]
+        },
+        {
+          "title": "Qué recibe el propietario cada día",
+          "list": [
+            "Personal declarado frente al real, por contratista y turno.",
+            "Trabajo hecho, camino crítico y tiempo perdido, con la causa y a cuenta de quién.",
+            "Observaciones de seguridad, estado de los equipos y método en el recipiente.",
+            "Una recomendación para el siguiente turno, escalados y fotos donde la planta lo permite."
+          ]
+        },
+        {
+          "title": "Dónde termina cada responsabilidad",
+          "paras": [
+            "El representante del propietario observa, aconseja e informa. No da instrucciones al personal de los contratistas, no asume la responsabilidad de ningún contratista sobre su propio trabajo, métodos o seguridad, no sustituye la inspección de carga del licenciante y no acepta trabajos en lugar de la planta.",
+            "Ese límite es lo que hace útil el informe: un documento que ayuda al contratista a resolver su propio problema se acepta; uno que solo busca culpables se rechaza."
+          ]
+        },
+        {
+          "title": "Quién recurre a un representante del propietario",
+          "paras": [
+            "Propietarios de plantas que hacen una parada de reactores con varios contratistas en los mismos recipientes, y sobre todo los que no tienen personal propio para los turnos de noche. GEMBA aporta dos representantes, uno por turno, para reactores, recipientes de catalizador, columnas y reformadores, de la parada al arranque."
+          ]
+        }
+      ],
+      "scope_out_title": "Qué no cubren nuestros representantes",
+      "scope_out": [
+        "Sustituir la inspección de carga de catalizador del licenciante.",
+        "Intercambiadores de calor, extracción de haces, tuberías lejos de los recipientes, tanques y equipos rotativos.",
+        "Obra civil, electricidad e instrumentación.",
+        "Cualquier planta donde suministramos una cuadrilla al contratista supervisado."
+      ],
+      "faq_title": "Preguntas de los propietarios",
+      "faq": [
+        {
+          "q": "¿Seguimos necesitando al inspector del licenciante si tenemos un representante del propietario?",
+          "a": "Sí. El inspector confirma la carga frente a los requisitos del licenciante. El representante del propietario observa a los contratistas de la parada al arranque. Uno no sustituye al otro."
+        },
+        {
+          "q": "¿El representante del propietario es lo mismo que un jefe de parada?",
+          "a": "No. Informa a su jefe de parada y le da cada día una imagen escrita de lo que ha pasado en los reactores en los dos turnos."
+        },
+        {
+          "q": "¿Cuándo debe llegar el representante del propietario?",
+          "a": "Antes de la parada, para ver la descarga. La mayor parte del tiempo perdido en un reactor se pierde antes de que el reactor esté vacío."
+        },
+        {
+          "q": "¿Cuántos representantes aporta GEMBA?",
+          "a": "Dos, uno de día y otro de noche, durante todo el trabajo en los reactores."
+        }
+      ],
+      "related_title": "Relacionado",
+      "related": [
+        {
+          "to": "services/reactor-oversight",
+          "label": "Supervisión de reactores: representación del propietario"
+        },
+        {
+          "to": "blog/martinez-refining-wrong-flange-turnaround-blind-csb",
+          "label": "Representante del propietario en una refinería: la primera apertura"
+        },
+        {
+          "to": "blog/nippon-dynawave-tank-implosion-csb",
+          "label": "Representante del propietario en una parada: dónde se reúnen las cuadrillas"
+        },
+        {
+          "to": "blog/givaudan-caramel-runaway-reactor-csb",
+          "label": "Supervisión independiente de reactores: lo que Givaudan enseña a los propietarios"
+        }
+      ],
+      "cta_text": "¿Prepara una parada de reactores? Pregúntenos por la representación del propietario y consulte cuándo están libres nuestros representantes."
+    },
+    "posting": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Equipos de reactor"
+      },
+      "eyebrow": "Guía · Para contratistas",
+      "page_title": "Cuadrillas para paradas en Europa: A1, desplazamiento y movilización",
+      "subtitle": "Somos un empleador búlgaro que desplaza cuadrillas BA de reactor a paradas en la UE, el EEE y el Reino Unido. Qué tiene que existir antes de que viaje la cuadrilla y qué conviene acordar antes del primer turno.",
+      "intro": "El suministro de cuadrillas para paradas entre países falla más a menudo por los papeles que por la habilidad. Una cuadrilla lista el día previsto pero sin certificado A1, o con una declaración de desplazamiento que nunca se presentó, no puede empezar. Esta página explica qué recibe el contratista de nosotros antes de la movilización y qué cuestiones conviene cerrar en el contrato.",
+      "sections": [
+        {
+          "title": "Qué recibe antes de la movilización",
+          "list": [
+            "Un certificado A1 por técnico, o la solicitud presentada si usted la acepta.",
+            "La declaración de desplazamiento en el país de destino.",
+            "Seguro vigente para el encargo.",
+            "Copias de los certificados: SCC/VCA (TÜV Rheinland), entrada inerte BA/N2, espacios confinados, rigging, grúa y carretilla, reconocimientos médicos en vigor.",
+            "La lista de la cuadrilla con sus funciones, para preparar inducciones y permisos."
+          ]
+        },
+        {
+          "title": "Por qué el A1 es el cuello de botella",
+          "paras": [
+            "El certificado A1 indica qué legislación de seguridad social se aplica. Para nuestras cuadrillas lo emite la Agencia Nacional de Ingresos de Bulgaria y debe existir antes de la movilización.",
+            "Para una empresa joven y técnicos recién contratados, la regla habitual de desplazamiento (artículo 12 del Reglamento 883/2004) a menudo no encaja, así que la solicitud va por el artículo 13: actividad en dos o más Estados miembros. Eso lleva tiempo.",
+            "Una sola solicitud para todo el año al amparo de un contrato marco ahorra semanas. Un país de destino exigió una presentación aparte tras la firma del contrato. Algunos contratistas aceptan un A1 solicitado pero aún no emitido. Pregúntenos pronto y díganos cuál es su caso."
+          ]
+        },
+        {
+          "title": "Reino Unido",
+          "paras": [
+            "Para una formación en el Reino Unido antes de un trabajo en la UE, el contratista emite una carta para el control fronterizo: visita de formación, sin trabajo y sin pago desde el Reino Unido. Una ETA no es un permiso de trabajo. El trabajo en el propio Reino Unido se comprueba aparte, trabajo por trabajo."
+          ]
+        },
+        {
+          "title": "Cursos previos a la inducción",
+          "paras": [
+            "Algunos países exigen un curso antes de la inducción en planta. En Noruega, por ejemplo, el curso en línea WP & SJA (alrededor de una hora) explica la lógica de los permisos: la orden de trabajo abre la tarea, el permiso de trabajo abre la puerta y un permiso deja de valer si el trabajo cambia. El certificado se registra con el nombre del empleador real, no del contratista principal, porque acredita la relación laboral."
+          ]
+        },
+        {
+          "title": "Acuerde esto antes del primer turno",
+          "list": [
+            "El día de movilización. Convoy a las 05:00, ferry, cuatro horas de carretera, descarga en la planta, hotel, e inducción y montaje al día siguiente: el día real son 16–18 horas, mientras que los contratos a menudo lo cuentan como 8.",
+            "La duración del turno. El horario normal lo fija el cliente; más de 12 horas solo con acuerdo por escrito.",
+            "Los domingos. Los días de descanso rotan para que el trabajo siga también en domingo.",
+            "Las hojas de horas. Las firma cada semana el supervisor del cliente. Un cambio de supervisor a mitad de trabajo es un riesgo de hojas sin firmar, así que acuerden quién firma.",
+            "Las esperas. Quién paga si la planta detiene el trabajo a mitad. El propio régimen de permisos de la planta no es fuerza mayor."
+          ]
+        },
+        {
+          "title": "Reserve pronto",
+          "paras": [
+            "Las buenas ventanas de parada se llenan con meses de antelación y para 2027 ya hay compromisos confirmados. Nuestro calendario de disponibilidad muestra qué periodos están ocupados, sin nombres de clientes. Cuanto antes pregunte, más papeleo de lo anterior puede avanzar en paralelo con su planificación."
+          ]
+        }
+      ],
+      "scope_out_title": "Qué no hacemos",
+      "scope_out": [
+        "Movilizar una cuadrilla sin el A1 emitido, o presentado si usted ha aceptado esa opción.",
+        "Comprometer turnos de más de 12 horas sin acuerdo por escrito.",
+        "Suministrar una cuadrilla a un contratista en una planta donde actuamos como representantes del propietario.",
+        "Aportar cuadrillas para trabajos fuera de reactores, recipientes de catalizador, columnas y reformadores."
+      ],
+      "faq_title": "Preguntas de los contratistas",
+      "faq": [
+        {
+          "q": "¿Cuánto tarda un certificado A1?",
+          "a": "Lo bastante como para que sea lo primero que pongamos en marcha. Díganos el país y las fechas en cuanto el trabajo sea probable; con un contrato marco una sola solicitud puede cubrir todo el año."
+        },
+        {
+          "q": "¿Trabajan con contratos marco?",
+          "a": "Sí. Un contrato marco con pedidos parciales nos permite solicitar el A1 una vez al año en lugar de trabajo por trabajo."
+        },
+        {
+          "q": "¿Quién firma las hojas de horas?",
+          "a": "Su supervisor en planta, cada semana. Si el supervisor cambia durante el trabajo, acuerden quién firma a partir de entonces."
+        },
+        {
+          "q": "¿En qué países trabajan?",
+          "a": "En la UE y el EEE, y en el Reino Unido tras una comprobación aparte para cada trabajo. Nuestros técnicos han trabajado en Noruega, Países Bajos, Alemania, Reino Unido, Irlanda, Francia, Finlandia, Lituania, Austria y Rumanía."
+        }
+      ],
+      "related_title": "Relacionado",
+      "related": [
+        {
+          "to": "services/reactor-crews/catalyst-changeout",
+          "label": "Cuadrillas para cambio de catalizador"
+        },
+        {
+          "to": "services/reactor-crews/inert-entry",
+          "label": "Técnicos de entrada inerte (BA/N2)"
+        },
+        {
+          "to": "availability",
+          "label": "Calendario de disponibilidad de las cuadrillas"
+        },
+        {
+          "to": "blog/valaris-121-grating-fall-hse",
+          "label": "Cuadrilla con certificación SCC/VCA: lo que no cubre, según Valaris 121"
+        },
+        {
+          "to": "blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors",
+          "label": "Cuadrilla de reactor en una parada: dónde estar en el arranque"
+        }
+      ],
+      "cta_text": "¿Tiene una parada por delante? Envíenos el país, las fechas y el tamaño de la cuadrilla y empezaremos el papeleo en paralelo."
+    }
   }
 }

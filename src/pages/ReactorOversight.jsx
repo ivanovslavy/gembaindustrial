@@ -171,6 +171,13 @@ export default function ReactorOversight() {
         </div>
       </Section>
 
+      <section className="mt-12">
+        <h2 className="text-xl font-semibold mb-3" style={{ fontFamily: 'var(--font-display)' }}>{t('services.detail_title')}</h2>
+        <ul className="space-y-2 list-none p-0 m-0">
+          <li><Link to={`/${i18n.language}/guides/licensor-inspection-vs-owner-oversight`} className="text-sm font-medium" style={{ color: '#4F46E5' }}>{t('detail.licensor.page_title')} →</Link></li>
+        </ul>
+      </section>
+
       <div className="mt-10 flex gap-3 justify-center flex-wrap">
         <Link to={`/${i18n.language}/track-record`} className="btn-outline">{t('nav.track_record')}</Link>
         <Link to={`/${i18n.language}/contact`} className="btn-primary">{t('oversight.cta')} →</Link>

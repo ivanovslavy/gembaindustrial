@@ -61,4 +61,4 @@ Personal monitors belong to everyone inside the unit boundary. The two engineers
 
 Related reading: [H2S made during decommissioning at Catalyst Refiners](/en/blog/catalyst-refiners-h2s-decommissioning-csb) and [the argon pit at Bacchus](/en/blog/argon-pit-asphyxiation-bacchus-csb).
 
-Need inert entry technicians with their own LSS discipline and rescue cover? See our [reactor crew services](/en/services/reactor-crews).
+Need inert entry technicians with their own LSS discipline and rescue cover? See our [reactor crew services](/en/services/reactor-crews). How we staff and run an entry under nitrogen: [inert entry (BA/N2) technicians](/en/services/reactor-crews/inert-entry).

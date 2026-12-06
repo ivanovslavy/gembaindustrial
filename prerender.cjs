@@ -231,9 +231,79 @@ function ldBlock(obj) {
   return `<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
 }
 
+// Service sub-pages and guides (2026-12-06), rendered by src/pages/ServiceDetail.jsx from
+// src/i18n/<lang>.json → detail.<k>. Provider/publisher is always GEMBA Industrial itself.
+const PROVIDER = { '@type': 'Organization', name: 'GEMBA Industrial Services', url: BASE_URL };
+const DETAIL_PAGES = {
+  'services/reactor-crews/catalyst-changeout': { k: 'changeout', serviceType: 'Catalyst changeout crew supply: unloading, screening, sock loading and dense loading' },
+  'services/reactor-crews/inert-entry': { k: 'inert', serviceType: 'Inert entry (BA/N2) reactor technicians and nitrogen entry crews' },
+  'guides/licensor-inspection-vs-owner-oversight': { k: 'licensor', guide: true, published: '2026-12-06', serviceType: "Independent owner's site representation for reactor turnarounds" },
+  'guides/posting-crews-a1': { k: 'posting', guide: true, published: '2026-12-06', serviceType: 'Turnaround crew supply in Europe: posted BA reactor crews' },
+};
+
+function detailJsonLd(cfg, lang, canonicalPath, pageCfg) {
+  const tr = i18nStrings[lang] || {};
+  const d = (tr.detail && tr.detail[cfg.k]) || {};
+  const title = d.page_title || shortName(pageCfg.title[lang]);
+  const out = [];
+  out.push(
+    ldBlock({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: (tr.nav && tr.nav.home) || 'Home', item: `${BASE_URL}/${lang}` },
+        { '@type': 'ListItem', position: 2, name: (tr.nav && tr.nav.services) || 'Services', item: `${BASE_URL}/${lang}/services` },
+        { '@type': 'ListItem', position: 3, name: d.parent.label, item: `${BASE_URL}/${lang}/${d.parent.to}` },
+        { '@type': 'ListItem', position: 4, name: title, item: `${BASE_URL}${canonicalPath}` },
+      ],
+    })
+  );
+  if (cfg.guide) {
+    out.push(
+      ldBlock({
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: title,
+        description: pageCfg.description[lang],
+        inLanguage: lang,
+        url: `${BASE_URL}${canonicalPath}`,
+        mainEntityOfPage: `${BASE_URL}${canonicalPath}`,
+        datePublished: cfg.published,
+        dateModified: cfg.published,
+        author: PROVIDER,
+        publisher: { ...PROVIDER, logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo-512.png` } },
+      })
+    );
+  }
+  out.push(
+    ldBlock({
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: cfg.guide ? d.parent.label : title,
+      description: cfg.guide ? pageCfg.description[lang] : d.subtitle || pageCfg.description[lang],
+      serviceType: cfg.serviceType,
+      provider: PROVIDER,
+      areaServed: 'Europe',
+      url: cfg.guide ? `${BASE_URL}/${lang}/${d.parent.to}` : `${BASE_URL}${canonicalPath}`,
+      inLanguage: lang,
+    })
+  );
+  if (Array.isArray(d.faq) && d.faq.length) {
+    out.push(
+      ldBlock({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      })
+    );
+  }
+  return out;
+}
+
 function buildExtraJsonLd(pageKey, lang, canonicalPath, pageCfg) {
   const out = [];
   const tr = i18nStrings[lang] || {};
+  if (DETAIL_PAGES[pageKey]) return detailJsonLd(DETAIL_PAGES[pageKey], lang, canonicalPath, pageCfg);
   if (!pageKey.startsWith('services/')) return out;
 
   const node = pageKey === 'services/reactor-crews' ? tr.crews : tr.oversight;
@@ -371,7 +441,7 @@ async function main() {
       const hreflangBase = pageCfg.pathSuffix;
       const bodyHtml = await render(canonicalPath, lang);
       const extra = buildExtraJsonLd(pageKey, lang, canonicalPath, pageCfg);
-      if (pageKey !== 'home' && !pageKey.startsWith('services/')) {
+      if (pageKey !== 'home' && !pageKey.startsWith('services/') && !DETAIL_PAGES[pageKey]) {
         extra.push(breadcrumb(lang, [{ name: shortName(pageCfg.title[lang]), path: canonicalPath }]));
       }
       const html = buildHtml({

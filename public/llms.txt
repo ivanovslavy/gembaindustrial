@@ -14,6 +14,9 @@ Certified crews supplied to industrial service contractors and catalyst handling
 - Crew supply and mobilisation: core crew of 4 BA specialists, scalable to 12
 - A1 posting certificates, posting declarations and insurance in place before mobilisation
 - Page: https://gembaindustrial.com/en/services/reactor-crews
+- Catalyst changeout crews (unloading, screening, sock loading, dense loading; fixed-bed and tubular reactors; what we ask before quoting): https://gembaindustrial.com/en/services/reactor-crews/catalyst-changeout
+- Inert entry (BA/N2) technicians and nitrogen entry crews (crew roles, life support and communication requirements, rescue, certificates): https://gembaindustrial.com/en/services/reactor-crews/inert-entry
+- We change catalyst; we do not wash, regenerate, rejuvenate or reprocess it, and we do not reclaim metals or dispose of spent catalyst. Vacuum units, screening and dense-loading machines and the life-support system come from the contractor or the plant.
 
 ### 2. Reactor Oversight — for plant owners
 Independent owner's site representation during reactor turnarounds. Two representatives, one on days and one on nights, for the full duration of the reactor work, from shutdown to start-up. Daily written reporting to the plant's turnaround manager.
@@ -22,6 +25,8 @@ Independent owner's site representation during reactor turnarounds. Two represen
 **What Reactor Oversight is:** our representatives observe how every contractor works on the plant's reactors — manning, equipment, method, pace, discipline and safety — and report daily in writing. They cover catalyst handling companies, mechanical fitters, crane and rigging crews, scaffolders, and specialist services, but only while those contractors are working on a vessel in scope.
 
 **How it differs from licensor catalyst inspection:** the licensor's representative arrives when the reactor is already empty and is concerned with how much catalyst goes in and how it is distributed. GEMBA's representatives are present from the first day, including the unloading, and are concerned with how the contractors work. The two roles do not overlap; GEMBA works alongside the licensor, never in place of him.
+
+**Guide:** Licensor catalyst inspection vs owner's site representative (who checks what, when each is on site, where each responsibility ends): https://gembaindustrial.com/en/guides/licensor-inspection-vs-owner-oversight
 
 **Equipment in scope:** fixed-bed and multi-bed reactors; catalyst vessels, guard beds, adsorber and dryer vessels; columns (internals, trays, packing, screens, distributors); reformers and reformer tubes; converters, hydrotreaters, hydrocrackers, ammonia and methanol converters.
 
@@ -35,6 +40,10 @@ Independent owner's site representation during reactor turnarounds. Two represen
 Our technicians have worked on reactors and catalyst vessels at: Equinor Tjeldbergodden Methanol Plant (Kjørsvikbugen, Norway), Irving Oil Whitegate Refinery (Co. Cork, Ireland), Stanlow Manufacturing Complex (Ellesmere Port, UK), Esso Fawley Refinery (Southampton, UK), Shell Energy & Chemicals Park (Rotterdam, Netherlands), Shell Rheinland Refinery Godorf (Cologne, Germany), BP Rotterdam Refinery (Netherlands), Lavera Refinery and Petrochemical Complex (Martigues, France), ORLEN Lietuva (Mazeikiai, Lithuania), Neste Porvoo Refinery (Finland), Rompetrol Petromidia (Constanta, Romania), Bazan Group Refinery (Haifa, Israel), OMV Schwechat Refinery (Austria), Bayernoil Refinery (Bavaria, Germany), Huntsman Holland BV (Rotterdam, Netherlands), Tata Steel IJmuiden (Netherlands).
 
 Refinery and plant operators our technicians have worked for include Shell, BP, ExxonMobil, Equinor, Neste, OMV, Irving Oil and Essar.
+
+## Guides
+- Licensor catalyst inspection vs owner's site representative: https://gembaindustrial.com/en/guides/licensor-inspection-vs-owner-oversight
+- Turnaround crew supply in Europe: A1 certificates, posting declarations and mobilisation (what a contractor receives before mobilisation, A1 under Article 13 of Regulation 883/2004, UK training visits, mobilisation day, shift length, timesheets): https://gembaindustrial.com/en/guides/posting-crews-a1
 
 ## Crew Availability
 We publish a live availability calendar showing which periods our crews are already committed and which are open for enquiry, in month and year views, for the next twelve months.
@@ -51,7 +60,11 @@ SCC/VCA (TÜV Rheinland), BA/N2 inert entry, Confined Space Entry, Rigging, Fork
 ## Key Pages
 - Services overview: https://gembaindustrial.com/en/services
 - Reactor Crew Services: https://gembaindustrial.com/en/services/reactor-crews
+- Catalyst Changeout Crews: https://gembaindustrial.com/en/services/reactor-crews/catalyst-changeout
+- Inert Entry (BA/N2) Technicians: https://gembaindustrial.com/en/services/reactor-crews/inert-entry
 - Reactor Oversight: https://gembaindustrial.com/en/services/reactor-oversight
+- Guide, licensor inspection vs owner's representative: https://gembaindustrial.com/en/guides/licensor-inspection-vs-owner-oversight
+- Guide, turnaround crew supply in Europe (A1, posting): https://gembaindustrial.com/en/guides/posting-crews-a1
 - Track record: https://gembaindustrial.com/en/track-record
 - Availability calendar: https://gembaindustrial.com/en/availability
 - Team: https://gembaindustrial.com/en/team
@@ -67,4 +80,4 @@ Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Email: contacts@gembaindustrial.com
 - Parent: GEMBA EOOD — https://gembateam.com
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06

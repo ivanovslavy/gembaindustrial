@@ -52,4 +52,4 @@
 
 **Източник:** [Окончателният доклад на CSB за смъртоносния взрив през 2024 г. в Givaudan, Луисвил](https://www.csb.gov/us-chemical-safety-board-releases-final-report-on-fatal-2024-explosion-at-givaudan-facility-in-louisville-kentucky/)
 
-За проверките откъм собственика прочетете статиите ни за [имплозията на резервоар в Nippon Dynawave](/bg/blog/nippon-dynawave-tank-implosion-csb) и за [смъртния случай при инертно влизане в рафинерията Zeeland](/bg/blog/zeeland-refinery-inert-entry-catalyst-diver-dsb). Как работим за собствениците, вижте в услугата ни за [надзор на реактори](/bg/services/reactor-oversight).
+За проверките откъм собственика прочетете статиите ни за [имплозията на резервоар в Nippon Dynawave](/bg/blog/nippon-dynawave-tank-implosion-csb) и за [смъртния случай при инертно влизане в рафинерията Zeeland](/bg/blog/zeeland-refinery-inert-entry-catalyst-diver-dsb). Как работим за собствениците, вижте в услугата ни за [надзор на реактори](/bg/services/reactor-oversight). Как се различава това от инспекцията на лицензора: [инспекция на лицензора срещу представител на собственика](/bg/guides/licensor-inspection-vs-owner-oversight).

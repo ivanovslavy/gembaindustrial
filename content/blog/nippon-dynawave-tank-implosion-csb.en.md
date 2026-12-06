@@ -68,4 +68,4 @@ None needs a new study, only someone who asks in writing before the cabins arriv
 
 Related reading: [the Clairton valve wash and occupied rooms above a gas line](/en/blog/clairton-coke-valve-water-wash-csb) and [a corrosion finding left in a register at Fawley](/en/blog/fawley-lpg-tower-collapse-hse).
 
-Our own owner's representatives cover reactors and catalyst vessels only, not tanks or site layout. If that is the part of your turnaround you want watched, see our [reactor oversight service](/en/services/reactor-oversight).
+Our own owner's representatives cover reactors and catalyst vessels only, not tanks or site layout. If that is the part of your turnaround you want watched, see our [reactor oversight service](/en/services/reactor-oversight). How this differs from the licensor's catalyst inspection: [licensor inspection vs owner's site representative](/en/guides/licensor-inspection-vs-owner-oversight).

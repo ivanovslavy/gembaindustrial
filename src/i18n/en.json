@@ -35,7 +35,8 @@
     "oversight_eyebrow": "For plant owners",
     "oversight_title": "Reactor Oversight",
     "oversight_desc": "Your own representatives on the vessel, from shutdown to start-up. We watch how every contractor works on your reactors and report to you daily, in writing.",
-    "read_more": "Read more"
+    "read_more": "Read more",
+    "detail_title": "In detail"
   },
   "track_record": {
     "page_title": "Where We Have Worked",
@@ -483,5 +484,497 @@
         ]
       }
     ]
+  },
+  "detail": {
+    "changeout": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Reactor Crew Services"
+      },
+      "eyebrow": "For contractors",
+      "page_title": "Catalyst Changeout Crews",
+      "subtitle": "A catalyst changeout crew for the contractor running your changeout: BA-certified technicians for unloading, screening, sock loading and dense loading, on fixed-bed and tubular reactors across Europe.",
+      "intro": "A catalyst changeout crew is the team inside and on top of the reactor while spent catalyst comes out and fresh catalyst goes in. We supply that crew to catalyst handling companies and turnaround contractors: a core crew of four BA specialists, scalable to twelve, working under your method statement and the plant's permit system.",
+      "sections": [
+        {
+          "title": "What the crew does, stage by stage",
+          "steps": [
+            {
+              "title": "Induction and rig-up",
+              "desc": "Site induction and permits, the contractor's equipment rigged over the manway, and the rescue arrangement agreed and in place before the first entry."
+            },
+            {
+              "title": "Catalyst unloading",
+              "desc": "Spent catalyst out by free flow through the dump nozzles, by vacuum from the top, or, where nothing else works, by entry under nitrogen on breathing air. Tubular reactors are emptied tube by tube."
+            },
+            {
+              "title": "Catalyst screening",
+              "desc": "Material to be reused goes over the screen at a rate the screen can take, fed from hoppers with an adjustable outlet rather than straight from the big bag, so fines leave and nothing gets mixed."
+            },
+            {
+              "title": "Internals",
+              "desc": "Distributor trays, screens, support grids and meshes removed, made available for inspection, and reinstated."
+            },
+            {
+              "title": "Sock loading or dense loading",
+              "desc": "Support balls, then catalyst, to the licensor's loading diagram. The bed profile is measured and recorded as the level rises."
+            },
+            {
+              "title": "Box-up readiness",
+              "desc": "Final levels checked and recorded, internals in place, the vessel clear of tools and materials, ready for the plant to close it."
+            }
+          ]
+        },
+        {
+          "title": "Who it is for",
+          "paras": [
+            "Catalyst handling companies and turnaround contractors who need extra certified hands for a changeout, or a complete BA crew for one or more reactors. We work for you and under your supervision, on refineries, petrochemical, methanol and hydrogen plants.",
+            "If you are the plant owner and want someone to watch the contractors rather than do the work, that is a different service: Reactor Oversight. We never do both on the same site."
+          ]
+        },
+        {
+          "title": "How we work",
+          "list": [
+            "Loading from height: the sock is moved continuously across the whole diameter, from the wall towards the centre, so the material never lands on one spot. Catalyst falling more than 15 metres onto a single point can tear the support mesh.",
+            "The profile is measured with a tape every five big bags and written down. A bed that ends a metre short of the design height is a measurable defect that shows up at start-up, not an opinion.",
+            "We learned this on a European methanol plant in 2026: two identical tubular reactors had support meshes built by our crew. The one loaded by another crew on a night shift tore around the sixteenth big bag; the one we loaded, same mesh and same height, had no damage.",
+            "Tubular reactors are not fixed beds. They need vacuum lances for the tubes, caps to mark finished tubes and a tube count in the plan. We ask about all three before mobilisation.",
+            "Vacuum breaks catalyst. A soft hopper, slow-fall pipes and screening straight at the vacuum unit reduce losses, but they need more people, so they belong in the plan, not in the last shift.",
+            "If we see the method slip on the vessel, ours or anyone's, we write it to the contractor who hired us the same shift, for the record, before the plant finds it at start-up."
+          ]
+        },
+        {
+          "title": "What we ask before we quote",
+          "list": [
+            "A drawing of every bed. Multi-bed vessels are not identical from bed to bed; as a guide, about 200 m³ of material means 220–250 big bags and as many pallets.",
+            "How the periphery is reached and cleaned when a large-diameter vessel has a single central manway.",
+            "Spare meshes and panels on site, a back-up vacuum unit and how fast it arrives, spare hoses (6\", 4\", 2\", 1\") and adapters.",
+            "Over the manway: an A-frame with two fall arresters and a man-riding winch, with a spare set, plus whip checks on hose connections.",
+            "The planned screening rate. If screened material goes back in by cuts, screening is on the critical path and an optimistic rate moves the whole schedule.",
+            "Who pays for standby if the plant stops the job half-way. The plant's own permit regime is not force majeure."
+          ]
+        }
+      ],
+      "scope_out_title": "What is out of scope",
+      "scope_out": [
+        "Catalyst washing, regeneration, rejuvenation or reprocessing. We change catalyst; we do not treat it.",
+        "Metals reclamation, transport and disposal of spent catalyst.",
+        "Supplying the catalyst or the loading diagram: those come from the licensor or catalyst supplier.",
+        "Vacuum units, screening machines, dense-loading machines and the life-support system: these come from the contractor or the plant. We check them before the first entry.",
+        "Owner's oversight on a site where we supply the crew.",
+        "Heat exchangers, piping away from the vessel, tanks and rotating equipment."
+      ],
+      "faq_title": "Questions contractors ask",
+      "faq": [
+        {
+          "q": "How many technicians can you send?",
+          "a": "A core crew of four BA specialists, scalable to twelve on demand. On a BA job the usual pattern is three on top of the reactor (entry, standby, communications) and one on life support below, rotating through every position."
+        },
+        {
+          "q": "Do you work on tubular reactors as well as fixed beds?",
+          "a": "Yes, including methanol converters and reformer tubes. Tubular work needs its own tools and pace for both unloading and loading, so tell us the tube count and what tooling is planned before we mobilise."
+        },
+        {
+          "q": "Which certificates does the crew hold?",
+          "a": "SCC/VCA (TÜV Rheinland), BA/N2 inert entry, confined space entry, rigging, crane and forklift, with current medicals and an annual BA refresher."
+        },
+        {
+          "q": "How far ahead should we book a catalyst changeout crew?",
+          "a": "As early as you can. Good turnaround windows fill months ahead. The availability calendar shows which periods are already committed."
+        }
+      ],
+      "related_title": "Related",
+      "related": [
+        {
+          "to": "services/reactor-crews/inert-entry",
+          "label": "Inert entry (BA/N2) technicians"
+        },
+        {
+          "to": "guides/posting-crews-a1",
+          "label": "Turnaround crew supply in Europe: A1, posting and mobilisation"
+        },
+        {
+          "to": "services/reactor-crews",
+          "label": "All reactor crew services"
+        },
+        {
+          "to": "blog/axens-eurecat-catalyst-changeout-crews",
+          "label": "Axens–Eurecat: what it means for catalyst changeout crews"
+        },
+        {
+          "to": "blog/topsoe-tk-939-d-sel-hydrocracker-crews",
+          "label": "Hydrocracker catalyst changeout after a grade switch"
+        },
+        {
+          "to": "blog/channelview-acid-spill-cleanup-osha",
+          "label": "Catalyst changeout manpower supply: the Channelview lessons"
+        }
+      ],
+      "cta_text": "Planning a changeout? Send us the vessel, the dates and the loading method, and check which periods our crew is still free."
+    },
+    "inert": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Reactor Crew Services"
+      },
+      "eyebrow": "For contractors",
+      "page_title": "Inert Entry (BA/N2) Technicians",
+      "subtitle": "Inert entry technicians and nitrogen entry crews for the part of a catalyst changeout that cannot be done from outside the reactor: BA/N2-certified, trained in rescue drills, with fixed roles on top of the vessel.",
+      "intro": "Inert entry means working inside a vessel that is kept under nitrogen, usually because the catalyst would self-heat or ignite in air. There is nothing to breathe inside: the entrant lives on supplied air through a full-face mask or helmet, and his safety depends on that air, the communication line and the people at the manway. We supply crews for that work to catalyst handling contractors.",
+      "sections": [
+        {
+          "title": "When inert entry is used, and when it should not be",
+          "paras": [
+            "Inert entry is the last option, not the default. Before it is planned, the bed should be shown to be impossible to empty without entry: free flow, vacuum from the top and other no-entry methods come first.",
+            "When entry is unavoidable, the questions are practical: from which bed can an unconscious person actually be lifted out, who controls time inside, and are the dump nozzles locked while anyone is in the vessel."
+          ]
+        },
+        {
+          "title": "The crew: roles on the reactor",
+          "steps": [
+            {
+              "title": "Entrant",
+              "desc": "Works inside on supplied air, to a time limit set and enforced from outside."
+            },
+            {
+              "title": "Standby",
+              "desc": "At the manway, ready to act, with the rescue equipment rigged and checked."
+            },
+            {
+              "title": "Communications",
+              "desc": "Keeps the hard-wired line to the entrant and to the people outside."
+            },
+            {
+              "title": "Life support",
+              "desc": "Below, watching primary and secondary air and the time inside."
+            }
+          ],
+          "note": "Three on top of the reactor and one on life support. After a break the entrant goes down to rest and three are on top again; everyone rotates through every position after a briefing on the client's equipment. Core crew of four, scalable to twelve."
+        },
+        {
+          "title": "Two red lines before anyone goes in",
+          "list": [
+            "Life support: primary and secondary air, independent of each other, from a cylinder cascade, with a record of who certified the system and an air-quality certificate to EN 12021. A compressor alone is not a solution, and loose cylinders without a life-support system are not acceptable. On a multi-bed reactor the way out is long and self-rescue with a self-contained set is not realistic.",
+            "Communication: a hard-wired line with microphone and headset to every entrant, with masks fitted for it. Radios are for the people outside; talking by radio while a vacuum unit runs is not acceptable."
+          ],
+          "note": "Without these two we do not enter. In one tender package we read, the word \"rescue\" did not appear once."
+        },
+        {
+          "title": "Rescue: \"how will you get me out of here?\"",
+          "paras": [
+            "We ask that question before every entry, with the actual vessel in front of us. On a European refinery job in 2026 there was no A-frame or tripod over the manway, no fall arrester and no ladder for the person inside, and the loading funnel sat on the flange so that no beam would fit. Our crew built a scaffold two metres above the flange for a platform, ladders and a beam for the fall arrester; the plant had it dismantled.",
+            "Our crew is trained in rescue drills to DGUV Rule 113-004, and with that set-up those drills could not be carried out. When the honest answer is \"we can't get you out\", the right to stop work applies. In our contracts that right is explicit and paid."
+          ]
+        },
+        {
+          "title": "Certificates and training",
+          "list": [
+            "BA/N2 inert entry, confined space entry, SCC/VCA (TÜV Rheinland), rigging, crane and forklift, current medicals.",
+            "Annual BA refresher for reactor entry technicians to DGUV 112-190 and 113-004: sets and masks, life-support system in theory and practice, inert entry procedure, chemical protective suits, harness, rescue drills, escape filters, oxygen deficiency.",
+            "Fit testing: a fit test on a disposable half-mask does not cover a full-face mask, BA or life support. Under the contract the fit test on the site's mask model is the hiring contractor's task; we check that it covers the mask actually used before anyone enters."
+          ]
+        }
+      ],
+      "scope_out_title": "What we do not do",
+      "scope_out": [
+        "Enter without a rescue plan that can actually be carried out on that vessel.",
+        "Work inside on radio-only communication.",
+        "Supply or certify the life-support system: it belongs to the contractor or the plant, and we check it before entry.",
+        "Choose inert entry as the method: the plant and the contractor decide; we can only refuse unsafe conditions.",
+        "Catalyst washing, regeneration or reprocessing.",
+        "Owner's oversight on a site where we supply the crew."
+      ],
+      "faq_title": "Questions about inert entry",
+      "faq": [
+        {
+          "q": "What is the difference between a BA crew and an inert entry crew?",
+          "a": "A BA crew works on breathing apparatus in any atmosphere that cannot be breathed. An inert entry crew works in a vessel that is deliberately kept under nitrogen, with supplied air, a life-support system and a rescue plan for that vessel. Every inert entry technician is BA-trained; not every BA crew is trained for inert entry."
+        },
+        {
+          "q": "Who provides the breathing air and life-support system?",
+          "a": "The contractor or the plant. We check before entry that primary and secondary air are independent, that the system is certified and that the air quality is documented to EN 12021."
+        },
+        {
+          "q": "Can your crew stop the work?",
+          "a": "Yes. If the rescue cannot be carried out or the life support or communication are not as agreed, the crew stops. The right to stop work is written into our contracts and paid."
+        },
+        {
+          "q": "How many inert entry technicians do you supply?",
+          "a": "A core crew of four, which covers entry, standby, communications and life support, scalable to twelve for several reactors or round-the-clock shifts."
+        }
+      ],
+      "related_title": "Related",
+      "related": [
+        {
+          "to": "services/reactor-crews/catalyst-changeout",
+          "label": "Catalyst changeout crews: unloading, screening, sock and dense loading"
+        },
+        {
+          "to": "services/reactor-crews",
+          "label": "All reactor crew services"
+        },
+        {
+          "to": "blog/zeeland-refinery-inert-entry-catalyst-diver-dsb",
+          "label": "Inert entry catalyst unloading: lessons from Zeeland Refinery"
+        },
+        {
+          "to": "blog/woodland-pulp-h2s-acid-sewer-csb",
+          "label": "Inert entry technicians: knowing who is inside, every minute"
+        },
+        {
+          "to": "blog/catalyst-refiners-h2s-update-p100-filter-csb",
+          "label": "BA reactor entry crew: why a P100 filter is not protection"
+        }
+      ],
+      "cta_text": "Need a nitrogen entry crew? Tell us the vessel, the number of beds and the rescue set-up, and check our free dates."
+    },
+    "licensor": {
+      "parent": {
+        "to": "services/reactor-oversight",
+        "label": "Reactor Oversight"
+      },
+      "eyebrow": "Guide · For plant owners",
+      "page_title": "Licensor Catalyst Inspection vs Owner's Site Representative",
+      "subtitle": "Two people on the same reactor in a turnaround, with different jobs, different hours and different employers. Who checks what, when each is on site, and where the responsibility of each ends.",
+      "intro": "Plant owners often assume that the licensor's catalyst inspector protects their interests during the changeout. He does, for the part he is there for: the catalyst that goes into the reactor and how it is distributed. Most of the time lost in a reactor turnaround is lost elsewhere, in how the contractors work from the day the unit is shut down. That gap is what an owner's site representative covers.",
+      "sections": [
+        {
+          "title": "Side by side",
+          "table": {
+            "head": [
+              "",
+              "Licensor's catalyst inspector",
+              "Owner's site representative"
+            ],
+            "rows": [
+              [
+                "Works for",
+                "The licensor or catalyst supplier",
+                "The plant owner, and only the owner"
+              ],
+              [
+                "On site",
+                "When the reactor is empty and loading starts, until loading is complete",
+                "From shutdown to start-up, day and night shifts, including the unloading"
+              ],
+              [
+                "Looks at",
+                "Quantity, method and distribution of catalyst and support media against the loading diagram",
+                "How every contractor on the vessel works: manning, equipment, method, pace, discipline and safety"
+              ],
+              [
+                "Reports to",
+                "The licensor, with a loading report for the plant",
+                "The owner's turnaround manager, in writing, every day"
+              ],
+              [
+                "Lost time",
+                "Outside his remit",
+                "The core of the job: lost time with its cause and whose account it is on"
+              ],
+              [
+                "Signs off work",
+                "Confirms the loading against the licensor's requirements",
+                "Nothing: observes, advises and reports; never signs off in place of the plant"
+              ]
+            ]
+          },
+          "note": "The licensor tells you whether the catalyst was loaded correctly. An owner's representative tells you whether the contractors worked as they should, from the first day, including the unloading. The two roles do not overlap."
+        },
+        {
+          "title": "Where the time goes before the inspector arrives",
+          "paras": [
+            "By the time the licensor's inspector stands over an empty reactor, the unloading is done and most of the schedule is already won or lost. These are the nine places where it usually goes:"
+          ],
+          "list": [
+            "Crews that are smaller than declared.",
+            "Equipment undersized for the bed: vacuum, filtration, screening.",
+            "Shifts that start late and finish early.",
+            "\"Waiting for the plant\" when the plant is ready.",
+            "A sequence of work that creates standby.",
+            "Permits and isolations not prepared the evening before.",
+            "Steps skipped in screening and loading.",
+            "Small changes turned into variation orders.",
+            "Short cuts in inert entry and life support."
+          ]
+        },
+        {
+          "title": "What the owner receives every day",
+          "list": [
+            "Declared against actual manning, by contractor and shift.",
+            "Work done, the critical path and time lost, with the cause and whose account it is on.",
+            "Safety observations, equipment condition and method on the vessel.",
+            "A recommendation for the next shift, escalations, and photos where the site allows them."
+          ]
+        },
+        {
+          "title": "Where each responsibility ends",
+          "paras": [
+            "The owner's representative observes, advises and reports. He does not instruct contractors' personnel, does not take over any contractor's responsibility for its own work, methods or safety, does not replace the licensor's loading inspection and does not sign off work in place of the plant.",
+            "That boundary is what keeps the report useful: a document that helps the contractor fix his own problem gets accepted; one that only assigns blame gets pushed back."
+          ]
+        },
+        {
+          "title": "Who uses an owner's representative",
+          "paras": [
+            "Plant owners running a reactor turnaround with several contractors on the same vessels, and especially those without their own people for night shifts. GEMBA provides two representatives, one per shift, for reactors, catalyst vessels, columns and reformers, from shutdown to start-up."
+          ]
+        }
+      ],
+      "scope_out_title": "What our owner's representatives do not cover",
+      "scope_out": [
+        "Replacing the licensor's catalyst loading inspection.",
+        "Heat exchangers, bundle pulling, piping away from the vessels, tanks and rotating equipment.",
+        "Civil, electrical and instrumentation work.",
+        "Any site where we supply a crew to the contractor being overseen."
+      ],
+      "faq_title": "Questions owners ask",
+      "faq": [
+        {
+          "q": "Do we still need the licensor's inspector if we have an owner's representative?",
+          "a": "Yes. The inspector confirms the loading against the licensor's requirements. The owner's representative watches the contractors from shutdown to start-up. One does not replace the other."
+        },
+        {
+          "q": "Is an owner's representative the same as a turnaround manager?",
+          "a": "No. He reports to your turnaround manager. He gives the manager a daily written picture of what happened on the reactors, on both shifts."
+        },
+        {
+          "q": "When should the owner's representative arrive?",
+          "a": "Before shutdown, so that he sees the unloading. Most lost time on a reactor happens before the reactor is empty."
+        },
+        {
+          "q": "How many representatives does GEMBA provide?",
+          "a": "Two, one on days and one on nights, for the full duration of the reactor work."
+        }
+      ],
+      "related_title": "Related",
+      "related": [
+        {
+          "to": "services/reactor-oversight",
+          "label": "Reactor Oversight: owner's site representation"
+        },
+        {
+          "to": "blog/martinez-refining-wrong-flange-turnaround-blind-csb",
+          "label": "Owner's site representative in a refinery: the first break"
+        },
+        {
+          "to": "blog/nippon-dynawave-tank-implosion-csb",
+          "label": "Owner's representative on a turnaround: where crews gather"
+        },
+        {
+          "to": "blog/givaudan-caramel-runaway-reactor-csb",
+          "label": "Independent reactor oversight: what Givaudan teaches owners"
+        }
+      ],
+      "cta_text": "Planning a reactor turnaround? Ask us about owner's site representation and check the dates our representatives are free."
+    },
+    "posting": {
+      "parent": {
+        "to": "services/reactor-crews",
+        "label": "Reactor Crew Services"
+      },
+      "eyebrow": "Guide · For contractors",
+      "page_title": "Turnaround Crew Supply in Europe: A1, Posting and Mobilisation",
+      "subtitle": "We are a Bulgarian employer posting BA reactor crews to turnarounds across the EU, the EEA and the UK. What has to exist before the crew travels, and the practical points worth agreeing before the first shift.",
+      "intro": "Turnaround crew supply across borders fails on paperwork more often than on skill. A crew that is ready on the day but has no A1 certificate, or a posting declaration that was never filed, cannot start. This page sets out what a contractor gets from us before mobilisation and which questions to settle in the contract.",
+      "sections": [
+        {
+          "title": "What you receive before mobilisation",
+          "list": [
+            "An A1 certificate for each technician, or the filed application where you accept it.",
+            "The posting declaration in the host country.",
+            "Insurance in place for the assignment.",
+            "Copies of certificates: SCC/VCA (TÜV Rheinland), BA/N2 inert entry, confined space entry, rigging, crane and forklift, current medicals.",
+            "The crew list with roles, so that site inductions and permits can be prepared."
+          ]
+        },
+        {
+          "title": "Why the A1 certificate is the bottleneck",
+          "paras": [
+            "The A1 certificate shows which country's social security law applies. For our crews it is issued by the Bulgarian National Revenue Agency, and it has to exist before mobilisation.",
+            "For a young company and newly hired technicians, the usual posting rule (Article 12 of Regulation 883/2004) often does not fit, so the application goes under Article 13: work in two or more member states. That takes time.",
+            "A single application covering the whole year under a framework agreement saves weeks. One host country required a separate filing after the contract was signed. Some contractors accept an A1 that has been applied for but not yet issued. Ask us early and tell us which applies to you."
+          ]
+        },
+        {
+          "title": "The UK",
+          "paras": [
+            "For training in the UK before a job in the EU, the contractor issues a letter for border control: a training visit, no work and no payment from the UK. An ETA is not a work permit. Work in the UK itself is checked separately, job by job."
+          ]
+        },
+        {
+          "title": "Site courses before induction",
+          "paras": [
+            "Some countries require a course before the site induction. In Norway, for example, the WP & SJA e-learning (about an hour) explains the permit logic: the work order opens the task, the work permit opens the door, and a permit is void when the work changes. The certificate is registered under the real employer's name, not the main contractor's, because it is evidence of employment."
+          ]
+        },
+        {
+          "title": "Agree these before the first shift",
+          "list": [
+            "The mobilisation day. A convoy leaving at 05:00, a ferry, four hours on the road, unloading at the plant, the hotel, and induction and rig-up the next day: the real day is 16–18 hours, while contracts often count it as 8.",
+            "Shift length. Normal hours are set by the client; anything over 12 hours only with written agreement.",
+            "Sundays. Rest days rotate so that the job can run on Sundays.",
+            "Timesheets. Signed weekly by the client's supervisor. A change of supervisor half-way is a risk of unsigned sheets, so agree who signs.",
+            "Standby. Who pays if the plant stops the job half-way. The plant's own permit regime is not force majeure."
+          ]
+        },
+        {
+          "title": "Book early",
+          "paras": [
+            "Good turnaround windows fill months ahead, and some 2027 dates are already committed. Our availability calendar shows which periods are taken, without client names. The earlier you ask, the more of the paperwork above can run in parallel with your planning."
+          ]
+        }
+      ],
+      "scope_out_title": "What we do not do",
+      "scope_out": [
+        "Mobilise a crew without the A1 issued, or filed where you have agreed to accept it.",
+        "Commit to shifts over 12 hours without written agreement.",
+        "Supply a crew to a contractor on a site where we act as the owner's representative.",
+        "Provide crews for work outside reactors, catalyst vessels, columns and reformers."
+      ],
+      "faq_title": "Questions contractors ask",
+      "faq": [
+        {
+          "q": "How long does an A1 certificate take?",
+          "a": "Long enough that it should be the first thing we start. Tell us the country and dates as soon as the job is likely; under a framework agreement one application can cover the whole year."
+        },
+        {
+          "q": "Do you work under framework agreements?",
+          "a": "Yes. A framework agreement with call-offs lets us apply for the A1 once for the year instead of job by job."
+        },
+        {
+          "q": "Who signs the timesheets?",
+          "a": "Your supervisor on site, every week. If the supervisor changes during the job, agree who signs from then on."
+        },
+        {
+          "q": "Which countries do you work in?",
+          "a": "Across the EU and EEA, and in the UK subject to a separate check for each job. Our technicians have worked in Norway, the Netherlands, Germany, the UK, Ireland, France, Finland, Lithuania, Austria and Romania."
+        }
+      ],
+      "related_title": "Related",
+      "related": [
+        {
+          "to": "services/reactor-crews/catalyst-changeout",
+          "label": "Catalyst changeout crews"
+        },
+        {
+          "to": "services/reactor-crews/inert-entry",
+          "label": "Inert entry (BA/N2) technicians"
+        },
+        {
+          "to": "availability",
+          "label": "Crew availability calendar"
+        },
+        {
+          "to": "blog/valaris-121-grating-fall-hse",
+          "label": "SCC VCA certified crew: what Valaris 121 shows it can't cover"
+        },
+        {
+          "to": "blog/bangchak-phra-khanong-hydrocracker-exchanger-restart-contractors",
+          "label": "Refinery turnaround reactor crew: where to be at restart"
+        }
+      ],
+      "cta_text": "Have a turnaround coming? Send us the country, the dates and the crew size, and we will start the paperwork in parallel."
+    }
   }
 }

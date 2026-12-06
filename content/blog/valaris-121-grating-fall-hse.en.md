@@ -54,4 +54,4 @@ Steps 3 and 5 are the ones the Valaris 121 shows failing. Both are invisible fro
 
 **Source:** [HSE: Offshore firm fined following death of worker on Valaris 121](https://press.hse.gov.uk/2026/05/18/offshore-firm-fined-following-death-of-worker-on-valaris-121-whose-body-was-never-recovered/)
 
-For other things that go wrong between shifts, read our posts on [forgotten items at box-up](/en/blog/forgotten-work-lights-dow-plaquemine-fme) and on [stop-work authority at Phillips 66 Wilmington](/en/blog/phillips-66-wilmington-stop-work-pipe-cut-csb). Our core crew is SCC/VCA certified by TÜV Rheinland; read more [about GEMBA Industrial](/en/about).
+For other things that go wrong between shifts, read our posts on [forgotten items at box-up](/en/blog/forgotten-work-lights-dow-plaquemine-fme) and on [stop-work authority at Phillips 66 Wilmington](/en/blog/phillips-66-wilmington-stop-work-pipe-cut-csb). Our core crew is SCC/VCA certified by TÜV Rheinland; read more [about GEMBA Industrial](/en/about). Before mobilisation: [turnaround crew supply in Europe, A1 and posting](/en/guides/posting-crews-a1).

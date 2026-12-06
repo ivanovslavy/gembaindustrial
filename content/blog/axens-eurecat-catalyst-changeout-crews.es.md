@@ -57,4 +57,4 @@ Para más sobre la concentración de proveedores, vea [el acuerdo entre Honeywel
 
 **Fuente:** [Axens: Axens completes acquisition of Eurecat to enhance global catalyst service](https://www.axens.net/resources-events/news/axens-completes-acquisition-eurecat-enhance-global-catalyst-service)
 
-¿Planifica un cambio para 2027? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews) o [la supervisión de reactores para la propiedad](/es/services/reactor-oversight).
+¿Planifica un cambio para 2027? Consulte nuestros [servicios de cuadrillas para reactores](/es/services/reactor-crews) o [la supervisión de reactores para la propiedad](/es/services/reactor-oversight). Las fases, las funciones de la cuadrilla y los límites de nuestro trabajo están en la página de [cuadrillas para cambio de catalizador](/es/services/reactor-crews/catalyst-changeout).

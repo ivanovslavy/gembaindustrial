@@ -56,4 +56,4 @@ For more on supplier changes, read [Axens buys Eurecat: the changeout crew's vie
 
 **Source:** [Honeywell press release, 23 February 2026](https://www.honeywell.com/us/en/press/2026/02/honeywell-enters-into-amended-agreement-to-acquire-johnson-matthey-s-catalyst-technologies-business)
 
-Need catalyst handling technicians for a methanol, hydrogen or refinery changeout? See our [reactor crew services](/en/services/reactor-crews).
+Need catalyst handling technicians for a methanol, hydrogen or refinery changeout? See our [reactor crew services](/en/services/reactor-crews). The stages, crew roles and limits of our work are on the [catalyst changeout crews](/en/services/reactor-crews/catalyst-changeout) page.

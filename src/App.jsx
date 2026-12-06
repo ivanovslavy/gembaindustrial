@@ -8,6 +8,7 @@ import Home from './pages/Home';
 import Services from './pages/Services';
 import ReactorCrews from './pages/ReactorCrews';
 import ReactorOversight from './pages/ReactorOversight';
+import ServiceDetail from './pages/ServiceDetail';
 import TrackRecord from './pages/TrackRecord';
 import About from './pages/About';
 import Blog from './pages/Blog';
@@ -46,6 +47,10 @@ export default function App() {
             <Route path="/:lang/services" element={<LangWrapper><Services /></LangWrapper>} />
             <Route path="/:lang/services/reactor-crews" element={<LangWrapper><ReactorCrews /></LangWrapper>} />
             <Route path="/:lang/services/reactor-oversight" element={<LangWrapper><ReactorOversight /></LangWrapper>} />
+            <Route path="/:lang/services/reactor-crews/catalyst-changeout" element={<LangWrapper><ServiceDetail k="changeout" /></LangWrapper>} />
+            <Route path="/:lang/services/reactor-crews/inert-entry" element={<LangWrapper><ServiceDetail k="inert" /></LangWrapper>} />
+            <Route path="/:lang/guides/licensor-inspection-vs-owner-oversight" element={<LangWrapper><ServiceDetail k="licensor" /></LangWrapper>} />
+            <Route path="/:lang/guides/posting-crews-a1" element={<LangWrapper><ServiceDetail k="posting" /></LangWrapper>} />
             <Route path="/:lang/track-record" element={<LangWrapper><TrackRecord /></LangWrapper>} />
             <Route path="/:lang/about" element={<LangWrapper><About /></LangWrapper>} />
             <Route path="/:lang/blog" element={<LangWrapper><Blog /></LangWrapper>} />

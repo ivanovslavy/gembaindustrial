@@ -18,6 +18,14 @@ const cards = [
   },
 ];
 
+// Sub-pages and guides (2026-12-06): internal links so each has a path from /services.
+const details = [
+  { to: 'services/reactor-crews/catalyst-changeout', k: 'changeout' },
+  { to: 'services/reactor-crews/inert-entry', k: 'inert' },
+  { to: 'guides/licensor-inspection-vs-owner-oversight', k: 'licensor' },
+  { to: 'guides/posting-crews-a1', k: 'posting' },
+];
+
 export default function Services() {
   const { t, i18n } = useTranslation();
   return (
@@ -45,6 +53,18 @@ export default function Services() {
       <div className="mt-6 rounded-xl p-5 animate-fade-up delay-300" style={{ border: '1px dashed var(--border-color)' }}>
         <p className="text-sm m-0" style={{ color: 'var(--text-secondary)', lineHeight: 1.6 }}>{t('services.independence')}</p>
       </div>
+
+      <section className="mt-10 animate-fade-up delay-300">
+        <h2 className="text-lg font-semibold mb-3" style={{ fontFamily: 'var(--font-display)' }}>{t('services.detail_title')}</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {details.map((d) => (
+            <Link key={d.to} to={`/${i18n.language}/${d.to}`} className="no-underline rounded-xl p-4 transition-all duration-200 hover:-translate-y-0.5" style={{ backgroundColor: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+              <span className="text-xs font-medium tracking-wider uppercase block mb-1" style={{ color: '#06B6D4' }}>{t(`detail.${d.k}.eyebrow`)}</span>
+              <span className="text-sm font-semibold block" style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}>{t(`detail.${d.k}.page_title`)}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <div className="mt-8 text-center"><Link to={`/${i18n.language}/contact`} className="btn-primary">{t('hero.cta2')} →</Link></div>
     </div>

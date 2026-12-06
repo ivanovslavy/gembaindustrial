@@ -61,4 +61,4 @@
 
 **Източник:** [Холандски съвет за безопасност, Fatal accident in a reactor (2025)](https://onderzoeksraad.nl/wp-content/uploads/2025/06/Fatal-accident-in-a-reactor.pdf)
 
-Планирате изпразване на катализатор, с или без инертно влизане? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews).
+Планирате изпразване на катализатор, с или без инертно влизане? Вижте нашите [услуги с реакторни екипи](/bg/services/reactor-crews). Как подбираме и водим екипа при влизане под азот: [техници за инертно влизане (BA/N2)](/bg/services/reactor-crews/inert-entry).

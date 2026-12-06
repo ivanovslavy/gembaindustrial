@@ -63,4 +63,4 @@ On a radio, say "man down, gas", not "a problem with the chemicals". Here the me
 
 Related reading: [the first look at this incident](/en/blog/catalyst-refiners-h2s-decommissioning-csb) and [nitrogen, the gas you cannot see](/en/blog/foundation-food-group-nitrogen-fatal-fog-csb).
 
-Need a BA reactor entry crew with its own monitors, LSS discipline and rescue cover? See our [reactor crew services](/en/services/reactor-crews).
+Need a BA reactor entry crew with its own monitors, LSS discipline and rescue cover? See our [reactor crew services](/en/services/reactor-crews). How we staff and run an entry under nitrogen: [inert entry (BA/N2) technicians](/en/services/reactor-crews/inert-entry).

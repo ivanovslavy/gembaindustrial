@@ -68,4 +68,4 @@ Nada de esto requiere un estudio nuevo, solo alguien que lo pregunte por escrito
 
 Lectura relacionada: [el lavado de válvula de Clairton y las salas ocupadas sobre una línea de gas](/es/blog/clairton-coke-valve-water-wash-csb) y [un hallazgo de corrosión olvidado en un registro en Fawley](/es/blog/fawley-lpg-tower-collapse-hse).
 
-Nuestros representantes del propietario cubren solo reactores y recipientes de catalizador, no tanques ni la implantación del emplazamiento. Si esa es la parte de tu parada que quieres vigilar, consulta nuestro [servicio de supervisión de reactores](/es/services/reactor-oversight).
+Nuestros representantes del propietario cubren solo reactores y recipientes de catalizador, no tanques ni la implantación del emplazamiento. Si esa es la parte de tu parada que quieres vigilar, consulta nuestro [servicio de supervisión de reactores](/es/services/reactor-oversight). En qué se diferencia de la inspección del licenciante: [inspección del licenciante frente al representante del propietario](/es/guides/licensor-inspection-vs-owner-oversight).

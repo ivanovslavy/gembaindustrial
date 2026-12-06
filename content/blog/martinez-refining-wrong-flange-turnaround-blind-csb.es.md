@@ -57,4 +57,4 @@ Aquí una mirada independiente ayuda a la propiedad. El inspector del licenciant
 
 **Fuente:** [CSB Incident Reports, Volume 4 (18 de febrero de 2026), caso PBF Energy, Martinez](https://www.csb.gov/assets/1/6/incident_reports_volume_4_2026-02-18.pdf)
 
-¿Necesita una presencia independiente de la propiedad en sus reactores durante la parada? Consulte nuestro servicio de [supervisión de reactores](/es/services/reactor-oversight).
+¿Necesita una presencia independiente de la propiedad en sus reactores durante la parada? Consulte nuestro servicio de [supervisión de reactores](/es/services/reactor-oversight). En qué se diferencia de la inspección del licenciante: [inspección del licenciante frente al representante del propietario](/es/guides/licensor-inspection-vs-owner-oversight).
