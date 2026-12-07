@@ -79,6 +79,7 @@ Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Website: https://gembaindustrial.com
 - Email: contacts@gembaindustrial.com
 - LinkedIn: https://www.linkedin.com/company/gembaindustrial
+- Crunchbase: https://www.crunchbase.com/organization/gemba-industrial-services
 - Parent: GEMBA EOOD — https://gembateam.com
 
 Last updated: 2026-12-06
