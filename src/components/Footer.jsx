@@ -31,6 +31,7 @@ export default function Footer() {
             <h4 className="text-sm font-semibold mb-3" style={{ fontFamily: 'var(--font-display)' }}>GEMBA Team</h4>
             <div className="flex flex-col gap-2">
               <a href="https://gembateam.com" target="_blank" rel="noopener noreferrer" className="text-sm no-underline" style={{ color: 'var(--text-secondary)' }}>gembateam.com ↗</a>
+              <a href="https://www.linkedin.com/company/gembaindustrial" target="_blank" rel="noopener noreferrer" className="text-sm no-underline" style={{ color: 'var(--text-secondary)' }}>LinkedIn ↗</a>
             </div>
           </div>
         </div>
