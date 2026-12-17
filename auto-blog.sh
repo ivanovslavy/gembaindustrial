@@ -104,7 +104,7 @@ TOPIC_HINT="CALENDAR SLOT (binding): $SLOT"
 # shellcheck disable=SC2016
 # 🔑 От 26.10.2026 писачът върви през Claude Agent SDK (API ключ, промоционалните кредити).
 #    Брифът живее в /opt/blog-agent/briefs/gembaindustrial.md — там се редактира, не тук.
-/usr/bin/node /opt/blog-agent/run.mjs gembaindustrial "$TOPIC_HINT"
+/usr/local/bin/blog-writer gembaindustrial "$TOPIC_HINT"   # as the unprivileged user blogwriter, not root (17.12.2026)
 echo "$LOG_PREFIX Writer done."
 
 # Verify the post really exists before the slot is closed; otherwise fail loudly (alert).
@@ -121,8 +121,8 @@ fs.writeFileSync(process.env.CAL+".tmp",JSON.stringify(c,null,2)+"\n");fs.rename
 echo "$LOG_PREFIX Calendar: slot $SLUG marked published."
 
 
-# Share cards + final build as the repo owner (2026-12-05). The writer runs `npm run build`
-# itself, but as root and only if it remembers; this step is deterministic. `prebuild`
+# Share cards + final build as the repo owner (2026-12-05). Since 17.12.2026 the writer runs as the
+# unprivileged user blogwriter and does not build at all; this is the only build. `prebuild`
 # draws the new post's og card (scripts/generate-og-images.mjs, hero photo + title) and
 # `postbuild` ends with scripts/check-og.cjs, which fails if any page lacks its own
 # 1200×630 card under 100 KB. Files the root-run writer left are handed back to slavy
