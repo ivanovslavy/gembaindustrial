@@ -112,7 +112,7 @@
   "about": {
     "page_title": "Sobre nosotros",
     "title": "GEMBA Industrial Services",
-    "p1": "GEMBA Industrial Services es una división especializada de GEMBA EOOD que proporciona equipos certificados de técnicos de reactores y servicios de cambio de catalizadores para refinerías en Europa.",
+    "p1": "GEMBA Industrial Services es una división especializada de GEMBA LTD que proporciona equipos certificados de técnicos de reactores y servicios de cambio de catalizadores para refinerías en Europa.",
     "p2": "Nuestro equipo aporta más de 10 años de experiencia combinada, incluyendo 5 años como empleados a tiempo completo de dos de las principales empresas de servicios industriales de Europa. Contamos con cartas de referencia oficiales que avalan la calidad de nuestro trabajo.",
     "p3": "Nuestro equipo base de 4 especialistas BA posee cualificaciones europeas en espacios confinados, aparejo y carretillas. Dominamos el inglés y operamos bajo los más altos estándares HSE, escalable a 12 personas.",
     "certs": [
@@ -174,7 +174,7 @@
   },
   "footer": {
     "company": "GEMBA Industrial Services",
-    "parent": "División industrial de GEMBA EOOD",
+    "parent": "División industrial de GEMBA LTD",
     "eik": "EIK: 208656371",
     "location": "Varna, Bulgaria",
     "privacy": "Privacidad",
@@ -406,7 +406,7 @@
       {
         "h": "1. Responsable del tratamiento",
         "p": [
-          "GEMBA EOOD (ГЕМБА ЕООД), EIK 208656371, Varna, Bulgaria. GEMBA Industrial Services es la división industrial de GEMBA EOOD.",
+          "GEMBA LTD (ГЕМБА ЕООД), EIK 208656371, Varna, Bulgaria. GEMBA Industrial Services es la división industrial de GEMBA LTD.",
           "Para cualquier pregunta sobre sus datos o para ejercer sus derechos, escriba a contacts@gembaindustrial.com."
         ]
       },

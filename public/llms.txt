@@ -1,6 +1,6 @@
 # GEMBA Industrial Services
 
-> GEMBA Industrial Services is the industrial division of GEMBA EOOD (EIK: 208656371), based in Varna, Bulgaria. We work on one family of equipment only — reactors, catalyst vessels, columns and reformers — and we do two distinct things with it: we supply certified reactor crews to industrial contractors, and we act as independent owner's site representatives for plants during turnarounds.
+> GEMBA Industrial Services is the industrial division of GEMBA LTD (EIK: 208656371), based in Varna, Bulgaria. We work on one family of equipment only — reactors, catalyst vessels, columns and reformers — and we do two distinct things with it: we supply certified reactor crews to industrial contractors, and we act as independent owner's site representatives for plants during turnarounds.
 
 ## Two divisions
 
@@ -80,6 +80,6 @@ Available in English, Bulgarian and Spanish at /en/, /bg/ and /es/.
 - Email: contacts@gembaindustrial.com
 - LinkedIn: https://www.linkedin.com/company/gembaindustrial
 - Crunchbase: https://www.crunchbase.com/organization/gemba-industrial-services
-- Parent: GEMBA EOOD — https://gembateam.com
+- Parent: GEMBA LTD — https://gembateam.com
 
 Last updated: 2026-12-06
