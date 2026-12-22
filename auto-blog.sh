@@ -59,10 +59,11 @@ if (week.length) {
 if (done.length) { console.error(`this week's slot is already published (${done[0].slug})`); process.exit(overdue.length ? 2 : 3); }
 if (!open.length) err('calendar exhausted: no planned slots left — extend the editorial calendar');
 if (overdue.length) err('overdue unpublished slot(s); nothing planned for this week');
-const odd = iso(today) % 2 === 1;
-if (odd && day(open[0].date) > sun && cal.some((s) => day(s.date) < mon)) {   // only once the calendar has started
-  // the calendar normally has a slot on every odd ISO week until it ends
-  err(`ISO week ${iso(today)} is a slot week (odd) but the calendar has no slot; next is ${open[0].date}`);
+// Rhythm check (22.12.2026): one post every two weeks. ISO-week parity cannot express that across a 53-week year
+// (weeks 53 and 1 are both odd), so alarm on the GAP instead: more than 14 days since the last slot and none this week.
+const past = cal.filter((s) => day(s.date) < mon).map((s) => day(s.date)).sort((a, b) => b - a);
+if (past.length && (mon - past[0]) / 864e5 > 14 && day(open[0].date) > sun) {   // only once the calendar has started
+  err(`more than two weeks since the last slot (${past[0].toISOString().slice(0, 10)}) and none this week; next is ${open[0].date}`);
 }
 console.error(`no slot this week (ISO week ${iso(today)}); next: ${open[0].date} ${open[0].slug}`);
 process.exit(3);
