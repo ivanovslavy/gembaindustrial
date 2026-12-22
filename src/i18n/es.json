@@ -193,7 +193,8 @@
       "available": "Disponible",
       "provisional": "Reservado provisionalmente",
       "booked": "Ocupado",
-      "unavailable": "No disponible"
+      "unavailable": "No disponible",
+      "holiday": "Vacaciones"
     },
     "cta_title": "¿Necesita el equipo para una parada?",
     "cta_body": "Envíenos las fechas y el alcance. Respondemos en un día laborable y una reserva verbal no le cuesta nada.",

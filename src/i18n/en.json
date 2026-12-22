@@ -193,7 +193,8 @@
       "available": "Available",
       "provisional": "Provisionally reserved",
       "booked": "Booked",
-      "unavailable": "Not available"
+      "unavailable": "Not available",
+      "holiday": "Holiday"
     },
     "cta_title": "Need the crew for a turnaround?",
     "cta_body": "Send us the dates and the scope. We answer within one working day, and a verbal hold costs you nothing.",

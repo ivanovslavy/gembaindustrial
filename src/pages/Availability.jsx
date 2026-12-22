@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 /* ------------------------------------------------------------------
    Заетост на екипа. Периодите се редактират САМО тук.
-   status: 'booked' | 'provisional' | 'unavailable'
+   status: 'booked' | 'provisional' | 'unavailable' | 'holiday'
    Всичко, което не е изброено, се показва като свободно.
    🔴 Без имена на клиенти и обекти — клауза 10.1 от договорите.
 ------------------------------------------------------------------ */
@@ -16,7 +16,8 @@ const PERIODS = [
   { from: '2026-09-07', to: '2026-10-04', status: 'booked' },
   { from: '2026-10-05', to: '2026-10-15', status: 'unavailable' },
   { from: '2026-10-16', to: '2026-11-30', status: 'booked' },
-  { from: '2026-12-01', to: '2026-12-31', status: 'unavailable' },
+  { from: '2026-12-01', to: '2026-12-17', status: 'unavailable' },
+  { from: '2026-12-18', to: '2026-12-31', status: 'holiday' },     // коледна почивка
   { from: '2027-02-15', to: '2027-03-14', status: 'booked' },
 ];
 
@@ -27,6 +28,7 @@ const TONE = {
   booked:      { dot: '#F43F5E', bg: 'rgba(244,63,94,0.13)',  fg: '#F43F5E' },
   provisional: { dot: '#F59E0B', bg: 'rgba(245,158,11,0.15)', fg: '#F59E0B' },
   unavailable: { dot: '#6B7280', bg: 'rgba(107,114,128,0.13)', fg: '#9CA3AF' },
+  holiday:     { dot: '#8B5CF6', bg: 'rgba(139,92,246,0.14)', fg: '#A78BFA' },
 };
 
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -247,7 +249,7 @@ export default function Availability() {
       {view === 'month' ? <MonthView /> : <YearView />}
 
       <div className="flex flex-wrap gap-x-5 gap-y-2 mt-6 animate-fade-up delay-300">
-        {['available', 'provisional', 'booked', 'unavailable'].map(k => (
+        {['available', 'provisional', 'booked', 'holiday', 'unavailable'].map(k => (
           <div key={k} className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ background: TONE[k].dot }} />
             <span className="text-xs" style={{ color: 'var(--text-secondary)' }}>{t(`availability.status.${k}`)}</span>
